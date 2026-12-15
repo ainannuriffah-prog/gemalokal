@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gema-Lokal | Sistem Ejen Pelancongan & Terjemahan Dialek Pintar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #FAF9F6;
+      color: #1F2937;
+    }
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .hero-pattern {
+      background-color: #0F4C3A;
+      background-image: radial-gradient(rgba(217, 119, 6, 0.14) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .tab-active {
+      background-color: #0F4C3A;
+      color: #FFFFFF;
+      border-color: #0F4C3A;
+    }
+    .tab-inactive {
+      background-color: #FFFFFF;
+      color: #1F2937;
+      border-color: #E5E7EB;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-500 selection:text-white">
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 bg-[#0F4C3A]/95 backdrop-blur border-b border-emerald-800 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#utama" class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-lg bg-[#D97706] flex items-center justify-center font-heading font-extrabold text-white text-lg shadow">
+          GL
+        </div>
+        <div>
+          <span class="font-heading font-bold text-lg tracking-tight">Gema-Lokal</span>
+          <span class="hidden sm:inline-block text-xs text-emerald-200 ml-2">Gema Melayu Sdn. Bhd.</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-emerald-100">
+        <a href="#tentang" class="hover:text-amber-400 transition">Tentang & Rasional</a>
+        <a href="#sistem" class="hover:text-amber-400 transition">Butiran Sistem</a>
+        <a href="#demo" class="hover:text-amber-400 transition">Simulasi Dialek</a>
+        <a href="#pelaksanaan" class="hover:text-amber-400 transition">Carta Gantt</a>
+        <a href="#prospek" class="hover:text-amber-400 transition">Prospek & SWOT</a>
+        <a href="#kewangan" class="hover:text-amber-400 transition">Kewangan</a>
+        <a href="#pasukan" class="hover:text-amber-400 transition">Pasukan</a>
+      </nav>
+
+      <!-- PEMILIH BAHASA LAMAN WEB -->
+      <div class="flex items-center gap-2">
+        <div class="bg-emerald-900/90 border border-emerald-700 rounded-lg p-1 flex text-xs font-semibold">
+          <button onclick="setSiteLang('ms')" id="btn-lang-ms" class="px-2.5 py-1 rounded bg-[#D97706] text-white transition">BM</button>
+          <button onclick="setSiteLang('en')" id="btn-lang-en" class="px-2.5 py-1 rounded text-emerald-200 hover:text-white transition">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION (1.0 NAMA PROJEK) -->
+  <section id="utama" class="hero-pattern text-white py-16 lg:py-24 border-b border-emerald-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-900/80 border border-amber-500/40 text-amber-300 text-xs font-semibold">
+          <span>✨ LMBD 2204 • Kertas Kerja Inovasi Digital (Seksyen 13)</span>
+        </div>
+
+        <h1 class="font-heading text-3xl sm:text-5xl font-extrabold leading-tight">
+          <span class="text-amber-400">Gema-Lokal:</span> Sistem Ejen Pelancongan &amp; Terjemahan Dialek Pintar
+        </h1>
+
+        <p class="text-emerald-100 text-base sm:text-lg leading-relaxed max-w-2xl" data-ms="Sistem bersepadu berasaskan Kecerdasan Buatan Agentif (Agentic AI) yang mengecam variasi dialek tempatan, mengesan konteks lokasi pelancong, dan membimbing adab serta kesopanan budaya Malaysia secara masa nyata." data-en="An integrated Agentic AI-powered system that recognizes regional Malaysian dialects, detects tourist location context, and provides real-time local cultural and etiquette guidance.">
+          Sistem bersepadu berasaskan Kecerdasan Buatan Agentif (<em>Agentic AI</em>) yang mengecam variasi dialek tempatan, mengesan konteks lokasi pelancong, dan membimbing adab serta kesopanan budaya Malaysia secara masa nyata.
+        </p>
+
+        <!-- JUSTIFIKASI NAMA GEMA-LOKAL -->
+        <div class="bg-emerald-950/60 border border-emerald-700/70 rounded-xl p-4 text-sm text-emerald-100">
+          <p class="font-semibold text-amber-300 mb-1">Mengapa Nama “Gema-Lokal” Menggunakan Sempang (-)?</p>
+          <p>
+            Sempang (<strong>-</strong>) memisahkan dan menghubungkan dua dimensi utama sistem: <strong>“Gema”</strong> merujuk kepada suara dan pertuturan dialek komuniti tempatan, manakala <strong>“Lokal”</strong> merujuk kepada konteks lokasi, adat, dan budaya setempat mengikut wilayah di Malaysia.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="#demo" class="px-6 py-3 rounded-xl bg-[#D97706] hover:bg-amber-600 text-white font-semibold text-sm shadow-lg transition">
+            Cuba Simulasi Dialek
+          </a>
+          <a href="#tentang" class="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-sm transition">
+            Terokai Kertas Kerja
+          </a>
+        </div>
+      </div>
+
+      <!-- MOCKUP ANTARAMUKA APLIKASI (BAHASA MELAYU + PILIHAN BAHASA) -->
+      <div class="lg:col-span-5 flex justify-center">
+        <div class="w-full max-w-sm bg-[#FAF9F6] text-gray-800 rounded-3xl shadow-2xl border-4 border-emerald-800 overflow-hidden">
+          <!-- Top Bar App -->
+          <div class="bg-[#0F4C3A] text-white px-4 py-3 flex items-center justify-between">
+            <div>
+              <p class="font-heading font-bold text-sm">Gema-Lokal</p>
+              <p class="text-[11px] text-emerald-200">📍 Lokasi: Kota Bharu, Kelantan</p>
+            </div>
+            <div class="flex items-center gap-1 bg-emerald-900 px-2 py-1 rounded-lg text-[11px] font-semibold border border-emerald-700">
+              <span class="text-amber-300">BM</span>
+              <span class="text-emerald-400">|</span>
+              <span>EN</span>
+              <span class="text-emerald-400">|</span>
+              <span>中文</span>
+            </div>
+          </div>
+
+          <!-- App Screen Content (Bahasa Melayu Asas) -->
+          <div class="p-4 space-y-3 text-sm">
+            <div class="bg-white p-3 rounded-xl border border-gray-200 shadow-sm">
+              <div class="flex items-center justify-between text-xs text-gray-500 mb-1">
+                <span>Input Pertuturan (Dialek Kelantan)</span>
+                <span class="px-2 py-0.5 bg-emerald-50 text-[#0F4C3A] font-semibold rounded">Dikesan</span>
+              </div>
+              <p class="font-semibold text-gray-900">“Guano gamok demo hari ni? Nok gi makey mano?”</p>
+            </div>
+
+            <div class="bg-emerald-50/80 p-3 rounded-xl border border-emerald-200">
+              <p class="text-xs font-semibold text-[#0F4C3A] mb-1">Terjemahan Konteks (Bahasa Melayu Standard / Pilihan):</p>
+              <p class="text-gray-800 font-medium">“Apa khabar awak hari ini? Hendak pergi makan di mana?”</p>
+            </div>
+
+            <div class="bg-amber-50 p-3 rounded-xl border border-amber-200">
+              <p class="text-xs font-bold text-amber-800 mb-1">💡 Panduan Budaya &amp; Kesopanan Setempat:</p>
+              <p class="text-xs text-amber-900 leading-relaxed">
+                Kata ganti diri <em>“demo”</em> digunakan secara mesra sesama kenalan di Kelantan. Gunakan nada ramah dan senyuman apabila membalas sapaan peniaga tempatan.
+              </p>
+            </div>
+
+            <div class="pt-1 flex items-center justify-between text-xs text-gray-500 border-t border-gray-200">
+              <span>Mod: Ejen Pelancong Pintar</span>
+              <span class="text-[#0F4C3A] font-semibold">● Aktif</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. PENGENALAN SYARIKAT, RASIONAL & OBJEKTIF (SEKSYEN 2.0, 3.0, 4.0) -->
+  <section id="tentang" class="py-16 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+
+      <!-- 2.0 & 2.1 Pengenalan Syarikat -->
+      <div class="bg-white rounded-2xl border border-gray-200 p-6 sm:p-10 shadow-sm">
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="text-xs font-bold uppercase tracking-wider text-[#D97706]">2.0 Pengenalan &amp; Profil Syarikat</span>
+            <h2 class="font-heading text-2xl sm:text-3xl font-bold text-gray-900">Gema Melayu Sdn. Bhd.</h2>
+            <p class="text-gray-600 leading-relaxed">
+              <strong>Gema Melayu Sdn. Bhd.</strong> (ditubuhkan pada tahun 2026) ialah syarikat teknologi dan inovasi digital yang berfokus kepada pembangunan sistem pintar berasaskan kecerdasan buatan bagi memudahkan komunikasi, memperkayakan sektor pelancongan, serta memelihara keunikan dialek dan budaya tempatan Malaysia.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4 pt-2">
+              <div class="p-4 rounded-xl bg-[#FAF9F6] border border-gray-200">
+                <h3 class="font-heading font-bold text-sm text-[#0F4C3A] mb-1">Misi Syarikat</h3>
+                <p class="text-xs text-gray-600 leading-relaxed">Menghubungkan masyarakat melalui teknologi yang inovatif serta memelihara keunikan bahasa dan budaya tempatan.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-[#FAF9F6] border border-gray-200">
+                <h3 class="font-heading font-bold text-sm text-[#0F4C3A] mb-1">Visi Syarikat</h3>
+                <p class="text-xs text-gray-600 leading-relaxed">Menjadi sebuah syarikat inovasi digital yang memperkenalkan identiti dan kepelbagaian budaya Malaysia ke peringkat antarabangsa melalui teknologi moden.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-[#FAF9F6] rounded-xl border border-gray-200 p-5 space-y-3 text-sm">
+            <h3 class="font-heading font-bold text-gray-900 border-b border-gray-200 pb-2">2.1 Maklumat Korporat</h3>
+            <div class="flex justify-between py-1 border-b border-gray-100">
+              <span class="text-gray-500">Nama Syarikat</span>
+              <span class="font-semibold text-gray-900">Gema Melayu Sdn. Bhd.</span>
+            </div>
+            <div class="flex justify-between py-1 border-b border-gray-100">
+              <span class="text-gray-500">Bentuk Perniagaan</span>
+              <span class="font-semibold text-gray-900">Sendirian Berhad</span>
+            </div>
+            <div class="flex justify-between py-1 border-b border-gray-100">
+              <span class="text-gray-500">Tahun Penubuhan</span>
+              <span class="font-semibold text-gray-900">2026</span>
+            </div>
+            <div class="flex justify-between py-1 border-b border-gray-100">
+              <span class="text-gray-500">E-mel Rasmi</span>
+              <span class="font-semibold text-[#0F4C3A]">Gemamelayu@gmail.com</span>
+            </div>
+            <div class="flex justify-between py-1">
+              <span class="text-gray-500">Fokus Bahasa</span>
+              <span class="font-semibold text-[#D97706]">Dialek Tempatan Malaysia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3.0 Rasional (3 Data Statistik 2025 + Inovasi Tempatan vs Adaptasi Luar Negara) -->
+      <div class="space-y-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-[#D97706]">3.0 Rasional Projek</span>
+          <h2 class="font-heading text-2xl sm:text-3xl font-bold text-gray-900 mt-1">Data Pelancongan 2025 &amp; Keperluan Inovasi Sistem</h2>
+        </div>
+
+        <!-- 3 Kad Data -->
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-white rounded-2xl border border-gray-200 p-6 shadow-sm">
+            <p class="text-xs font-semibold text-gray-500 uppercase">Ketibaan Pelawat Antarabangsa (2025)</p>
+            <p class="font-heading text-3xl sm:text-4xl font-extrabold text-[#0F4C3A] mt-2">42.2 Juta</p>
+            <p class="text-xs text-emerald-700 font-medium mt-1">▲ Meningkat 11.2% berbanding tahun sebelumnya</p>
+          </div>
+          <div class="bg-white rounded-2xl border border-gray-200 p-6 shadow-sm">
+            <p class="text-xs font-semibold text-gray-500 uppercase">Perbelanjaan Pelancongan Masuk (2025)</p>
+            <p class="font-heading text-3xl sm:text-4xl font-extrabold text-[#D97706] mt-2">RM124.8 Bilion</p>
+            <p class="text-xs text-gray-600 mt-1">Menunjukkan interaksi ekonomi &amp; perkhidmatan berskala besar</p>
+          </div>
+          <div class="bg-white rounded-2xl border border-gray-200 p-6 shadow-sm">
+            <p class="text-xs font-semibold text-gray-500 uppercase">Sumbangan KDNK Pelancongan (2025)</p>
+            <p class="font-heading text-3xl sm:text-4xl font-extrabold text-[#0F4C3A] mt-2">RM323.0 Bilion</p>
+            <p class="text-xs text-gray-600 mt-1">Bersamaan 15.9% daripada keseluruhan KDNK negara</p>
+          </div>
+        </div>
+
+        <!-- Keadaan Semasa: Adaptasi vs Inovasi -->
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="bg-white rounded-2xl border border-gray-200 p-6">
+            <span class="inline-block px-2.5 py-1 rounded-md bg-gray-100 text-gray-700 text-xs font-bold mb-3">Penyelesaian Luar Negara: Mengadaptasi</span>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Aplikasi terjemahan antarabangsa sedia ada umumnya <strong>mengadaptasi</strong> model bahasa umum untuk terjemahan pantas. Namun, pendekatan ini cenderung menterjemah secara literal dan kurang peka terhadap variasi dialek negeri serta adab komunikasi tempatan di Malaysia.
+            </p>
+          </div>
+          <div class="bg-emerald-50/70 rounded-2xl border border-emerald-200 p-6">
+            <span class="inline-block px-2.5 py-1 rounded-md bg-[#0F4C3A] text-white text-xs font-bold mb-3">Pendekatan Gema-Lokal: Menginovasi</span>
+            <p class="text-sm text-gray-700 leading-relaxed">
+              Berbanding penyelesaian tempatan sedia ada yang masih terhad kepada direktori statik, <strong>Gema-Lokal menginovasi</strong> sistem ejen pelancongan pintar berasaskan <em>Agentic AI</em> yang menggabungkan pengecaman dialek, kesedaran lokasi, dan panduan budaya secara bersepadu.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4.0 Objektif (Kata Kerja Spesifik) -->
+      <div class="space-y-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-[#D97706]">4.0 Objektif Projek</span>
+          <h2 class="font-heading text-2xl sm:text-3xl font-bold text-gray-900 mt-1">Matlamat Utama Pembangunan Sistem</h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-white rounded-2xl border border-gray-200 p-6 shadow-sm">
+            <div class="w-10 h-10 rounded-xl bg-[#0F4C3A] text-white font-heading font-bold flex items-center justify-center mb-4">1</div>
+            <p class="text-sm text-gray-700 leading-relaxed">
+              <strong class="text-[#0F4C3A]">Membangunkan</strong> sistem <em>Agentic AI</em> yang mampu mengecam dialek pertuturan dan menyesuaikan terjemahan mengikut konteks lokasi pengguna.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl border border-gray-200 p-6 shadow-sm">
+            <div class="w-10 h-10 rounded-xl bg-[#D97706] text-white font-heading font-bold flex items-center justify-center mb-4">2</div>
+            <p class="text-sm text-gray-700 leading-relaxed">
+              <strong class="text-[#D97706]">Menyediakan</strong> modul panduan adab, etika sapaan, dan kesopanan budaya setempat bagi mengurangkan salah faham antara pelawat dengan komuniti tempatan.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl border border-gray-200 p-6 shadow-sm">
+            <div class="w-10 h-10 rounded-xl bg-[#0F4C3A] text-white font-heading font-bold flex items-center justify-center mb-4">3</div>
+            <p class="text-sm text-gray-700 leading-relaxed">
+              <strong class="text-[#0F4C3A]">Menghubungkan</strong> penyedia perkhidmatan pelancongan, agensi, dan komuniti tempatan dengan pengguna melalui sistem digital yang bersepadu.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 3. BUTIRAN SISTEM (SEKSYEN 6.1 - 6.5 DENGAN TAB INTERAKTIF) -->
+  <section id="sistem" class="py-16 lg:py-20 bg-white border-y border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-[#D97706]">6.0 Butiran Projek &amp; Seni Bina Sistem</span>
+        <h2 class="font-heading text-2xl sm:text-3xl font-bold text-gray-900 mt-1">Spesifikasi Teknikal, Bahan &amp; Kaedah Pembangunan</h2>
+      </div>
+
+      <!-- Tab Buttons -->
+      <div class="flex flex-wrap gap-2">
+        <button onclick="openTab('tab-61')" id="btn-tab-61" class="tab-btn tab-active px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition">6.1 Pengenalan Produk</button>
+        <button onclick="openTab('tab-62')" id="btn-tab-62" class="tab-btn tab-inactive px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition">6.2 Reka Bentuk</button>
+        <button onclick="openTab('tab-63')" id="btn-tab-63" class="tab-btn tab-inactive px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition">6.3 Spesifikasi Agentic AI</button>
+        <button onclick="openTab('tab-64')" id="btn-tab-64" class="tab-btn tab-inactive px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition">6.4 Bahan &amp; Peralatan</button>
+        <button onclick="openTab('tab-65')" id="btn-tab-65" class="tab-btn tab-inactive px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition">6.5 Teknik Pembangunan</button>
+      </div>
+
+      <!-- Tab Contents -->
+      <div class="bg-[#FAF9F6] rounded-2xl border border-gray-200 p-6 sm:p-8">
+        <!-- 6.1 -->
+        <div id="tab-61" class="tab-panel space-y-3">
+          <h3 class="font-heading text-xl font-bold text-[#0F4C3A]">6.1 Pengenalan Produk</h3>
+          <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+            <strong>Gema-Lokal</strong> ialah sebuah sistem ejen pelancongan pintar dan penterjemahan dialek bersepadu yang dibangunkan oleh Gema Melayu Sdn. Bhd. bagi menyokong komunikasi antara pelawat dengan masyarakat tempatan di seluruh Malaysia. Sistem ini direka bentuk untuk mengenal pasti dialek pertuturan, mengesan konteks lokasi semasa pengguna, memahami maksud perbualan setempat, serta memberikan panduan budaya dan kesopanan tempatan secara automatik.
+          </p>
+        </div>
+
+        <!-- 6.2 -->
+        <div id="tab-62" class="tab-panel hidden space-y-3">
+          <h3 class="font-heading text-xl font-bold text-[#0F4C3A]">6.2 Reka Bentuk Antaramuka</h3>
+          <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+            Reka bentuk sistem menekankan kesederhanaan, kejelasan maklumat, dan kebolehcapaian melalui antaramuka bersih menggunakan <strong>Bahasa Melayu</strong> sebagai bahasa asas sistem, sambil menyediakan pilihan pertukaran bahasa bagi memudahkan pelawat antarabangsa. Susun atur skrin memisahkan input pertuturan/teks, hasil terjemahan mengikut konteks dialek, serta kotak panduan adab setempat agar mudah dibaca dengan pantas di lapangan.
+          </p>
+        </div>
+
+        <!-- 6.3 -->
+        <div id="tab-63" class="tab-panel hidden space-y-4">
+          <h3 class="font-heading text-xl font-bold text-[#0F4C3A]">6.3 Spesifikasi Utama Kecerdasan Buatan Agentif</h3>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="bg-white p-4 rounded-xl border border-gray-200">
+              <h4 class="font-heading font-bold text-sm text-[#0F4C3A]">1. Kesedaran Lokasi</h4>
+              <p class="text-xs text-gray-600 mt-1">Mengesan lokasi atau kawasan pelancongan pengguna secara automatik bagi memilih rujukan dialek dan konteks persekitaran yang tepat.</p>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-gray-200">
+              <h4 class="font-heading font-bold text-sm text-[#0F4C3A]">2. Pengecaman Dialek</h4>
+              <p class="text-xs text-gray-600 mt-1">Mengenal pasti variasi dialek pertuturan setempat (Utara, Pantai Timur, Selatan, Sabah, dan Sarawak) daripada input suara atau teks.</p>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-gray-200">
+              <h4 class="font-heading font-bold text-sm text-[#0F4C3A]">3. Pemahaman Konteks</h4>
+              <p class="text-xs text-gray-600 mt-1">Mentafsir maksud perbualan dan ungkapan tempatan berdasarkan situasi sebenar, bukan terjemahan literal perkataan demi perkataan.</p>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-gray-200">
+              <h4 class="font-heading font-bold text-sm text-[#0F4C3A]">4. Terjemahan Adaptif</h4>
+              <p class="text-xs text-gray-600 mt-1">Menyesuaikan gaya dan pilihan terjemahan mengikut konteks perbualan, tahap formaliti, serta bahasa pilihan pengguna.</p>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-gray-200">
+              <h4 class="font-heading font-bold text-sm text-[#0F4C3A]">5. Bantuan Budaya</h4>
+              <p class="text-xs text-gray-600 mt-1">Menyediakan penerangan ringkas berkaitan adat, etika sapaan, dan kesopanan masyarakat setempat bagi mengelakkan salah faham.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6.4 -->
+        <div id="tab-64" class="tab-panel hidden space-y-4">
+          <h3 class="font-heading text-xl font-bold text-[#0F4C3A]">6.4 Bahan dan Peralatan Sistem</h3>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse bg-white rounded-xl overflow-hidden border border-gray-200 text-sm">
+              <thead class="bg-[#0F4C3A] text-white">
+                <tr>
+                  <th class="p-3.5">Kategori</th>
+                  <th class="p-3.5">Komponen / Bahan</th>
+                  <th class="p-3.5">Fungsi Utama dalam Sistem</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-200 text-gray-700">
+                <tr>
+                  <td class="p-3.5 font-semibold">Infrastruktur Awan</td>
+                  <td class="p-3.5">Pelayan awan &amp; storan awan selamat</td>
+                  <td class="p-3.5">Mengehos pangkalan data, antara muka pengaturcaraan aplikasi, korpus dialek, dan data budaya.</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Latihan &amp; Pengujian</td>
+                  <td class="p-3.5">Persekitaran unit pemprosesan grafik (GPU) awan &amp; peranti mudah alih ujian</td>
+                  <td class="p-3.5">Melatih model bahasa dan pertuturan dialek serta menguji prestasi sistem dan audio di lapangan.</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Perisian &amp; AI</td>
+                  <td class="p-3.5">Enjin kecerdasan buatan agentif, model bahasa/pertuturan &amp; perisian reka bentuk antaramuka</td>
+                  <td class="p-3.5">Mengecam dialek, memahami konteks, menjana terjemahan adaptif, dan menyusun paparan pengguna.</td>
+                </tr>
+                <tr>
+                  <td class="p-3.5 font-semibold">Lokasi &amp; Data</td>
+                  <td class="p-3.5">Perkhidmatan geolokasi, korpus dialek tempatan &amp; pangkalan data budaya</td>
+                  <td class="p-3.5">Menyokong kesedaran lokasi serta membekalkan rujukan dialek, ungkapan, dan adab setempat.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 6.5 -->
+        <div id="tab-65" class="tab-panel hidden space-y-3">
+          <h3 class="font-heading text-xl font-bold text-[#0F4C3A]">6.5 Teknik Pembangunan</h3>
+          <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+            Pembangunan sistem <strong>Gema-Lokal</strong> menggunakan pendekatan kejuruteraan perisian bermodul yang menggabungkan pemprosesan audio dan bahasa dengan kerangka kecerdasan buatan agentif. Korpus pertuturan dan teks dialek dikumpul, dibersihkan, dan dilabelkan mengikut konteks serta kawasan bagi melatih dan menala halus model pengecaman pertuturan sebelum diintegrasikan dengan modul kesedaran lokasi serta pangkalan data budaya.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SIMULASI TERJEMAHAN DIALEK INTERAKTIF -->
+  <section id="demo" class="py-16 lg:py-20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-xs font-bold uppercase tracking-wider text-[#D97706]">Demonstrasi Sistem</span>
+        <h2 class="font-heading text-2xl sm:text-3xl font-bold text-gray-900 mt-1">Simulasi Pengecaman Dialek &amp; Bantuan Budaya</h2>
+        <p class="text-sm text-gray-600 mt-2">Pilih wilayah di bawah untuk melihat bagaimana <em>Agentic AI</em> Gema-Lokal mentafsir dialek, maksud konteks, dan adab tempatan.</p>
+      </div>
+
+      <!-- Pilihan Wilayah -->
+      <div class="flex flex-wrap justify-center gap-2">
+        <button onclick="selectDialect('kelantan')" id="dial-kelantan" class="dial-btn px-4 py-2 rounded-xl text-sm font-semibold bg-[#0F4C3A] text-white transition">Kelantan (Pantai Timur)</button>
+        <button onclick="selectDialect('kedah')" id="dial-kedah" class="dial-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-gray-300 text-gray-700 hover:border-[#0F4C3A] transition">Kedah (Utara)</button>
+        <button onclick="selectDialect('sabah')" id="dial-sabah" class="dial-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-gray-300 text-gray-700 hover:border-[#0F4C3A] transition">Sabah</button>
+        <button onclick="selectDialect('sarawak')" id="dial-sarawak" class="dial-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-gray-300 text-gray-700 hover:border-[#0F4C3A] transition">Sarawak</button>
+      </div>
+
+      <!-- Kotak Paparan Demo -->
+      <div class="bg-white rounded-2xl border border-gray-200 shadow-md overflow-hidden">
+        <div class="bg-[#0F4C3A] text-white px-6 py-3 flex flex-wrap items-center justify-between gap-2 text-xs">
+          <span id="demo-location" class="font-semibold">📍 Kesedaran Lokasi: Pasar Siti Khadijah, Kota Bharu, Kelantan</span>
+          <span class="bg-amber-500 text-white px-2.5 py-0.5 rounded font-bold">Bahasa Asas: Melayu (Pilihan Terjemahan Tersedia)</span>
+        </div>
+
+        <div class="p-6 sm:p-8 grid md:grid-cols-2 gap-6">
+          <div class="space-y-4">
+            <div class="p-4 rounded-xl bg-[#FAF9F6] border border-gray-200">
+              <p class="text-xs font-semibold text-gray-500 mb-1">Ungkapan Dialek Tempatan:</p>
+              <p id="demo-input" class="font-heading text-lg font-bold text-gray-900">“Buleh tawar sikit ko kak? Ambo nok beli banyok ni.”</p>
+            </div>
+            <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200">
+              <p class="text-xs font-semibold text-[#0F4C3A] mb-1">Terjemahan Adaptif (Bahasa Melayu Standard):</p>
+              <p id="demo-bm" class="text-sm font-semibold text-gray-900">“Boleh kurangkan harga sedikit, kakak? Saya hendak beli dalam kuantiti yang banyak.”</p>
+              <p class="text-xs font-semibold text-gray-500 mt-3 mb-1">Pilihan Terjemahan Antarabangsa (Inggeris):</p>
+              <p id="demo-en" class="text-sm text-gray-700 italic">“Could you give a slight discount, sis? I’m planning to buy quite a few items.”</p>
+            </div>
+          </div>
+
+          <div class="p-5 rounded-xl bg-amber-50/90 border border-amber-200 flex flex-col justify-between space-y-4">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-amber-800 mb-2">💡 Bantuan Budaya &amp; Etika Setempat</p>
+              <p id="demo-culture" class="text-sm text-amber-950 leading-relaxed">
+                Dalam budaya jual beli di Kelantan, panggilan hormat seperti <em>“Kak”</em> atau <em>“Mok Cik”</em> amat digalakkan sebelum memulakan tawar-menawar. Gunakan nada lembut dan sopan kerana tawar-menawar dianggap interaksi sosial yang mesra.
+              </p>
+            </div>
+            <div class="text-xs text-amber-800 border-t border-amber-200 pt-3">
+              <strong>Analisis Konteks AI:</strong> Situasi rundingan harga di pasar komuniti (Formaliti: Mesra &amp; Hormat).
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PELAKSANAAN PROJEK (SEKSYEN 7.1 CARTA GANTT) -->
+  <section id="pelaksanaan" class="py-16 lg:py-20 bg-white border-y border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-[#D97706]">7.0 Pelaksanaan Projek</span>
+        <h2 class="font-heading text-2xl sm:text-3xl font-bold text-gray-900 mt-1">7.1 Pelan Kerja Tahunan (Carta Gantt)</h2>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-gray-200 shadow-sm">
+        <table class="w-full text-xs sm:text-sm text-center border-collapse bg-white">
+          <thead class="bg-[#0F4C3A] text-white">
+            <tr>
+              <th class="p-3.5 text-left min-w-[220px]">Aktiviti / Bulan</th>
+              <th class="p-2.5">Jan</th><th class="p-2.5">Feb</th><th class="p-2.5">Mac</th>
+              <th class="p-2.5">Apr</th><th class="p-2.5">Mei</th><th class="p-2.5">Jun</th>
+              <th class="p-2.5">Jul</th><th class="p-2.5">Ogos</th><th class="p-2.5">Sep</th>
+              <th class="p-2.5">Okt</th><th class="p-2.5">Nov</th><th class="p-2.5">Dis</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-gray-200">
+            <tr>
+              <td class="p-3.5 text-left font-semibold text-gray-800">Perancangan &amp; Kajian Awal</td>
+              <td class="bg-amber-500/85"></td><td class="bg-amber-500/85"></td>
+              <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="p-3.5 text-left font-semibold text-gray-800">Pembangunan &amp; Reka Bentuk</td>
+              <td></td><td></td>
+              <td class="bg-[#0F4C3A]/85"></td><td class="bg-[#0F4C3A]/85"></td><td class="bg-[#0F4C3A]/85"></td>
+              <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="p-3.5 text-left font-semibold text-gray-800">Pelaksanaan &amp; Pembinaan Sistem</td>
+              <td></td><td></td><td></td><td></td><td></td>
+              <td class="bg-amber-500/85"></td><td class="bg-amber-500/85"></td><td class="bg-amber-500/85"></td>
+              <td></td><td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="p-3.5 text-left font-semibold text-gray-800">Pengujian &amp; Penilaian Dialek</td>
+              <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+              <td class="bg-[#0F4C3A]/85"></td><td class="bg-[#0F4C3A]/85"></td>
+              <td></td><td></td>
+            </tr>
+            <tr>
+              <td class="p-3.5 text-left font-semibold text-gray-800">Pelancaran &amp; Penyelenggaraan</td>
+              <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+              <td class="bg-amber-500/85"></td><td class="bg-amber-500/85"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PROSPEK PROJEK (SEKSYEN 8.1 KUMPULAN SASARAN KLIEN, 8.2 KERJASAMA, 8.3 JADUAL SWOT) -->
+  <section id="prospek" class="py-16 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-[#D97706]">8.0 Prospek &amp; Kebolehpasaran Projek</span>
+        <h2 class="font-heading text-2xl sm:text-3xl font-bold text-gray-900 mt-1">Kumpulan Sasaran Klien, Rakan Strategik &amp; Analisis SWOT</h2>
+      </div>
+
+      <!-- 8.1 Kumpulan Sasaran (Fokus Klien Sektor Pelancongan) -->
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm">
+          <span class="text-xs font-bold text-[#0F4C3A] uppercase">8.1 Klien Industri Pelancongan</span>
+          <h3 class="font-heading font-bold text-lg text-gray-900 mt-1">Agensi Pelancongan &amp; Perhotelan</h3>
+          <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+            Operator pakej lawatan, hotel, dan pengusaha inap desa yang melanggan sistem bagi meningkatkan mutu layanan pelanggan antarabangsa serta domestik.
+          </p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm">
+          <span class="text-xs font-bold text-[#D97706] uppercase">8.1 Klien Pengurusan Destinasi</span>
+          <h3 class="font-heading font-bold text-lg text-gray-900 mt-1">Pusat Informasi &amp; Penganjur Acara</h3>
+          <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+            Badan pengurusan destinasi, pusat informasi pelancongan, dan penganjur acara kebudayaan yang memerlukan bantuan komunikasi setempat bersepadu.
+          </p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm">
+          <span class="text-xs font-bold text-[#0F4C3A] uppercase">8.1 Klien Komuniti &amp; Perusahaan</span>
+          <h3 class="font-heading font-bold text-lg text-gray-900 mt-1">Koperasi &amp; Pelancongan Komuniti</h3>
+          <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+            Persatuan pelancongan komuniti dan perusahaan tempatan yang ingin memperluas capaian perkhidmatan kepada pelawat luar.
+          </p>
+        </div>
+      </div>
+
+      <!-- 8.2 Jalinan Kerjasama -->
+      <div class="bg-white p-6 rounded-2xl border border-gray-200">
+        <h3 class="font-heading font-bold text-base text-gray-900 mb-4">8.2 Jalinan Kerjasama Strategik</h3>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm font-semibold text-[#0F4C3A]">
+          <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200">Kementerian Pelancongan, Seni dan Budaya (MOTAC)</div>
+          <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200">Tourism Malaysia &amp; Agensi Pelancongan</div>
+          <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200">Institusi Pengajian Tinggi (Penyelidikan Dialek)</div>
+          <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200">Komuniti Tempatan &amp; Persatuan Kebudayaan</div>
+        </div>
+      </div>
+
+      <!-- 8.3 Kebolehpasaran Projek: Jadual SWOT -->
+      <div class="space-y-3">
+        <h3 class="font-heading font-bold text-xl text-gray-900">8.3 Analisis Kebolehpasaran Projek (Jadual SWOT)</h3>
+        <div class="overflow-x-auto rounded-2xl border border-gray-200 shadow-sm">
+          <table class="w-full text-left border-collapse bg-white text-sm">
+            <thead class="bg-[#0F4C3A] text-white">
+              <tr>
+                <th class="p-4 w-1/4">Dimensi SWOT</th>
+                <th class="p-4">Ringkasan Strategik</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200 text-gray-700">
+              <tr>
+                <td class="p-4 font-bold text-[#0F4C3A]">Strengths (Kekuatan)</td>
+                <td class="p-4">Memfokuskan pengecaman dialek tempatan, konteks lokasi, dan panduan budaya secara bersepadu menggunakan kecerdasan buatan agentif.</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-bold text-amber-700">Weaknesses (Kelemahan)</td>
+                <td class="p-4">Memerlukan kos pembangunan sistem, infrastruktur awan, dan penyediaan data dialek yang menyeluruh pada peringkat awal.</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-bold text-[#0F4C3A]">Opportunities (Peluang)</td>
+                <td class="p-4">Jumlah ketibaan pelawat antarabangsa yang tinggi (42.2 juta pada 2025) serta dorongan pendigitalan sektor pelancongan negara.</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-bold text-amber-700">Threats (Ancaman)</td>
+                <td class="p-4">Persaingan aplikasi terjemahan umum sedia ada serta cabaran ketepatan dialek dalam persekitaran pertuturan sebenar yang bising.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. SUMBER KEWANGAN (SEKSYEN 9.0: SISTEM, SEIMBANG RM81,000, TANPA GAJI PEKERJA) -->
+  <section id="kewangan" class="py-16 lg:py-20 bg-white border-y border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      <div class="max-w-3xl">
+        <span class="text-xs font-bold uppercase tracking-wider text-[#D97706]">9.0 Sumber Kewangan</span>
+        <h2 class="font-heading text-2xl sm:text-3xl font-bold text-gray-900 mt-1">Unjuran Kewangan Pembangunan Sistem (Seimbang)</h2>
+        <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+          Peruntukan kewangan dirangka berdasarkan pembangunan sebuah <strong>sistem bersepadu</strong> (merangkumi enjin kecerdasan buatan agentif, pemprosesan dialek, pangkalan data budaya, dan infrastruktur awan berprestasi tinggi). Jumlah anggaran pendapatan ditetapkan seimbang dengan anggaran perbelanjaan pada <strong>RM81,000.00</strong> tanpa melibatkan kos gaji pekerja.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8">
+        <!-- 9.1 Anggaran Pendapatan -->
+        <div class="bg-[#FAF9F6] rounded-2xl border border-gray-200 overflow-hidden shadow-sm">
+          <div class="bg-[#0F4C3A] text-white px-5 py-4 flex justify-between items-center">
+            <h3 class="font-heading font-bold text-base">9.1 Anggaran Pendapatan</h3>
+            <span class="text-xs bg-amber-500 text-white px-2.5 py-1 rounded font-bold">RM81,000.00</span>
+          </div>
+          <table class="w-full text-sm text-left border-collapse">
+            <tbody class="divide-y divide-gray-200">
+              <tr>
+                <td class="p-4 font-medium text-gray-800">Modal Awal Syarikat</td>
+                <td class="p-4 text-right font-semibold">RM25,000.00</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-medium text-gray-800">Geran Inovasi dan Dana Pembangunan</td>
+                <td class="p-4 text-right font-semibold">RM26,000.00</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-medium text-gray-800">Langganan Sistem oleh Klien Pelancongan (B2B)</td>
+                <td class="p-4 text-right font-semibold">RM18,000.00</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-medium text-gray-800">Kerjasama dan Integrasi Rakan Strategik</td>
+                <td class="p-4 text-right font-semibold">RM12,000.00</td>
+              </tr>
+              <tr class="bg-emerald-50 font-bold text-[#0F4C3A]">
+                <td class="p-4">JUMLAH ANGGARAN PENDAPATAN</td>
+                <td class="p-4 text-right">RM81,000.00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 9.2 Anggaran Perbelanjaan -->
+        <div class="bg-[#FAF9F6] rounded-2xl border border-gray-200 overflow-hidden shadow-sm">
+          <div class="bg-[#D97706] text-white px-5 py-4 flex justify-between items-center">
+            <h3 class="font-heading font-bold text-base">9.2 Anggaran Perbelanjaan (Tanpa Gaji Pekerja)</h3>
+            <span class="text-xs bg-[#0F4C3A] text-white px-2.5 py-1 rounded font-bold">RM81,000.00</span>
+          </div>
+          <table class="w-full text-sm text-left border-collapse">
+            <tbody class="divide-y divide-gray-200">
+              <tr>
+                <td class="p-4 font-medium text-gray-800">Pembangunan Sistem &amp; Integrasi Kecerdasan Buatan Agentif</td>
+                <td class="p-4 text-right font-semibold">RM28,000.00</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-medium text-gray-800">Infrastruktur Pelayan Awan dan GPU</td>
+                <td class="p-4 text-right font-semibold">RM15,000.00</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-medium text-gray-800">Pengumpulan dan Pemprosesan Data Dialek</td>
+                <td class="p-4 text-right font-semibold">RM14,000.00</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-medium text-gray-800">Pemasaran dan Pelancaran Sistem kepada Klien</td>
+                <td class="p-4 text-right font-semibold">RM9,000.00</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-medium text-gray-800">Peranti Ujian dan Peralatan Sokongan</td>
+                <td class="p-4 text-right font-semibold">RM7,000.00</td>
+              </tr>
+              <tr>
+                <td class="p-4 font-medium text-gray-800">Pentadbiran, Pematuhan dan Kontingensi</td>
+                <td class="p-4 text-right font-semibold">RM8,000.00</td>
+              </tr>
+              <tr class="bg-amber-50 font-bold text-amber-900">
+                <td class="p-4">JUMLAH ANGGARAN PERBELANJAAN</td>
+                <td class="p-4 text-right">RM81,000.00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. JAWATANKUASA & RUJUKAN (SEKSYEN 5.0 & 12.0) -->
+  <section id="pasukan" class="py-16 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-[#D97706]">5.0 Penentuan Tugas</span>
+        <h2 class="font-heading text-2xl sm:text-3xl font-bold text-gray-900 mt-1">5.1 Jawatankuasa Pelaksana Gema Melayu Sdn. Bhd.</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm">
+          <span class="inline-block px-2.5 py-1 rounded bg-emerald-50 text-[#0F4C3A] text-xs font-bold mb-3">Pengarah Syarikat</span>
+          <h3 class="font-heading font-bold text-base text-gray-900">Nur Shafiqa binti Syafri</h3>
+          <p class="text-xs text-gray-500 mt-1">No. Matrik: 2518912</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm">
+          <span class="inline-block px-2.5 py-1 rounded bg-amber-50 text-amber-800 text-xs font-bold mb-3">Pengurus Projek</span>
+          <h3 class="font-heading font-bold text-base text-gray-900">Muhammad Wafiq bin Shahrin</h3>
+          <p class="text-xs text-gray-500 mt-1">Penyelarasan Pembangunan Sistem</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm">
+          <span class="inline-block px-2.5 py-1 rounded bg-emerald-50 text-[#0F4C3A] text-xs font-bold mb-3">Pengurus Kewangan</span>
+          <h3 class="font-heading font-bold text-base text-gray-900">'Ainan Nur 'Iffah binti Abd Hamid</h3>
+          <p class="text-xs text-gray-500 mt-1">No. Matrik: 2314928</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm">
+          <span class="inline-block px-2.5 py-1 rounded bg-amber-50 text-amber-800 text-xs font-bold mb-3">Pengurus Pentadbiran</span>
+          <h3 class="font-heading font-bold text-base text-gray-900">Iffah Batrisyia binti Sylvester</h3>
+          <p class="text-xs text-gray-500 mt-1">No. Matrik: 2411976</p>
+        </div>
+      </div>
+
+      <!-- 12.0 Rujukan -->
+      <div class="bg-white p-6 sm:p-8 rounded-2xl border border-gray-200 space-y-3">
+        <h3 class="font-heading font-bold text-lg text-gray-900">12.0 Rujukan Utama</h3>
+        <ol class="list-decimal list-inside space-y-2 text-xs sm:text-sm text-gray-600 leading-relaxed">
+          <li>Abou Ali, M. (2025). <em>Agentic AI: A comprehensive survey of architectures, applications, and future directions</em>. arXiv. https://arxiv.org/abs/2510.25445</li>
+          <li>Kementerian Ekonomi Malaysia. (2025). <em>Rancangan Malaysia Ketiga Belas (RMK13): Melakar semula pembangunan (2026–2030)</em>. https://rmk13.ekonomi.gov.my/</li>
+          <li>Kementerian Sains, Teknologi dan Inovasi (MOSTI) &amp; Yayasan Inovasi Malaysia (YIM). (2026). <em>Program Inisiatif Inovasi Sosial Malaysia (MyIS Komuniti)</em>. https://myiskomuniti.innomap.my/</li>
+          <li>Ministry of Digital Malaysia. (2026). <em>AI Nation 2030: National AI Action Plan 2026–2030</em>. https://ai.gov.my/aiactionplan2030/</li>
+          <li>Ministry of Tourism, Arts and Culture Malaysia (MOTAC). (2026). <em>Portal Rasmi Kementerian Pelancongan, Seni dan Budaya Malaysia</em>. https://www.motac.gov.my/</li>
+          <li>Tan, T.-P., Qin, L., Samson Juan, S. F., &amp; Khaw, J. Y. M. (2024). Low resource Malay dialect automatic speech recognition modeling using transfer learning from a standard Malay model. <em>Pertanika Journal of Science &amp; Technology</em>, 32(4), 1545–1563.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0F4C3A] text-emerald-100 py-10 border-t border-emerald-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <div>
+        <p class="font-heading font-bold text-white text-base">Gema-Lokal • Gema Melayu Sdn. Bhd.</p>
+        <p class="text-emerald-200 mt-1">LMBD 2204: Bahasa Melayu Kerjaya (Sains dan Teknologi) • UIAM • Pengajar: Amirulhakim bin Jalil</p>
+      </div>
+      <div class="text-center sm:text-right">
+        <p>E-mel: <a href="mailto:Gemamelayu@gmail.com" class="text-amber-300 underline">Gemamelayu@gmail.com</a></p>
+        <p class="text-emerald-300 mt-1">© 2026 Gema Melayu Sdn. Bhd.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT INTERAKTIF -->
+  <script>
+    // 1. Fungsi Tab Seksyen 6.0
+    function openTab(tabId) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById(tabId).classList.remove('hidden');
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('tab-active');
+        btn.classList.add('tab-inactive');
+      });
+      const activeBtn = document.getElementById('btn-' + tabId);
+      activeBtn.classList.remove('tab-inactive');
+      activeBtn.classList.add('tab-active');
+    }
+
+    // 2. Fungsi Simulasi Dialek
+    const dialectData = {
+      kelantan: {
+        location: "📍 Kesedaran Lokasi: Pasar Siti Khadijah, Kota Bharu, Kelantan",
+        input: "“Buleh tawar sikit ko kak? Ambo nok beli banyok ni.”",
+        bm: "“Boleh kurangkan harga sedikit, kakak? Saya hendak beli dalam kuantiti yang banyak.”",
+        en: "“Could you give a slight discount, sis? I’m planning to buy quite a few items.”",
+        culture: "Dalam budaya jual beli di Kelantan, panggilan hormat seperti “Kak” atau “Mok Cik” amat digalakkan sebelum memulakan tawar-menawar. Gunakan nada lembut dan sopan kerana tawar-menawar dianggap interaksi sosial yang mesra."
+      },
+      kedah: {
+        location: "📍 Kesedaran Lokasi: Pekan Rabu, Alor Setar, Kedah",
+        input: "“Hangpa nak pi mana satgi? Jom pekena laksa dulu.”",
+        bm: "“Kamu semua hendak pergi ke mana sebentar lagi? Mari makan laksa dahulu.”",
+        en: "“Where are you all heading shortly? Let’s grab some laksa first.”",
+        culture: "Perkataan “hangpa” (kamu semua) dan “satgi” (sebentar lagi) ialah sapaan biasa yang mesra di Kedah dan wilayah Utara. Pelawat digalakkan membalas ajakan makan dengan senyuman atau ucapan terima kasih yang sopan."
+      },
+      sabah: {
+        location: "📍 Kesedaran Lokasi: Pasar Filipina, Kota Kinabalu, Sabah",
+        input: "“Bah, mari sini dulu bah! Ini hasil laut segar baru naik.”",
+        bm: "“Mari ke sini dahulu! Ini hasil laut segar yang baru sahaja tiba.”",
+        en: "“Come on over here! These are fresh seafood catches that just arrived.”",
+        culture: "Partikel “bah” di Sabah berfungsi sebagai penegasan mesra atau ajakan ramah dan bukan bermaksud kasar. Masyarakat Sabah sangat menghargai sapaan sopan serta pertanyaan ringkas sebelum memilih barangan."
+      },
+      sarawak: {
+        location: "📍 Kesedaran Lokasi: Tebingan Sungai Kuching (Waterfront), Sarawak",
+        input: "“Kamek maok nanyak jalan ke Kampung Budaya, jauh sik dari sitok?”",
+        bm: "“Saya hendak bertanya arah ke Kampung Budaya, adakah jauh dari sini?”",
+        en: "“I would like to ask for directions to the Cultural Village—is it far from here?”",
+        culture: "Dalam dialek Melayu Sarawak, “kamek” bermaksud saya manakala “kitak” ialah panggilan sopan untuk awak/anda. Menggunakan “kitak” ketika bertanya arah menunjukkan rasa hormat kepada penduduk tempatan."
+      }
+    };
+
+    function selectDialect(region) {
+      const data = dialectData[region];
+      document.getElementById('demo-location').textContent = data.location;
+      document.getElementById('demo-input').textContent = data.input;
+      document.getElementById('demo-bm').textContent = data.bm;
+      document.getElementById('demo-en').textContent = data.en;
+      document.getElementById('demo-culture').textContent = data.culture;
+
+      document.querySelectorAll('.dial-btn').forEach(btn => {
+        btn.className = "dial-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-gray-300 text-gray-700 hover:border-[#0F4C3A] transition";
+      });
+      document.getElementById('dial-' + region).className = "dial-btn px-4 py-2 rounded-xl text-sm font-semibold bg-[#0F4C3A] text-white transition";
+    }
+
+    // 3. Fungsi Penukar Bahasa Ringkas pada Hero
+    function setSiteLang(lang) {
+      const subtitle = document.querySelector('[data-ms]');
+      if (lang === 'en') {
+        subtitle.textContent = subtitle.getAttribute('data-en');
+        document.getElementById('btn-lang-en').className = "px-2.5 py-1 rounded bg-[#D97706] text-white transition";
+        document.getElementById('btn-lang-ms').className = "px-2.5 py-1 rounded text-emerald-200 hover:text-white transition";
+      } else {
+        subtitle.textContent = subtitle.getAttribute('data-ms');
+        document.getElementById('btn-lang-ms').className = "px-2.5 py-1 rounded bg-[#D97706] text-white transition";
+        document.getElementById('btn-lang-en').className = "px-2.5 py-1 rounded text-emerald-200 hover:text-white transition";
+      }
+    }
+  </script>
+</body>
+</html>
