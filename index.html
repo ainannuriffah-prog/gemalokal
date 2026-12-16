@@ -38,27 +38,18 @@
     .hero-bg {
       background-color: #173653;
   background-image:
-    /* Motif berlian / kelopak emas halus */
-    radial-gradient(circle at 20px 20px, rgba(228, 180, 91, 0.14) 2px, transparent 2.5px),
-    radial-gradient(circle at 60px 60px, rgba(22, 140, 131, 0.22) 2.5px, transparent 3px),
-    /* Garis tenunan / kisi batik halus */
-    repeating-linear-gradient(
-      45deg,
-      rgba(255, 255, 255, 0.03) 0px,
-      rgba(255, 255, 255, 0.03) 1px,
-      transparent 1px,
-      transparent 14px
-    ),
-    repeating-linear-gradient(
-      -45deg,
-      rgba(228, 180, 91, 0.04) 0px,
-      rgba(228, 180, 91, 0.04) 1px,
-      transparent 1px,
-      transparent 14px
-    ),
-    /* Lapisan kedalaman lembut supaya teks kekal jelas */
-    linear-gradient(135deg, rgba(23, 54, 83, 0.94) 0%, rgba(22, 140, 131, 0.88) 100%);
-  background-size: 80px 80px, 80px 80px, 28px 28px, 28px 28px, 100% 100%;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cpath d='M18 42 C38 14, 68 18, 76 46 C54 64, 28 60, 18 42 Z' stroke='%23E4B45B' stroke-opacity='0.18' stroke-width='1.2'/%3E%3Cpath d='M92 108 C118 82, 148 92, 146 124 C122 138, 98 128, 92 108 Z' stroke='%23FFFFFF' stroke-opacity='0.08' stroke-width='1.1'/%3E%3Cpath d='M0 132 Q40 108 80 132 T160 132' stroke='%23E4B45B' stroke-opacity='0.11' stroke-width='1'/%3E%3Cpath d='M0 24 Q45 48 90 24 T180 24' stroke='%23FFFFFF' stroke-opacity='0.06' stroke-width='1'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(135deg, rgba(23, 54, 83, 0.96) 0%, rgba(22, 140, 131, 0.88) 100%);
+  background-size: 160px 160px, 100% 100%;
+  background-repeat: repeat, no-repeat;
+}
+
+/* 2. Latar Cerah Organik: Alunan Kontur & Titik Botani Sangat Halus */
+.bg-organic-light {
+  background-color: #F8FAFC;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none'%3E%3Cpath d='M-20 55 C30 25, 65 85, 115 52 C145 32, 170 50, 200 42' stroke='%23168C83' stroke-opacity='0.08' stroke-width='1.2'/%3E%3Cpath d='M-10 135 C40 105, 80 155, 130 122 C155 106, 175 118, 195 112' stroke='%23173653' stroke-opacity='0.06' stroke-width='1.1'/%3E%3Cellipse cx='42' cy='30' rx='7' ry='4' transform='rotate(-22 42 30)' fill='%23E4B45B' fill-opacity='0.14'/%3E%3Cellipse cx='138' cy='146' rx='6' ry='3.5' transform='rotate(18 138 146)' fill='%23168C83' fill-opacity='0.11'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 180px 180px;
+  background-repeat: repeat;
 }
 
 /* 2. Tekstur Halus Untuk Latar Bahagian Cerah (Pilihan) */
