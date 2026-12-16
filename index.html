@@ -509,38 +509,76 @@
         </div>
 
         <!-- TAB 5: TEKNIK PEMBANGUNAN (Selaras Seksyen 6.5) -->
-        <div id="tab-tech" class="tab-panel hidden space-y-3">
-          <h3 class="text-xl text-[#173653]" data-i18n="tab_tech_h">Teknik Pembangunan</h3>
-          <div class="space-y-4 text-sm sm:text-base text-slate-700 leading-relaxed">
-            <li>
-        <strong>Pengecaman Suara ke Teks</strong><br>
-        Gema Lokal menggunakan teknologi Pengecaman Pertuturan Automatik (ASR) untuk menukar suara pengguna kepada teks sebelum proses terjemahan dijalankan.
-    </li>
+        <div id="tab-tech" class="tab-panel hidden space-y-5">
+  <div>
+    <h3 class="text-xl text-[#173653]" data-i18n="tab_tech_h">Teknik Pembangunan</h3>
+    <p class="text-xs sm:text-sm text-slate-600 mt-1" data-i18n="tab_tech_sub">
+      Lima proses teknikal utama yang menyokong terjemahan dialek, konteks, kamera, dan komunikasi dua hala dalam Gema Lokal.
+    </p>
+  </div>
 
-    <li>
-        <strong>Pengecaman Dialek Tempatan</strong><br>
-        Teks yang diperoleh dianalisis menggunakan Pemprosesan Bahasa Semula Jadi (NLP) dan AI bagi mengenal pasti dialek tempatan Malaysia seperti Kelantan, Terengganu, Kedah, Sabah dan Sarawak dengan mengambil kira konteks serta lokasi pengguna.
-    </li>
-
-    <li>
-        <strong>Penterjemahan Dialek</strong><br>
-        Setelah dialek dikenal pasti, sistem menterjemahkannya kepada Bahasa Melayu standard atau bahasa pilihan pengguna seperti Bahasa Inggeris, Mandarin dan Tamil berdasarkan maksud dan konteks ayat.
-    </li>
-
-    <li>
-        <strong>Penterjemahan Melalui Kamera</strong><br>
-        Pengguna boleh mengambil gambar teks dalam dialek tempatan. Teknologi OCR akan mengekstrak teks daripada imej sebelum sistem AI menganalisis dan menterjemahkannya.
-    </li>
-
-    <li>
-        <strong>Perbualan Suara Dua Hala</strong><br>
-        Sistem membolehkan pelancong dan masyarakat tempatan berkomunikasi secara langsung dengan terjemahan masa nyata yang dipaparkan dalam bentuk teks untuk memudahkan pemahaman kedua-dua pihak.
-    </li>
-</ol>
-        </div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+    <!-- 01 -->
+    <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-2xs space-y-1.5">
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-bold text-[#168C83]">01</span>
+        <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#168C83]/10 text-[#168C83]">ASR</span>
       </div>
+      <h4 class="text-sm text-[#173653]" data-i18n="tech1_h">Pengecaman Pertuturan &amp; Suara ke Teks</h4>
+      <p class="text-xs text-slate-600 leading-relaxed" data-i18n="tech1_p">
+        Suara melalui mikrofon telefon pintar diproses oleh AI menggunakan teknologi ASR untuk menukar pertuturan kepada teks sebelum analisis dialek dijalankan.
+      </p>
     </div>
-  </section>
+
+    <!-- 02 -->
+    <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-2xs space-y-1.5">
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-bold text-[#168C83]">02</span>
+        <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#173653]/10 text-[#173653]">NLP + Agentic AI</span>
+      </div>
+      <h4 class="text-sm text-[#173653]" data-i18n="tech2_h">Pengecaman &amp; Analisis Dialek Tempatan</h4>
+      <p class="text-xs text-slate-600 leading-relaxed" data-i18n="tech2_p">
+        Teks dianalisis dengan NLP dan dipadankan dengan pangkalan data dialek Malaysia (termasuk Kelantan, Terengganu, Kedah, Perlis, Pulau Pinang, Perak, Negeri Sembilan, Sabah &amp; Sarawak), diselaraskan oleh Agentic AI mengikut konteks serta lokasi pengguna (jika dibenarkan).
+      </p>
+    </div>
+
+    <!-- 03 -->
+    <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-2xs space-y-1.5">
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-bold text-[#168C83]">03</span>
+        <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#E4B45B]/25 text-[#173653]">Konteks</span>
+      </div>
+      <h4 class="text-sm text-[#173653]" data-i18n="tech3_h">Proses Penterjemahan Dialek</h4>
+      <p class="text-xs text-slate-600 leading-relaxed" data-i18n="tech3_p">
+        Berdasarkan konteks ayat dan panduan Agentic AI, dialek diterjemah ke Bahasa Melayu standard atau bahasa pilihan (Inggeris, Mandarin, Tamil) dan dipaparkan pada skrin telefon pintar.
+      </p>
+    </div>
+
+    <!-- 04 -->
+    <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-2xs space-y-1.5">
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-bold text-[#168C83]">04</span>
+        <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#168C83]/10 text-[#168C83]">OCR + AI</span>
+      </div>
+      <h4 class="text-sm text-[#173653]" data-i18n="tech4_h">Terjemahan Melalui Kamera</h4>
+      <p class="text-xs text-slate-600 leading-relaxed" data-i18n="tech4_p">
+        Kamera telefon pintar merakam papan tanda, notis, atau teks dialek; OCR mengecam aksara pada imej sebelum AI menganalisis dan menterjemahkannya.
+      </p>
+    </div>
+
+    <!-- 05 -->
+    <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-2xs space-y-1.5 sm:col-span-2 lg:col-span-2">
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-bold text-[#168C83]">05</span>
+        <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#E4B45B]/25 text-[#173653]">Dua Hala</span>
+      </div>
+      <h4 class="text-sm text-[#173653]" data-i18n="tech5_h">Perbualan Suara Dua Hala</h4>
+      <p class="text-xs text-slate-600 leading-relaxed" data-i18n="tech5_p">
+        Membolehkan pelancong dan masyarakat tempatan berbual secara langsung dengan pengecaman pertuturan kedua-dua pihak, diterjemah ke bahasa pilihan masing-masing, dan dipaparkan sebagai teks agar komunikasi lebih lancar tanpa terjemahan manual satu per satu.
+      </p>
+    </div>
+  </div>
+</div>
 
   <!-- SIMULASI TERJEMAHAN DIALEK -->
   <section id="demo" class="py-16 lg:py-20">
@@ -1339,6 +1377,17 @@ function renderAllSwot() {
         tab_spec: "Spesifikasi Sistem",
         tab_tools: "Bahan & Peralatan",
         tab_tech: "Teknik Pembangunan",
+        tab_tech_sub: "Lima proses teknikal utama yang menyokong terjemahan dialek, konteks, kamera, dan komunikasi dua hala dalam Gema Lokal.",
+        tech1_h: "Pengecaman Pertuturan & Suara ke Teks",
+        tech1_p: "Suara melalui mikrofon telefon pintar diproses oleh AI menggunakan teknologi ASR untuk menukar pertuturan kepada teks sebelum analisis dialek dijalankan.",
+        tech2_h: "Pengecaman & Analisis Dialek Tempatan",
+        tech2_p: "Teks dianalisis dengan NLP dan dipadankan dengan pangkalan data dialek Malaysia (termasuk Kelantan, Terengganu, Kedah, Perlis, Pulau Pinang, Perak, Negeri Sembilan, Sabah & Sarawak), diselaraskan oleh Agentic AI mengikut konteks serta lokasi pengguna (jika dibenarkan).",
+        tech3_h: "Proses Penterjemahan Dialek",
+        tech3_p: "Berdasarkan konteks ayat dan panduan Agentic AI, dialek diterjemah ke Bahasa Melayu standard atau bahasa pilihan (Inggeris, Mandarin, Tamil) dan dipaparkan pada skrin telefon pintar.",
+        tech4_h: "Terjemahan Melalui Kamera",
+        tech4_p: "Kamera telefon pintar merakam papan tanda, notis, atau teks dialek; OCR mengecam aksara pada imej sebelum AI menganalisis dan menterjemahkannya.",
+        tech5_h: "Perbualan Suara Dua Hala",
+        tech5_p: "Membolehkan pelancong dan masyarakat tempatan berbual secara langsung dengan pengecaman pertuturan kedua-dua pihak, diterjemah ke bahasa pilihan masing-masing, dan dipaparkan sebagai teks agar komunikasi lebih lancar tanpa terjemahan manual satu per satu.",
         tab_intro_h: "Pengenalan Produk",
         tab_intro_p: "Gema Lokal merupakan sebuah aplikasi mudah alih berasaskan teknologi Kecerdasan Buatan Agentif yang dibangunkan untuk membantu pelancong antarabangsa dan domestik berkomunikasi dengan masyarakat tempatan di Malaysia. Aplikasi ini berfungsi sebagai platform penterjemahan dua hala yang menterjemahkan bahasa asing kepada Bahasa Melayu (termasuk dialek, loghat, dan slanga tempatan) serta memahami konteks perbualan supaya hasil terjemahan lebih tepat dan selari dengan budaya setempat.",
         tab_design_h: "Reka Bentuk & Visual Antaramuka Aplikasi (UI)",
@@ -1510,6 +1559,17 @@ function renderAllSwot() {
         tab_spec: "System Specs",
         tab_tools: "Materials & Tools",
         tab_tech: "Development Technique",
+        tab_tech_sub: "Five core technical processes powering dialect translation, context awareness, camera scan, and two-way communication in Gema Lokal.",
+        tech1_h: "Speech Recognition & Speech-to-Text",
+        tech1_p: "Voice captured via the smartphone microphone is processed by AI using ASR to convert speech into text before dialect analysis begins.",
+        tech2_h: "Local Dialect Recognition & Analysis",
+        tech2_p: "Text is analyzed via NLP against Malaysian dialect databases (including Kelantan, Terengganu, Kedah, Perlis, Penang, Perak, Negeri Sembilan, Sabah & Sarawak), coordinated by Agentic AI using conversation context and user location (when permitted).",
+        tech3_h: "Dialect Translation Process",
+        tech3_p: "Guided by sentence context and Agentic AI, dialects are translated into standard Malay or a chosen language (English, Mandarin, Tamil) and displayed on screen.",
+        tech4_h: "Camera Translation",
+        tech4_p: "Smartphone cameras capture signs, notices, or dialect text; OCR extracts characters from the image before AI analyzes and translates them.",
+        tech5_h: "Two-Way Voice Conversation",
+        tech5_p: "Enables direct speech between tourists and locals across both speakers, translating into each person's preferred language with on-screen text for smoother flow without manual sentence-by-sentence translation.",
         tab_intro_h: "Product Overview",
         tab_intro_p: "Gema Lokal is an Agentic AI mobile application built to help international and domestic tourists communicate with local communities in Malaysia, supporting two-way translation across foreign languages and Malay (including dialects, accents, and slang) with context awareness.",
         tab_design_h: "Application Interface Design & Visuals (UI)",
