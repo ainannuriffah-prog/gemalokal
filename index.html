@@ -3,21 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gema Lokal | Sistem Ejen Pelancongan &amp; Terjemahan Dialek Pintar</title>
+  <title>Gema Lokal | Sistem Aplikasi Ejen Pelancongan &amp; Terjemahan Dialek</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
+    @font-face {
+      font-family: 'Glacial Indifference';
+      src: local('Glacial Indifference'), local('GlacialIndifference-Regular');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Glacial Indifference';
+      src: local('Glacial Indifference Bold'), local('GlacialIndifference-Bold');
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
     body {
-      font-family: 'Inter', sans-serif;
+      font-family: 'Glacial Indifference', 'Inter', sans-serif;
       background-color: #F8FAFC;
       color: #173653;
     }
-h1, h2, h3, h4, .font-heading {
-  font-family: 'Abril Fatface', serif;
-  letter-spacing: 0.01em;
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Abril Fatface', serif;
+      letter-spacing: 0.015em;
     }
     .hero-bg {
       background: linear-gradient(135deg, #173653 0%, #168C83 100%);
@@ -40,11 +55,17 @@ h1, h2, h3, h4, .font-heading {
   <header class="sticky top-0 z-50 bg-[#173653]/95 backdrop-blur border-b border-[#168C83]/40 text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
       <a href="#utama" class="flex items-center gap-2.5">
-        <div class="w-9 h-9 rounded-lg bg-[#E4B45B] flex items-center justify-center font-heading font-extrabold text-[#173653] text-lg shadow">
-          <img src="images/logo.jpg">
+        <img
+          src="images/logo.png"
+          alt="Logo Gema Melayu Sdn. Bhd."
+          onerror="this.style.display='none'; document.getElementById('logo-fallback').classList.remove('hidden');"
+          class="h-10 w-auto rounded-lg object-contain bg-white/95 p-1 shadow"
+        />
+        <div id="logo-fallback" class="hidden w-9 h-9 rounded-lg bg-[#E4B45B] flex items-center justify-center font-heading text-[#173653] text-lg shadow">
+          GL
         </div>
         <div>
-          <span class="font-heading font-bold text-lg tracking-tight">Gema Lokal</span>
+          <span class="font-heading text-lg tracking-tight">Gema Lokal</span>
           <span class="hidden sm:inline-block text-xs text-[#E4B45B] ml-2">Gema Melayu Sdn. Bhd.</span>
         </div>
       </a>
@@ -73,22 +94,22 @@ h1, h2, h3, h4, .font-heading {
   <section id="utama" class="hero-bg text-white py-16 lg:py-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
       <div class="lg:col-span-7 space-y-6">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#173653]/70 border border-[#E4B45B]/60 text-[#E4B45B] text-xs font-semibold" data-i18n="hero_badge">
-          ✨ Inovasi Digital Pelancongan Malaysia • Gema Melayu Sdn. Bhd.
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#173653]/75 border border-[#E4B45B]/60 text-[#E4B45B] text-xs font-semibold" data-i18n="hero_badge">
+          ✨ Sistem Aplikasi Pelancongan B2B • Gema Melayu Sdn. Bhd.
         </div>
 
-        <h1 class="font-heading text-3xl sm:text-5xl font-extrabold leading-tight">
-          <span class="text-[#E4B45B]">Gema Lokal:</span> <span data-i18n="hero_title">Sistem Ejen Pelancongan &amp; Terjemahan Dialek Pintar</span>
+        <h1 class="text-3xl sm:text-5xl leading-tight">
+          <span class="text-[#E4B45B]">Gema Lokal:</span> <span data-i18n="hero_title">Sistem Aplikasi Ejen Pelancongan &amp; Terjemahan Dialek</span>
         </h1>
 
         <p class="text-slate-100 text-base sm:text-lg leading-relaxed max-w-2xl" data-i18n="hero_desc">
-          Sistem bersepadu berasaskan Kecerdasan Buatan Agentif (Agentic AI) yang mengecam variasi dialek tempatan, mengesan konteks lokasi pelancong, dan membimbing adab serta kesopanan budaya Malaysia secara masa nyata.
+          Sistem aplikasi bersepadu berasaskan Kecerdasan Buatan Agentif (Agentic AI) yang memfokuskan pengecaman dialek tempatan, kesedaran lokasi, dan panduan budaya Malaysia untuk kegunaan syarikat pelancongan.
         </p>
 
-        <div class="bg-[#173653]/75 border border-white/15 rounded-xl p-4 text-sm text-slate-100">
-          <p class="font-semibold text-[#E4B45B] mb-1" data-i18n="name_why_title">Makna Nama Gema Lokal</p>
+        <div class="bg-[#173653]/75 border border-white/15 rounded-xl p-4 text-sm text-slate-100 space-y-1">
+          <p class="font-semibold text-[#E4B45B]" data-i18n="name_why_title">Justifikasi Nama Gema Lokal</p>
           <p data-i18n="name_why_desc">
-            Nama Gema Lokal menggabungkan dua elemen utama sistem: Gema merujuk kepada suara dan pertuturan dialek komuniti tempatan, manakala Lokal merujuk kepada konteks lokasi, adat, dan budaya setempat mengikut kawasan di Malaysia.
+            Gema Lokal menggabungkan dua dimensi utama tanpa sempang: Gema merujuk kepada suara dan pertuturan dialek komuniti tempatan, manakala Lokal merujuk kepada konteks lokasi, adat, dan kesopanan budaya setempat mengikut kawasan di Malaysia.
           </p>
         </div>
 
@@ -107,8 +128,8 @@ h1, h2, h3, h4, .font-heading {
         <div class="w-full max-w-sm bg-[#F8FAFC] text-[#173653] rounded-3xl shadow-2xl border-4 border-[#173653] overflow-hidden">
           <div class="bg-[#173653] text-white px-4 py-3 flex items-center justify-between">
             <div>
-              <p class="font-heading font-bold text-sm">Gema Lokal</p>
-              <p class="text-[11px] text-[#E4B45B]">📍 Lokasi: Kota Bharu, Kelantan</p>
+              <p class="font-heading text-sm">Gema Lokal</p>
+              <p class="text-[11px] text-[#E4B45B]" data-i18n="mock_loc">📍 Lokasi: Kota Bharu, Kelantan</p>
             </div>
             <div class="flex items-center gap-1 bg-[#168C83]/30 px-2 py-1 rounded-lg text-[11px] font-semibold border border-[#168C83]">
               <span class="text-[#E4B45B]">BM</span>
@@ -122,27 +143,27 @@ h1, h2, h3, h4, .font-heading {
           <div class="p-4 space-y-3 text-sm">
             <div class="bg-white p-3 rounded-xl border border-slate-200 shadow-sm">
               <div class="flex items-center justify-between text-xs text-slate-500 mb-1">
-                <span>Input Pertuturan (Dialek Kelantan)</span>
-                <span class="px-2 py-0.5 bg-[#168C83]/15 text-[#168C83] font-semibold rounded">Dikesan</span>
+                <span data-i18n="mock_in_lbl">Input Dialek Tempatan</span>
+                <span class="px-2 py-0.5 bg-[#168C83]/15 text-[#168C83] font-semibold rounded" data-i18n="mock_detected">Dikesan</span>
               </div>
               <p class="font-semibold text-[#173653]">“Guano gamok demo hari ni? Nok gi makey mano?”</p>
             </div>
 
             <div class="bg-[#168C83]/10 p-3 rounded-xl border border-[#168C83]/30">
-              <p class="text-xs font-semibold text-[#168C83] mb-1">Terjemahan Konteks (Bahasa Melayu / Pilihan):</p>
-              <p class="text-[#173653] font-medium">“Apa khabar awak hari ini? Hendak pergi makan di mana?”</p>
+              <p class="text-xs font-semibold text-[#168C83] mb-1" data-i18n="mock_out_lbl">Terjemahan (Bahasa Melayu / Bahasa Pilihan):</p>
+              <p class="text-[#173653] font-medium" data-i18n="mock_out_val">“Apa khabar awak hari ini? Hendak pergi makan di mana?”</p>
             </div>
 
             <div class="bg-[#E4B45B]/15 p-3 rounded-xl border border-[#E4B45B]/50">
-              <p class="text-xs font-bold text-[#173653] mb-1">💡 Panduan Budaya &amp; Kesopanan Setempat:</p>
-              <p class="text-xs text-slate-700 leading-relaxed">
-                Kata ganti diri “demo” digunakan secara mesra sesama kenalan di Kelantan. Gunakan nada ramah dan senyuman apabila membalas sapaan peniaga tempatan.
+              <p class="text-xs font-bold text-[#173653] mb-1" data-i18n="mock_tip_lbl">💡 Panduan Budaya Setempat:</p>
+              <p class="text-xs text-slate-700 leading-relaxed" data-i18n="mock_tip_val">
+                Kata ganti diri “demo” digunakan secara mesra sesama kenalan di Kelantan. Balas dengan nada ramah dan sopan ketika berinteraksi dengan komuniti setempat.
               </p>
             </div>
 
             <div class="pt-1 flex items-center justify-between text-xs text-slate-500 border-t border-slate-200">
-              <span>Mod: Ejen Pelancong Pintar</span>
-              <span class="text-[#168C83] font-semibold">● Aktif</span>
+              <span data-i18n="mock_mode">Mod: Sistem Aplikasi Pelancongan</span>
+              <span class="text-[#168C83] font-semibold" data-i18n="mock_active">● Aktif</span>
             </div>
           </div>
         </div>
@@ -159,17 +180,17 @@ h1, h2, h3, h4, .font-heading {
         <div class="grid lg:grid-cols-12 gap-8 items-center">
           <div class="lg:col-span-7 space-y-4">
             <span class="text-xs font-bold uppercase tracking-wider text-[#168C83]" data-i18n="about_tag">Profil Syarikat</span>
-            <h2 class="font-heading text-2xl sm:text-3xl font-bold text-[#173653]">Gema Melayu Sdn. Bhd.</h2>
+            <h2 class="text-2xl sm:text-3xl text-[#173653]">Gema Melayu Sdn. Bhd.</h2>
             <p class="text-slate-600 leading-relaxed" data-i18n="about_desc">
-              Gema Melayu Sdn. Bhd. (ditubuhkan pada tahun 2026) ialah syarikat teknologi dan inovasi digital yang berfokus kepada pembangunan sistem pintar berasaskan kecerdasan buatan bagi memudahkan komunikasi, memperkayakan sektor pelancongan, serta memelihara keunikan dialek dan budaya tempatan Malaysia.
+              Gema Melayu Sdn. Bhd. (ditubuhkan pada tahun 2026) ialah syarikat inovasi teknologi digital yang membangunkan sistem aplikasi pintar berasaskan kecerdasan buatan bagi menyokong komunikasi, memperkayakan perkhidmatan sektor pelancongan, serta memelihara keunikan dialek dan budaya tempatan Malaysia.
             </p>
             <div class="grid sm:grid-cols-2 gap-4 pt-2">
               <div class="p-4 rounded-xl bg-[#F8FAFC] border border-slate-200">
-                <h3 class="font-heading font-bold text-sm text-[#173653] mb-1" data-i18n="mission_title">Misi Syarikat</h3>
+                <h3 class="text-sm text-[#173653] mb-1" data-i18n="mission_title">Misi Syarikat</h3>
                 <p class="text-xs text-slate-600 leading-relaxed" data-i18n="mission_desc">Menghubungkan masyarakat melalui teknologi yang inovatif serta memelihara keunikan bahasa dan budaya tempatan.</p>
               </div>
               <div class="p-4 rounded-xl bg-[#F8FAFC] border border-slate-200">
-                <h3 class="font-heading font-bold text-sm text-[#168C83] mb-1" data-i18n="vision_title">Visi Syarikat</h3>
+                <h3 class="text-sm text-[#168C83] mb-1" data-i18n="vision_title">Visi Syarikat</h3>
                 <p class="text-xs text-slate-600 leading-relaxed" data-i18n="vision_desc">Menjadi sebuah syarikat inovasi digital yang memperkenalkan identiti dan kepelbagaian budaya Malaysia ke peringkat antarabangsa melalui teknologi moden.</p>
               </div>
             </div>
@@ -180,84 +201,84 @@ h1, h2, h3, h4, .font-heading {
               <img src="images/company-illustration.png" alt="Ilustrasi Gema Melayu dan Budaya Pelancongan Malaysia" onerror="this.style.display='none'; document.getElementById('fallback-company').classList.remove('hidden');" class="w-full h-48 object-cover rounded-xl mx-auto">
               <div id="fallback-company" class="hidden py-8 space-y-2">
                 <div class="w-12 h-12 mx-auto rounded-full bg-[#168C83]/15 text-[#173653] flex items-center justify-center font-bold text-lg">🖼️</div>
-                <p class="text-xs font-semibold text-[#173653]">Ruang Gambar / Ilustrasi Syarikat</p>
-                <p class="text-[11px] text-slate-500">Muat naik fail ke <code>images/company-illustration.png</code> di GitHub</p>
+                <p class="text-xs font-semibold text-[#173653]" data-i18n="img_company_lbl">Ruang Gambar / Ilustrasi Syarikat</p>
+                <p class="text-[11px] text-slate-500"><code>images/company-illustration.png</code></p>
               </div>
               <div class="text-left text-xs text-slate-600 space-y-1 pt-2 border-t border-slate-200">
-                <p><strong>Bentuk Perniagaan:</strong> Sendirian Berhad (2026)</p>
-                <p><strong>E-mel Rasmi:</strong> Gemamelayu@gmail.com</p>
-                <p><strong>Fokus Utama:</strong> Dialek Tempatan &amp; Konteks Budaya Pelancongan</p>
+                <p><strong data-i18n="corp_form_lbl">Bentuk Perniagaan:</strong> <span data-i18n="corp_form_val">Sendirian Berhad (2026)</span></p>
+                <p><strong data-i18n="corp_email_lbl">E-mel Rasmi:</strong> Gemamelayu@gmail.com</p>
+                <p><strong data-i18n="corp_focus_lbl">Fokus Utama:</strong> <span data-i18n="corp_focus_val">Dialek Tempatan &amp; Sistem Aplikasi Pelancongan</span></p>
               </div>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Rasional (3 Data 2025 + Adaptasi vs Inovasi) -->
+      <!-- Rasional (3 Data 2025 + Adaptasi Luar Negara vs Inovasi Tempatan) -->
       <div class="space-y-6">
         <div>
           <span class="text-xs font-bold uppercase tracking-wider text-[#168C83]" data-i18n="rationale_tag">Rasional Projek</span>
-          <h2 class="font-heading text-2xl sm:text-3xl font-bold text-[#173653] mt-1" data-i18n="rationale_title">Data Pelancongan 2025 &amp; Keperluan Inovasi Sistem</h2>
+          <h2 class="text-2xl sm:text-3xl text-[#173653] mt-1" data-i18n="rationale_title">Data Pelancongan 2025 &amp; Keperluan Inovasi Sistem Aplikasi</h2>
         </div>
 
         <div class="grid md:grid-cols-3 gap-6">
           <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
-            <p class="text-xs font-semibold text-slate-500 uppercase">Ketibaan Pelawat Antarabangsa (2025)</p>
-            <p class="font-heading text-3xl sm:text-4xl font-extrabold text-[#173653] mt-2">42.2 Juta</p>
-            <p class="text-xs text-[#168C83] font-semibold mt-1">▲ Meningkat 11.2% berbanding tahun sebelumnya</p>
+            <p class="text-xs font-semibold text-slate-500 uppercase" data-i18n="stat1_lbl">Ketibaan Pelawat Antarabangsa (2025)</p>
+            <p class="font-heading text-3xl sm:text-4xl text-[#173653] mt-2" data-i18n="stat1_val">42.2 Juta</p>
+            <p class="text-xs text-[#168C83] font-semibold mt-1" data-i18n="stat1_sub">▲ Meningkat 11.2% berbanding tahun sebelumnya</p>
           </div>
           <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
-            <p class="text-xs font-semibold text-slate-500 uppercase">Perbelanjaan Pelancongan Masuk (2025)</p>
-            <p class="font-heading text-3xl sm:text-4xl font-extrabold text-[#E4B45B] mt-2">RM124.8 Bilion</p>
-            <p class="text-xs text-slate-600 mt-1">Menunjukkan skala interaksi perkhidmatan &amp; pelancongan</p>
+            <p class="text-xs font-semibold text-slate-500 uppercase" data-i18n="stat2_lbl">Perbelanjaan Pelancongan Masuk (2025)</p>
+            <p class="font-heading text-3xl sm:text-4xl text-[#E4B45B] mt-2" data-i18n="stat2_val">RM124.8 Bilion</p>
+            <p class="text-xs text-slate-600 mt-1" data-i18n="stat2_sub">Menunjukkan skala interaksi perkhidmatan &amp; pelancongan</p>
           </div>
           <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
-            <p class="text-xs font-semibold text-slate-500 uppercase">Sumbangan KDNK Pelancongan (2025)</p>
-            <p class="font-heading text-3xl sm:text-4xl font-extrabold text-[#168C83] mt-2">RM323.0 Bilion</p>
-            <p class="text-xs text-slate-600 mt-1">Bersamaan 15.9% daripada keseluruhan KDNK negara</p>
+            <p class="text-xs font-semibold text-slate-500 uppercase" data-i18n="stat3_lbl">Sumbangan KDNK Pelancongan (2025)</p>
+            <p class="font-heading text-3xl sm:text-4xl text-[#168C83] mt-2" data-i18n="stat3_val">RM323.0 Bilion</p>
+            <p class="text-xs text-slate-600 mt-1" data-i18n="stat3_sub">Bersamaan 15.9% daripada keseluruhan KDNK negara</p>
           </div>
         </div>
 
         <div class="grid md:grid-cols-2 gap-6">
           <div class="bg-white rounded-2xl border border-slate-200 p-6">
-            <span class="inline-block px-2.5 py-1 rounded-md bg-slate-100 text-[#173653] text-xs font-bold mb-3">Penyelesaian Luar Negara: Mengadaptasi</span>
-            <p class="text-sm text-slate-600 leading-relaxed">
+            <span class="inline-block px-2.5 py-1 rounded-md bg-slate-100 text-[#173653] text-xs font-bold mb-3" data-i18n="adapt_badge">Penyelesaian Luar Negara: Mengadaptasi</span>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="adapt_desc">
               Aplikasi terjemahan luar negara umumnya mengadaptasi model bahasa umum untuk terjemahan pantas, namun masih cenderung menterjemah secara literal dan kurang peka terhadap variasi dialek serta adab komunikasi tempatan di Malaysia.
             </p>
           </div>
           <div class="bg-[#168C83]/10 rounded-2xl border border-[#168C83]/30 p-6">
-            <span class="inline-block px-2.5 py-1 rounded-md bg-[#173653] text-white text-xs font-bold mb-3">Pendekatan Gema Lokal: Menginovasi</span>
-            <p class="text-sm text-[#173653] leading-relaxed">
-              Gema Lokal menginovasi sistem ejen pelancongan pintar berasaskan Agentic AI yang menyatukan pengecaman dialek, kesedaran lokasi, dan panduan budaya dalam satu platform bersepadu.
+            <span class="inline-block px-2.5 py-1 rounded-md bg-[#173653] text-white text-xs font-bold mb-3" data-i18n="innov_badge">Pendekatan Gema Lokal: Menginovasi</span>
+            <p class="text-sm text-[#173653] leading-relaxed" data-i18n="innov_desc">
+              Gema Lokal menginovasi sistem aplikasi ejen pelancongan pintar berasaskan Agentic AI yang menyatukan pengecaman dialek, kesedaran lokasi, dan panduan budaya untuk kegunaan syarikat pelancongan.
             </p>
           </div>
         </div>
       </div>
 
-      <!-- Objektif -->
+      <!-- Objektif (Kata Kerja Spesifik) -->
       <div class="space-y-6">
         <div>
           <span class="text-xs font-bold uppercase tracking-wider text-[#168C83]" data-i18n="obj_tag">Objektif Projek</span>
-          <h2 class="font-heading text-2xl sm:text-3xl font-bold text-[#173653] mt-1" data-i18n="obj_title">Matlamat Utama Pembangunan Sistem</h2>
+          <h2 class="text-2xl sm:text-3xl text-[#173653] mt-1" data-i18n="obj_title">Matlamat Utama Pembangunan Sistem Aplikasi</h2>
         </div>
 
         <div class="grid md:grid-cols-3 gap-6">
           <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
-            <div class="w-10 h-10 rounded-xl bg-[#173653] text-white font-heading font-bold flex items-center justify-center mb-4">1</div>
-            <p class="text-sm text-slate-700 leading-relaxed">
-              <strong class="text-[#173653]">Membangunkan</strong> sistem Agentic AI yang mampu mengecam dialek pertuturan dan menyesuaikan terjemahan mengikut konteks lokasi pengguna.
+            <div class="w-10 h-10 rounded-xl bg-[#173653] text-white font-heading flex items-center justify-center mb-4">1</div>
+            <p class="text-sm text-slate-700 leading-relaxed" data-i18n="obj_1">
+              <strong class="text-[#173653]">Membangunkan</strong> sistem aplikasi Agentic AI yang mampu mengecam dialek pertuturan dan menyesuaikan terjemahan mengikut konteks lokasi pengguna.
             </p>
           </div>
           <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
-            <div class="w-10 h-10 rounded-xl bg-[#168C83] text-white font-heading font-bold flex items-center justify-center mb-4">2</div>
-            <p class="text-sm text-slate-700 leading-relaxed">
+            <div class="w-10 h-10 rounded-xl bg-[#168C83] text-white font-heading flex items-center justify-center mb-4">2</div>
+            <p class="text-sm text-slate-700 leading-relaxed" data-i18n="obj_2">
               <strong class="text-[#168C83]">Menyediakan</strong> modul panduan adab, etika sapaan, dan kesopanan budaya setempat bagi mengurangkan salah faham antara pelawat dengan komuniti tempatan.
             </p>
           </div>
           <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
-            <div class="w-10 h-10 rounded-xl bg-[#E4B45B] text-[#173653] font-heading font-extrabold flex items-center justify-center mb-4">3</div>
-            <p class="text-sm text-slate-700 leading-relaxed">
-              <strong class="text-[#173653]">Menghubungkan</strong> penyedia perkhidmatan pelancongan, agensi, dan komuniti tempatan dengan pengguna melalui sistem digital yang bersepadu.
+            <div class="w-10 h-10 rounded-xl bg-[#E4B45B] text-[#173653] font-heading flex items-center justify-center mb-4">3</div>
+            <p class="text-sm text-slate-700 leading-relaxed" data-i18n="obj_3">
+              <strong class="text-[#173653]">Menghubungkan</strong> syarikat pelancongan, penyedia perkhidmatan, dan komuniti tempatan dengan pelawat melalui sistem aplikasi bersepadu.
             </p>
           </div>
         </div>
@@ -271,84 +292,84 @@ h1, h2, h3, h4, .font-heading {
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
       <div>
         <span class="text-xs font-bold uppercase tracking-wider text-[#168C83]" data-i18n="sys_tag">Seni Bina &amp; Spesifikasi</span>
-        <h2 class="font-heading text-2xl sm:text-3xl font-bold text-[#173653] mt-1" data-i18n="sys_title">Butiran Pembangunan Sistem Gema Lokal</h2>
+        <h2 class="text-2xl sm:text-3xl text-[#173653] mt-1" data-i18n="sys_title">Butiran Pembangunan Sistem Aplikasi Gema Lokal</h2>
       </div>
 
       <div class="flex flex-wrap gap-2">
-        <button type="button" onclick="openTab('tab-intro')" id="btn-tab-intro" class="tab-btn tab-active px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition">Pengenalan Produk</button>
-        <button type="button" onclick="openTab('tab-design')" id="btn-tab-design" class="tab-btn tab-inactive px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition">Reka Bentuk</button>
-        <button type="button" onclick="openTab('tab-spec')" id="btn-tab-spec" class="tab-btn tab-inactive px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition">Spesifikasi Agentic AI</button>
-        <button type="button" onclick="openTab('tab-tools')" id="btn-tab-tools" class="tab-btn tab-inactive px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition">Bahan &amp; Peralatan</button>
-        <button type="button" onclick="openTab('tab-tech')" id="btn-tab-tech" class="tab-btn tab-inactive px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition">Teknik Pembangunan</button>
+        <button type="button" onclick="openTab('tab-intro')" id="btn-tab-intro" class="tab-btn tab-active px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition" data-i18n="tab_intro">Pengenalan Produk</button>
+        <button type="button" onclick="openTab('tab-design')" id="btn-tab-design" class="tab-btn tab-inactive px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition" data-i18n="tab_design">Reka Bentuk</button>
+        <button type="button" onclick="openTab('tab-spec')" id="btn-tab-spec" class="tab-btn tab-inactive px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition" data-i18n="tab_spec">Spesifikasi Agentic AI</button>
+        <button type="button" onclick="openTab('tab-tools')" id="btn-tab-tools" class="tab-btn tab-inactive px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition" data-i18n="tab_tools">Bahan &amp; Peralatan</button>
+        <button type="button" onclick="openTab('tab-tech')" id="btn-tab-tech" class="tab-btn tab-inactive px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-semibold transition" data-i18n="tab_tech">Teknik Pembangunan</button>
       </div>
 
       <div class="bg-[#F8FAFC] rounded-2xl border border-slate-200 p-6 sm:p-8">
         <div id="tab-intro" class="tab-panel space-y-3">
-          <h3 class="font-heading text-xl font-bold text-[#173653]">Pengenalan Produk</h3>
-          <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
-            Gema Lokal ialah sebuah sistem ejen pelancongan pintar dan penterjemahan dialek bersepadu yang dibangunkan oleh Gema Melayu Sdn. Bhd. bagi menyokong komunikasi antara pelawat dengan masyarakat tempatan di seluruh Malaysia. Sistem ini mengenal pasti dialek pertuturan, mengesan konteks lokasi semasa pengguna, mentafsir maksud perbualan setempat, serta memberikan panduan budaya dan kesopanan tempatan secara automatik.
+          <h3 class="text-xl text-[#173653]" data-i18n="tab_intro_h">Pengenalan Produk</h3>
+          <p class="text-sm sm:text-base text-slate-700 leading-relaxed" data-i18n="tab_intro_p">
+            Gema Lokal ialah sebuah sistem aplikasi ejen pelancongan pintar dan penterjemahan dialek bersepadu yang dibangunkan oleh Gema Melayu Sdn. Bhd. untuk kegunaan syarikat pelancongan. Sistem ini tidak dibuka secara umum kepada pengguna awam secara bebas, sebaliknya direka khas bagi menyokong operasi syarikat pelancongan dalam mengenal pasti dialek pertuturan, mengesan konteks lokasi, mentafsir maksud perbualan setempat, dan menyediakan panduan budaya Malaysia.
           </p>
         </div>
 
         <div id="tab-design" class="tab-panel hidden space-y-3">
-          <h3 class="font-heading text-xl font-bold text-[#173653]">Reka Bentuk Antaramuka</h3>
-          <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
-            Reka bentuk sistem menekankan kesederhanaan, kejelasan maklumat, dan kebolehcapaian melalui antaramuka bersih menggunakan Bahasa Melayu sebagai bahasa asas sistem, sambil menyediakan pilihan pertukaran bahasa bagi memudahkan pelawat antarabangsa. Susun atur skrin memisahkan input pertuturan atau teks, hasil terjemahan mengikut konteks dialek, serta kotak panduan adab setempat.
+          <h3 class="text-xl text-[#173653]" data-i18n="tab_design_h">Reka Bentuk Antaramuka</h3>
+          <p class="text-sm sm:text-base text-slate-700 leading-relaxed" data-i18n="tab_design_p">
+            Reka bentuk sistem aplikasi menekankan kesederhanaan, kejelasan maklumat, dan kebolehcapaian melalui antaramuka bersih menggunakan Bahasa Melayu sebagai bahasa asas, sambil menyediakan pilihan bahasa lain untuk pelawat antarabangsa. Susun atur skrin memisahkan input dialek, hasil terjemahan mengikut konteks, serta kotak panduan budaya setempat.
           </p>
         </div>
 
         <div id="tab-spec" class="tab-panel hidden space-y-4">
-          <h3 class="font-heading text-xl font-bold text-[#173653]">Spesifikasi Utama Kecerdasan Buatan Agentif</h3>
+          <h3 class="text-xl text-[#173653]" data-i18n="tab_spec_h">Spesifikasi Utama Kecerdasan Buatan Agentif</h3>
           <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             <div class="bg-white p-4 rounded-xl border border-slate-200">
-              <h4 class="font-heading font-bold text-sm text-[#168C83]">Kesedaran Lokasi</h4>
-              <p class="text-xs text-slate-600 mt-1">Mengesan lokasi atau kawasan pelancongan pengguna secara automatik bagi memilih rujukan dialek dan konteks persekitaran.</p>
+              <h4 class="text-sm text-[#168C83]" data-i18n="sp1_h">Kesedaran Lokasi</h4>
+              <p class="text-xs text-slate-600 mt-1" data-i18n="sp1_p">Mengesan lokasi atau kawasan pelancongan secara automatik bagi memilih rujukan dialek dan konteks persekitaran.</p>
             </div>
             <div class="bg-white p-4 rounded-xl border border-slate-200">
-              <h4 class="font-heading font-bold text-sm text-[#168C83]">Pengecaman Dialek</h4>
-              <p class="text-xs text-slate-600 mt-1">Mengenal pasti variasi dialek pertuturan setempat (Utara, Pantai Timur, Selatan, Sabah, dan Sarawak) daripada input suara atau teks.</p>
+              <h4 class="text-sm text-[#168C83]" data-i18n="sp2_h">Pengecaman Dialek</h4>
+              <p class="text-xs text-slate-600 mt-1" data-i18n="sp2_p">Mengenal pasti variasi dialek pertuturan setempat (Utara, Pantai Timur, Selatan, Sabah, dan Sarawak) daripada input suara atau teks.</p>
             </div>
             <div class="bg-white p-4 rounded-xl border border-slate-200">
-              <h4 class="font-heading font-bold text-sm text-[#168C83]">Pemahaman Konteks</h4>
-              <p class="text-xs text-slate-600 mt-1">Mentafsir maksud perbualan dan ungkapan tempatan berdasarkan situasi sebenar, bukan terjemahan literal perkataan demi perkataan.</p>
+              <h4 class="text-sm text-[#168C83]" data-i18n="sp3_h">Pemahaman Konteks</h4>
+              <p class="text-xs text-slate-600 mt-1" data-i18n="sp3_p">Mentafsir maksud perbualan dan ungkapan dialek berdasarkan situasi sebenar, bukan terjemahan literal perkataan demi perkataan.</p>
             </div>
             <div class="bg-white p-4 rounded-xl border border-slate-200">
-              <h4 class="font-heading font-bold text-sm text-[#168C83]">Terjemahan Adaptif</h4>
-              <p class="text-xs text-slate-600 mt-1">Menyesuaikan gaya dan pilihan terjemahan mengikut konteks perbualan, tahap formaliti, serta bahasa pilihan pengguna.</p>
+              <h4 class="text-sm text-[#168C83]" data-i18n="sp4_h">Terjemahan Adaptif</h4>
+              <p class="text-xs text-slate-600 mt-1" data-i18n="sp4_p">Menyesuaikan gaya dan pilihan terjemahan mengikut konteks perbualan serta bahasa pilihan pengguna.</p>
             </div>
             <div class="bg-white p-4 rounded-xl border border-slate-200">
-              <h4 class="font-heading font-bold text-sm text-[#168C83]">Bantuan Budaya</h4>
-              <p class="text-xs text-slate-600 mt-1">Menyediakan penerangan ringkas berkaitan adat, etika sapaan, dan kesopanan masyarakat setempat bagi mengelakkan salah faham.</p>
+              <h4 class="text-sm text-[#168C83]" data-i18n="sp5_h">Bantuan Budaya</h4>
+              <p class="text-xs text-slate-600 mt-1" data-i18n="sp5_p">Menyediakan penerangan ringkas berkaitan adat, etika sapaan, dan kesopanan masyarakat setempat bagi mengelakkan salah faham.</p>
             </div>
           </div>
         </div>
 
         <div id="tab-tools" class="tab-panel hidden space-y-4">
-          <h3 class="font-heading text-xl font-bold text-[#173653]">Bahan dan Peralatan Sistem</h3>
+          <h3 class="text-xl text-[#173653]" data-i18n="tab_tools_h">Bahan dan Peralatan Sistem Aplikasi</h3>
           <div class="grid sm:grid-cols-2 gap-4 text-sm">
             <div class="bg-white p-4 rounded-xl border border-slate-200">
-              <h4 class="font-heading font-bold text-[#173653]">Infrastruktur Pengkomputeran dan Awan</h4>
-              <p class="text-xs text-slate-600 mt-1 leading-relaxed">Pelayan awan berprestasi tinggi, persekitaran unit pemprosesan grafik (GPU) awan untuk latihan model bahasa/pertuturan dialek, serta perkhidmatan storan awan selamat.</p>
+              <h4 class="text-[#173653]" data-i18n="tl1_h">Infrastruktur Pengkomputeran dan Awan</h4>
+              <p class="text-xs text-slate-600 mt-1 leading-relaxed" data-i18n="tl1_p">Pelayan awan berprestasi tinggi, persekitaran GPU awan untuk latihan model bahasa/pertuturan dialek, dan storan awan selamat.</p>
             </div>
             <div class="bg-white p-4 rounded-xl border border-slate-200">
-              <h4 class="font-heading font-bold text-[#173653]">Perisian, Rangka Kerja dan Teknologi AI</h4>
-              <p class="text-xs text-slate-600 mt-1 leading-relaxed">Enjin kecerdasan buatan agentif, modul pengurusan konteks dan memori perbualan, perkhidmatan geolokasi dan peta digital, serta perisian reka bentuk antaramuka.</p>
+              <h4 class="text-[#173653]" data-i18n="tl2_h">Perisian, Rangka Kerja dan Teknologi AI</h4>
+              <p class="text-xs text-slate-600 mt-1 leading-relaxed" data-i18n="tl2_p">Enjin kecerdasan buatan agentif, modul pengurusan konteks dan memori perbualan, perkhidmatan geolokasi, dan reka bentuk antaramuka.</p>
             </div>
             <div class="bg-white p-4 rounded-xl border border-slate-200">
-              <h4 class="font-heading font-bold text-[#173653]">Korpus Dialek dan Pangkalan Data Budaya</h4>
-              <p class="text-xs text-slate-600 mt-1 leading-relaxed">Set data audio dan teks dialek tempatan bersama pangkalan data adab, ungkapan, dan etika budaya setempat.</p>
+              <h4 class="text-[#173653]" data-i18n="tl3_h">Korpus Dialek dan Pangkalan Data Budaya</h4>
+              <p class="text-xs text-slate-600 mt-1 leading-relaxed" data-i18n="tl3_p">Set data audio dan teks dialek tempatan bersama pangkalan data adab, ungkapan, dan etika budaya setempat.</p>
             </div>
             <div class="bg-white p-4 rounded-xl border border-slate-200">
-              <h4 class="font-heading font-bold text-[#173653]">Peralatan Pengujian Lapangan</h4>
-              <p class="text-xs text-slate-600 mt-1 leading-relaxed">Peranti mudah alih pintar, mikrofon luaran, dan perakam audio lapangan untuk menguji kualiti suara dialek serta prestasi antaramuka.</p>
+              <h4 class="text-[#173653]" data-i18n="tl4_h">Peralatan Pengujian Lapangan</h4>
+              <p class="text-xs text-slate-600 mt-1 leading-relaxed" data-i18n="tl4_p">Peranti mudah alih pintar, mikrofon luaran, dan perakam audio lapangan untuk menguji kualiti suara dialek serta prestasi sistem aplikasi.</p>
             </div>
           </div>
         </div>
 
         <div id="tab-tech" class="tab-panel hidden space-y-3">
-          <h3 class="font-heading text-xl font-bold text-[#173653]">Teknik Pembangunan</h3>
-          <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
-            Pembangunan sistem Gema Lokal menggunakan pendekatan kejuruteraan perisian bermodul yang menggabungkan pemprosesan audio dan bahasa dengan kerangka kecerdasan buatan agentif. Korpus pertuturan dan teks dialek dikumpul, dibersihkan, dan dilabelkan mengikut konteks serta kawasan bagi melatih dan menala halus model sebelum diintegrasikan dengan modul kesedaran lokasi serta pangkalan data budaya.
+          <h3 class="text-xl text-[#173653]" data-i18n="tab_tech_h">Teknik Pembangunan</h3>
+          <p class="text-sm sm:text-base text-slate-700 leading-relaxed" data-i18n="tab_tech_p">
+            Pembangunan sistem aplikasi Gema Lokal menggunakan pendekatan kejuruteraan perisian bermodul yang menggabungkan pemprosesan audio dan bahasa dengan kerangka kecerdasan buatan agentif. Korpus pertuturan dan teks dialek dikumpul, dibersihkan, dan dilabelkan mengikut konteks serta wilayah bagi melatih dan menala halus model sebelum diintegrasikan dengan modul kesedaran lokasi dan pangkalan data budaya.
           </p>
         </div>
       </div>
@@ -360,7 +381,7 @@ h1, h2, h3, h4, .font-heading {
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
       <div class="text-center max-w-2xl mx-auto">
         <span class="text-xs font-bold uppercase tracking-wider text-[#168C83]" data-i18n="demo_tag">Demonstrasi Sistem</span>
-        <h2 class="font-heading text-2xl sm:text-3xl font-bold text-[#173653] mt-1" data-i18n="demo_title">Simulasi Pengecaman Dialek &amp; Bantuan Budaya</h2>
+        <h2 class="text-2xl sm:text-3xl text-[#173653] mt-1" data-i18n="demo_title">Simulasi Pengecaman Dialek &amp; Bantuan Budaya</h2>
         <p class="text-sm text-slate-600 mt-2" data-i18n="demo_desc">Pilih wilayah di bawah untuk melihat bagaimana Agentic AI Gema Lokal mentafsir dialek, maksud konteks, dan adab tempatan.</p>
       </div>
 
@@ -374,32 +395,32 @@ h1, h2, h3, h4, .font-heading {
       <div class="bg-white rounded-2xl border border-slate-200 shadow-md overflow-hidden">
         <div class="bg-[#173653] text-white px-6 py-3 flex flex-wrap items-center justify-between gap-2 text-xs">
           <span id="demo-location" class="font-semibold">📍 Kesedaran Lokasi: Pasar Siti Khadijah, Kota Bharu, Kelantan</span>
-          <span class="bg-[#E4B45B] text-[#173653] px-2.5 py-0.5 rounded font-bold">Bahasa Asas: Melayu</span>
+          <span class="bg-[#E4B45B] text-[#173653] px-2.5 py-0.5 rounded font-bold" data-i18n="demo_base_lang">Bahasa Asas: Melayu</span>
         </div>
 
         <div class="p-6 sm:p-8 grid md:grid-cols-2 gap-6">
           <div class="space-y-4">
             <div class="p-4 rounded-xl bg-[#F8FAFC] border border-slate-200">
-              <p class="text-xs font-semibold text-slate-500 mb-1">Ungkapan Dialek Tempatan:</p>
-              <p id="demo-input" class="font-heading text-lg font-bold text-[#173653]">“Buleh tawar sikit ko kak? Ambo nok beli banyok ni.”</p>
+              <p class="text-xs font-semibold text-slate-500 mb-1" data-i18n="demo_in_lbl">Ungkapan Dialek Tempatan:</p>
+              <p id="demo-input" class="font-heading text-lg text-[#173653]">“Buleh tawar sikit ko kak? Ambo nok beli banyok ni.”</p>
             </div>
             <div class="p-4 rounded-xl bg-[#168C83]/10 border border-[#168C83]/30">
-              <p class="text-xs font-semibold text-[#168C83] mb-1">Terjemahan Adaptif (Bahasa Melayu):</p>
+              <p class="text-xs font-semibold text-[#168C83] mb-1" data-i18n="demo_bm_lbl">Terjemahan Adaptif (Bahasa Melayu):</p>
               <p id="demo-bm" class="text-sm font-semibold text-[#173653]">“Boleh kurangkan harga sedikit, kakak? Saya hendak beli dalam kuantiti yang banyak.”</p>
-              <p class="text-xs font-semibold text-slate-500 mt-3 mb-1">Pilihan Terjemahan (Bahasa Inggeris):</p>
+              <p class="text-xs font-semibold text-slate-500 mt-3 mb-1" data-i18n="demo_en_lbl">Pilihan Terjemahan (Bahasa Inggeris):</p>
               <p id="demo-en" class="text-sm text-slate-700 italic">“Could you give a slight discount, sis? I’m planning to buy quite a few items.”</p>
             </div>
           </div>
 
           <div class="p-5 rounded-xl bg-[#E4B45B]/15 border border-[#E4B45B]/50 flex flex-col justify-between space-y-4">
             <div>
-              <p class="text-xs font-bold uppercase tracking-wider text-[#173653] mb-2">💡 Bantuan Budaya &amp; Etika Setempat</p>
+              <p class="text-xs font-bold uppercase tracking-wider text-[#173653] mb-2" data-i18n="demo_cul_lbl">💡 Bantuan Budaya &amp; Etika Setempat</p>
               <p id="demo-culture" class="text-sm text-slate-800 leading-relaxed">
                 Dalam budaya jual beli di Kelantan, panggilan hormat seperti “Kak” atau “Mok Cik” amat digalakkan sebelum memulakan tawar-menawar. Gunakan nada lembut dan sopan kerana tawar-menawar dianggap interaksi sosial yang mesra.
               </p>
             </div>
             <div class="text-xs text-[#173653] border-t border-[#E4B45B]/40 pt-3">
-              <strong>Analisis Konteks AI:</strong> Situasi rundingan harga di pasar komuniti.
+              <strong data-i18n="demo_ctx_lbl">Analisis Konteks AI:</strong> <span id="demo-context">Situasi rundingan harga di pasar komuniti.</span>
             </div>
           </div>
         </div>
@@ -412,14 +433,14 @@ h1, h2, h3, h4, .font-heading {
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
       <div>
         <span class="text-xs font-bold uppercase tracking-wider text-[#168C83]" data-i18n="gantt_tag">Jadual Pelaksanaan</span>
-        <h2 class="font-heading text-2xl sm:text-3xl font-bold text-[#173653] mt-1" data-i18n="gantt_title">Pelan Kerja Tahunan (Carta Gantt)</h2>
+        <h2 class="text-2xl sm:text-3xl text-[#173653] mt-1" data-i18n="gantt_title">Pelan Kerja Tahunan (Carta Gantt)</h2>
       </div>
 
       <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
         <table class="w-full text-xs sm:text-sm text-center border-collapse bg-white">
           <thead class="bg-[#173653] text-white">
             <tr>
-              <th class="p-3.5 text-left min-w-[220px]">Aktiviti / Bulan</th>
+              <th class="p-3.5 text-left min-w-[220px]" data-i18n="gantt_col1">Aktiviti / Bulan</th>
               <th class="p-2.5">Jan</th><th class="p-2.5">Feb</th><th class="p-2.5">Mac</th>
               <th class="p-2.5">Apr</th><th class="p-2.5">Mei</th><th class="p-2.5">Jun</th>
               <th class="p-2.5">Jul</th><th class="p-2.5">Ogos</th><th class="p-2.5">Sep</th>
@@ -428,30 +449,30 @@ h1, h2, h3, h4, .font-heading {
           </thead>
           <tbody class="divide-y divide-slate-200">
             <tr>
-              <td class="p-3.5 text-left font-semibold text-[#173653]">Perancangan &amp; Kajian Awal</td>
+              <td class="p-3.5 text-left font-semibold text-[#173653]" data-i18n="gantt_r1">Perancangan &amp; Kajian Awal</td>
               <td class="bg-[#E4B45B]"></td><td class="bg-[#E4B45B]"></td>
               <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
             </tr>
             <tr>
-              <td class="p-3.5 text-left font-semibold text-[#173653]">Pembangunan &amp; Reka Bentuk</td>
+              <td class="p-3.5 text-left font-semibold text-[#173653]" data-i18n="gantt_r2">Pembangunan &amp; Reka Bentuk</td>
               <td></td><td></td>
               <td class="bg-[#168C83]"></td><td class="bg-[#168C83]"></td><td class="bg-[#168C83]"></td>
               <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
             </tr>
             <tr>
-              <td class="p-3.5 text-left font-semibold text-[#173653]">Pelaksanaan &amp; Pembinaan Sistem</td>
+              <td class="p-3.5 text-left font-semibold text-[#173653]" data-i18n="gantt_r3">Pelaksanaan &amp; Pembinaan Sistem Aplikasi</td>
               <td></td><td></td><td></td><td></td><td></td>
               <td class="bg-[#173653]"></td><td class="bg-[#173653]"></td><td class="bg-[#173653]"></td>
               <td></td><td></td><td></td><td></td>
             </tr>
             <tr>
-              <td class="p-3.5 text-left font-semibold text-[#173653]">Pengujian &amp; Penilaian Dialek</td>
+              <td class="p-3.5 text-left font-semibold text-[#173653]" data-i18n="gantt_r4">Pengujian &amp; Penilaian Dialek</td>
               <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
               <td class="bg-[#168C83]"></td><td class="bg-[#168C83]"></td>
               <td></td><td></td>
             </tr>
             <tr>
-              <td class="p-3.5 text-left font-semibold text-[#173653]">Pelancaran &amp; Penyelenggaraan</td>
+              <td class="p-3.5 text-left font-semibold text-[#173653]" data-i18n="gantt_r5">Pelancaran &amp; Penyelenggaraan</td>
               <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
               <td class="bg-[#E4B45B]"></td><td class="bg-[#E4B45B]"></td>
             </tr>
@@ -466,10 +487,10 @@ h1, h2, h3, h4, .font-heading {
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
       <div class="grid lg:grid-cols-12 gap-8 items-center">
         <div class="lg:col-span-7 space-y-4">
-          <span class="text-xs font-bold uppercase tracking-wider text-[#168C83]" data-i18n="prospect_tag">Prospek &amp; Ekosistem Pelancongan</span>
-          <h2 class="font-heading text-2xl sm:text-3xl font-bold text-[#173653]" data-i18n="prospect_title">Klien Sasaran, Kerjasama Strategik &amp; SWOT</h2>
-          <p class="text-sm text-slate-600 leading-relaxed">
-            Gema Lokal disasarkan kepada klien sektor pelancongan serta rakan ekosistem yang memerlukan penyelesaian komunikasi dialek dan panduan budaya tempatan secara bersepadu.
+          <span class="text-xs font-bold uppercase tracking-wider text-[#168C83]" data-i18n="prospect_tag">Klien Sasaran &amp; Kebolehpasaran</span>
+          <h2 class="text-2xl sm:text-3xl text-[#173653]" data-i18n="prospect_title">Syarikat Pelancongan Sasaran, Kerjasama &amp; SWOT</h2>
+          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="prospect_desc">
+            Gema Lokal dibangunkan sebagai sistem aplikasi untuk klien syarikat pelancongan (tidak dibuka secara umum kepada pengguna awam secara bebas), bagi membantu operasi layanan pelawat, komunikasi dialek, dan panduan budaya.
           </p>
         </div>
 
@@ -477,8 +498,8 @@ h1, h2, h3, h4, .font-heading {
           <div class="rounded-2xl border-2 border-dashed border-[#E4B45B] bg-white p-4 text-center">
             <img src="images/ecosystem-illustration.png" alt="Ilustrasi Ekosistem Pelancongan Gema Lokal" onerror="this.style.display='none'; document.getElementById('fallback-eco').classList.remove('hidden');" class="w-full h-40 object-cover rounded-xl mx-auto">
             <div id="fallback-eco" class="hidden py-6 space-y-1">
-              <p class="text-xs font-bold text-[#173653]">🖼️ Ilustrasi Ekosistem Pelancongan</p>
-              <p class="text-[11px] text-slate-500">Letak fail di <code>images/ecosystem-illustration.png</code></p>
+              <p class="text-xs font-bold text-[#173653]" data-i18n="img_eco_lbl">🖼️ Ilustrasi Ekosistem Pelancongan</p>
+              <p class="text-[11px] text-slate-500"><code>images/ecosystem-illustration.png</code></p>
             </div>
           </div>
         </div>
@@ -486,30 +507,30 @@ h1, h2, h3, h4, .font-heading {
 
       <div class="grid md:grid-cols-3 gap-6">
         <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-          <h3 class="font-heading font-bold text-base text-[#173653]">Agensi Pelancongan &amp; Perhotelan</h3>
-          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-            Operator pakej lawatan, hotel, dan pengusaha inap desa yang melanggan sistem bagi meningkatkan kualiti layanan pelawat antarabangsa dan domestik.
+          <h3 class="text-base text-[#173653]" data-i18n="cl1_h">Agensi Pelancongan &amp; Operator Lawatan</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed" data-i18n="cl1_p">
+            Syarikat pengendali pakej pelancongan dan pemandu pelancong yang melanggan sistem aplikasi untuk memudahkan komunikasi bersama komuniti setempat.
           </p>
         </div>
         <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-          <h3 class="font-heading font-bold text-base text-[#168C83]">Pusat Informasi &amp; Penganjur Acara</h3>
-          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-            Badan pengurusan destinasi, pusat informasi pelancongan, dan penganjur acara kebudayaan yang memerlukan bantuan komunikasi setempat.
+          <h3 class="text-base text-[#168C83]" data-i18n="cl2_h">Syarikat Perhotelan &amp; Pengurusan Destinasi</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed" data-i18n="cl2_p">
+            Hotel, pusat informasi pelancongan, dan penganjur acara yang memerlukan sistem bantuan bahasa dialek serta etika budaya tempatan.
           </p>
         </div>
         <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-          <h3 class="font-heading font-bold text-base text-[#173653]">Koperasi &amp; Pelancongan Komuniti</h3>
-          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-            Persatuan pelancongan komuniti dan perusahaan tempatan yang ingin memperluas capaian perkhidmatan kepada pelawat luar.
+          <h3 class="text-base text-[#173653]" data-i18n="cl3_h">Perusahaan Pelancongan Komuniti</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed" data-i18n="cl3_p">
+            Koperasi dan penyedia perkhidmatan pelancongan komuniti yang bekerjasama dalam memperluas pengalaman pelawat di destinasi terpilih.
           </p>
         </div>
       </div>
 
       <div class="bg-white p-6 rounded-2xl border border-slate-200">
-        <h3 class="font-heading font-bold text-base text-[#173653] mb-4">Jalinan Kerjasama Strategik</h3>
+        <h3 class="text-base text-[#173653] mb-4" data-i18n="partner_h">Jalinan Kerjasama Strategik</h3>
         <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm font-semibold text-[#173653]">
           <div class="p-3.5 rounded-xl bg-[#168C83]/10 border border-[#168C83]/25">Kementerian Pelancongan, Seni dan Budaya (MOTAC)</div>
-          <div class="p-3.5 rounded-xl bg-[#168C83]/10 border border-[#168C83]/25">Tourism Malaysia &amp; Agensi Pelancongan</div>
+          <div class="p-3.5 rounded-xl bg-[#168C83]/10 border border-[#168C83]/25">Tourism Malaysia &amp; Syarikat Pelancongan</div>
           <div class="p-3.5 rounded-xl bg-[#168C83]/10 border border-[#168C83]/25">Institusi Pengajian Tinggi (Penyelidikan Dialek)</div>
           <div class="p-3.5 rounded-xl bg-[#168C83]/10 border border-[#168C83]/25">Komuniti Tempatan &amp; Persatuan Kebudayaan</div>
         </div>
@@ -517,32 +538,32 @@ h1, h2, h3, h4, .font-heading {
 
       <!-- SWOT DALAM BENTUK KAD 2x2 -->
       <div class="space-y-4">
-        <h3 class="font-heading font-bold text-xl text-[#173653]">Analisis SWOT Kebolehpasaran</h3>
+        <h3 class="text-xl text-[#173653]" data-i18n="swot_h">Analisis SWOT Kebolehpasaran</h3>
         <div class="grid md:grid-cols-2 gap-6">
           <div class="bg-[#168C83]/10 border-l-4 border-[#168C83] rounded-2xl p-6 shadow-sm">
-            <h4 class="font-heading font-bold text-base text-[#168C83] mb-2">Strengths (Kekuatan)</h4>
-            <p class="text-sm text-slate-700 leading-relaxed">
-              Memfokuskan pengecaman dialek tempatan, kesedaran lokasi, dan panduan budaya secara bersepadu menggunakan kecerdasan buatan agentif.
+            <h4 class="text-base text-[#168C83] mb-2" data-i18n="swot_s_h">Strengths (Kekuatan)</h4>
+            <p class="text-sm text-slate-700 leading-relaxed" data-i18n="swot_s_p">
+              Memfokuskan pengecaman dialek tempatan, kesedaran lokasi, dan panduan budaya secara bersepadu menggunakan Agentic AI khusus untuk sektor pelancongan.
             </p>
           </div>
 
           <div class="bg-[#E4B45B]/15 border-l-4 border-[#E4B45B] rounded-2xl p-6 shadow-sm">
-            <h4 class="font-heading font-bold text-base text-[#173653] mb-2">Weaknesses (Kelemahan)</h4>
-            <p class="text-sm text-slate-700 leading-relaxed">
-              Memerlukan kos pembangunan sistem, infrastruktur awan, dan penyediaan korpus data dialek yang menyeluruh pada peringkat awal.
+            <h4 class="text-base text-[#173653] mb-2" data-i18n="swot_w_h">Weaknesses (Kelemahan)</h4>
+            <p class="text-sm text-slate-700 leading-relaxed" data-i18n="swot_w_p">
+              Memerlukan kos pembangunan sistem aplikasi, infrastruktur awan, dan pengumpulan korpus data dialek yang terancang pada peringkat awal.
             </p>
           </div>
 
           <div class="bg-white border-l-4 border-[#173653] rounded-2xl p-6 shadow-sm border border-slate-200">
-            <h4 class="font-heading font-bold text-base text-[#173653] mb-2">Opportunities (Peluang)</h4>
-            <p class="text-sm text-slate-700 leading-relaxed">
-              Jumlah ketibaan pelawat antarabangsa yang tinggi (42.2 juta pada 2025) serta dorongan pendigitalan sektor pelancongan negara.
+            <h4 class="text-base text-[#173653] mb-2" data-i18n="swot_o_h">Opportunities (Peluang)</h4>
+            <p class="text-sm text-slate-700 leading-relaxed" data-i18n="swot_o_p">
+              Jumlah ketibaan pelawat antarabangsa yang tinggi (42.2 juta pada 2025) serta permintaan syarikat pelancongan terhadap penyelesaian digital bersepadu.
             </p>
           </div>
 
           <div class="bg-white border-l-4 border-[#E4B45B] rounded-2xl p-6 shadow-sm border border-slate-200">
-            <h4 class="font-heading font-bold text-base text-[#173653] mb-2">Threats (Ancaman)</h4>
-            <p class="text-sm text-slate-700 leading-relaxed">
+            <h4 class="text-base text-[#173653] mb-2" data-i18n="swot_t_h">Threats (Ancaman)</h4>
+            <p class="text-sm text-slate-700 leading-relaxed" data-i18n="swot_t_p">
               Persaingan aplikasi terjemahan umum sedia ada serta cabaran ketepatan dialek dalam persekitaran pertuturan sebenar yang bising.
             </p>
           </div>
@@ -551,49 +572,49 @@ h1, h2, h3, h4, .font-heading {
     </div>
   </section>
 
-  <!-- SUMBER KEWANGAN (PIE CHART) -->
+  <!-- SUMBER KEWANGAN (PIE CHART SEIMBANG RM55,000, TANPA GAJI PEKERJA) -->
   <section id="kewangan" class="py-16 lg:py-20 bg-white border-y border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
       <div class="max-w-3xl">
         <span class="text-xs font-bold uppercase tracking-wider text-[#168C83]" data-i18n="fin_tag">Sumber Kewangan</span>
-        <h2 class="font-heading text-2xl sm:text-3xl font-bold text-[#173653] mt-1" data-i18n="fin_title">Unjuran Kewangan Sistem (RM81,000.00 Seimbang)</h2>
-        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-          Kos dirangka untuk pembangunan sebuah sistem bersepadu (enjin kecerdasan buatan agentif, pemprosesan dialek, pangkalan data budaya, dan infrastruktur awan). Anggaran pendapatan adalah sama dengan anggaran perbelanjaan pada RM81,000.00 dan tidak termasuk kos gaji pekerja.
+        <h2 class="text-2xl sm:text-3xl text-[#173653] mt-1" data-i18n="fin_title">Unjuran Kewangan Sistem Aplikasi (RM55,000.00 Seimbang)</h2>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed" data-i18n="fin_desc">
+          Peruntukan ini adalah untuk membangunkan sebuah sistem aplikasi bersepadu bagi syarikat pelancongan (tidak dibuka secara umum kepada orang awam), merangkumi enjin Agentic AI, pemprosesan dialek, pangkalan data budaya, dan infrastruktur awan. Anggaran pendapatan dan perbelanjaan ditetapkan seimbang pada RM55,000.00 tanpa melibatkan kos gaji pekerja.
         </p>
       </div>
 
       <div class="grid lg:grid-cols-2 gap-8">
         <div class="bg-[#F8FAFC] rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
           <div class="flex items-center justify-between border-b border-slate-200 pb-3">
-            <h3 class="font-heading font-bold text-base text-[#173653]">Anggaran Pendapatan</h3>
-            <span class="text-xs font-bold bg-[#168C83]/15 text-[#168C83] px-2.5 py-1 rounded">Jumlah: RM81,000</span>
+            <h3 class="text-base text-[#173653]" data-i18n="inc_title">Anggaran Pendapatan</h3>
+            <span class="text-xs font-bold bg-[#168C83]/15 text-[#168C83] px-2.5 py-1 rounded" data-i18n="tot_55k">Jumlah: RM55,000</span>
           </div>
           <div class="max-w-xs mx-auto">
             <canvas id="incomePieChart"></canvas>
           </div>
           <ul class="text-xs sm:text-sm text-slate-700 space-y-1.5 pt-2">
-            <li class="flex justify-between"><span>• Modal Awal Syarikat</span><span class="font-semibold">RM25,000</span></li>
-            <li class="flex justify-between"><span>• Geran Inovasi &amp; Dana Pembangunan</span><span class="font-semibold">RM26,000</span></li>
-            <li class="flex justify-between"><span>• Langganan Sistem Klien (B2B)</span><span class="font-semibold">RM18,000</span></li>
-            <li class="flex justify-between"><span>• Kerjasama &amp; Integrasi Strategik</span><span class="font-semibold">RM12,000</span></li>
+            <li class="flex justify-between"><span data-i18n="inc_1">• Modal Awal Syarikat</span><span class="font-semibold">RM18,000</span></li>
+            <li class="flex justify-between"><span data-i18n="inc_2">• Geran Inovasi &amp; Dana Pembangunan</span><span class="font-semibold">RM17,000</span></li>
+            <li class="flex justify-between"><span data-i18n="inc_3">• Langganan Sistem Aplikasi Syarikat Pelancongan</span><span class="font-semibold">RM12,000</span></li>
+            <li class="flex justify-between"><span data-i18n="inc_4">• Kerjasama &amp; Integrasi Rakan Pelancongan</span><span class="font-semibold">RM8,000</span></li>
           </ul>
         </div>
 
         <div class="bg-[#F8FAFC] rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
           <div class="flex items-center justify-between border-b border-slate-200 pb-3">
-            <h3 class="font-heading font-bold text-base text-[#173653]">Anggaran Perbelanjaan (Tanpa Gaji Pekerja)</h3>
-            <span class="text-xs font-bold bg-[#E4B45B]/25 text-[#173653] px-2.5 py-1 rounded">Jumlah: RM81,000</span>
+            <h3 class="text-base text-[#173653]" data-i18n="exp_title">Anggaran Perbelanjaan (Tanpa Gaji Pekerja)</h3>
+            <span class="text-xs font-bold bg-[#E4B45B]/25 text-[#173653] px-2.5 py-1 rounded" data-i18n="tot_55k">Jumlah: RM55,000</span>
           </div>
           <div class="max-w-xs mx-auto">
             <canvas id="expensePieChart"></canvas>
           </div>
           <ul class="text-xs sm:text-sm text-slate-700 space-y-1.5 pt-2">
-            <li class="flex justify-between"><span>• Pembangunan Sistem &amp; Integrasi AI</span><span class="font-semibold">RM28,000</span></li>
-            <li class="flex justify-between"><span>• Infrastruktur Pelayan Awan &amp; GPU</span><span class="font-semibold">RM15,000</span></li>
-            <li class="flex justify-between"><span>• Pengumpulan &amp; Pemprosesan Data Dialek</span><span class="font-semibold">RM14,000</span></li>
-            <li class="flex justify-between"><span>• Pemasaran &amp; Pelancaran kepada Klien</span><span class="font-semibold">RM9,000</span></li>
-            <li class="flex justify-between"><span>• Peranti Ujian &amp; Peralatan Sokongan</span><span class="font-semibold">RM7,000</span></li>
-            <li class="flex justify-between"><span>• Pentadbiran, Pematuhan &amp; Kontingensi</span><span class="font-semibold">RM8,000</span></li>
+            <li class="flex justify-between"><span data-i18n="exp_1">• Pembangunan Sistem Aplikasi &amp; Integrasi AI</span><span class="font-semibold">RM19,000</span></li>
+            <li class="flex justify-between"><span data-i18n="exp_2">• Infrastruktur Pelayan Awan &amp; GPU</span><span class="font-semibold">RM10,000</span></li>
+            <li class="flex justify-between"><span data-i18n="exp_3">• Pengumpulan &amp; Pemprosesan Data Dialek</span><span class="font-semibold">RM9,500</span></li>
+            <li class="flex justify-between"><span data-i18n="exp_4">• Pemasaran &amp; Demo Syarikat Pelancongan</span><span class="font-semibold">RM5,500</span></li>
+            <li class="flex justify-between"><span data-i18n="exp_5">• Peranti Ujian &amp; Peralatan Sokongan</span><span class="font-semibold">RM4,500</span></li>
+            <li class="flex justify-between"><span data-i18n="exp_6">• Pentadbiran, Pematuhan &amp; Kontingensi</span><span class="font-semibold">RM6,500</span></li>
           </ul>
         </div>
       </div>
@@ -605,19 +626,28 @@ h1, h2, h3, h4, .font-heading {
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
       <div class="text-center max-w-2xl mx-auto">
         <span class="text-xs font-bold uppercase tracking-wider text-[#168C83]" data-i18n="team_tag">Struktur Organisasi &amp; Tugasan Individu</span>
-        <h2 class="font-heading text-2xl sm:text-3xl font-bold text-[#173653] mt-1" data-i18n="team_title">Carta Organisasi Gema Melayu Sdn. Bhd.</h2>
-        <p class="text-sm text-slate-600 mt-2">Tekan mana-mana kad ahli di bawah untuk membuka pautan atau paparan hasil tugasan individu.</p>
+        <h2 class="text-2xl sm:text-3xl text-[#173653] mt-1" data-i18n="team_title">Carta Organisasi Gema Melayu Sdn. Bhd.</h2>
+        <p class="text-sm text-slate-600 mt-2" data-i18n="team_desc">Tekan mana-mana kad ahli di bawah untuk membuka pautan atau paparan hasil tugasan individu.</p>
       </div>
 
       <!-- Aras 1: Pengarah Syarikat -->
       <div class="flex flex-col items-center">
-        <button type="button" onclick="openMemberWork('Nur Shafiqa binti Syafri', 'Pengarah Syarikat', 'https://example.com/tugasan-shafiqa', 'Penyediaan kepimpinan strategik, halatuju projek Gema Lokal, dan penyelarasan keseluruhan dokumentasi.') " class="w-full max-w-xs bg-white hover:border-[#168C83] rounded-2xl border-2 border-[#173653] p-6 text-center shadow-sm transition cursor-pointer group">
+        <button
+          type="button"
+          onclick="openMemberWork(
+            'Nur Shafiqa binti Syafri',
+            'role_director',
+            'https://example.com/tugasan-nur-shafiqa',
+            'work_director'
+          )"
+          class="w-full max-w-xs bg-white hover:border-[#168C83] rounded-2xl border-2 border-[#173653] p-6 text-center shadow-sm transition cursor-pointer group"
+        >
           <img src="images/pengarah.jpg" alt="Nur Shafiqa binti Syafri" onerror="this.style.display='none'; document.getElementById('av-director').classList.remove('hidden');" class="w-24 h-24 rounded-full object-cover mx-auto mb-3 border-2 border-[#E4B45B]">
-          <div id="av-director" class="hidden w-24 h-24 rounded-full bg-[#173653] text-[#E4B45B] font-heading font-extrabold text-xl flex items-center justify-center mx-auto mb-3 border-2 border-[#E4B45B]">NS</div>
-          <span class="inline-block px-3 py-0.5 rounded-full bg-[#173653] text-white text-xs font-semibold mb-2">Pengarah Syarikat</span>
-          <h3 class="font-heading font-bold text-base text-[#173653] group-hover:text-[#168C83] transition">Nur Shafiqa binti Syafri</h3>
+          <div id="av-director" class="hidden w-24 h-24 rounded-full bg-[#173653] text-[#E4B45B] font-heading text-xl flex items-center justify-center mx-auto mb-3 border-2 border-[#E4B45B]">NS</div>
+          <span class="inline-block px-3 py-0.5 rounded-full bg-[#173653] text-white text-xs font-semibold mb-2" data-i18n="role_director">Pengarah Syarikat</span>
+          <h3 class="text-base text-[#173653] group-hover:text-[#168C83] transition">Nur Shafiqa binti Syafri</h3>
           <p class="text-xs text-slate-500 mt-1">2518912</p>
-          <p class="text-xs font-semibold text-[#168C83] mt-3">Lihat Tugasan Individu →</p>
+          <p class="text-xs font-semibold text-[#168C83] mt-3" data-i18n="view_work">Lihat Tugasan Individu →</p>
         </button>
 
         <div class="w-0.5 h-8 bg-slate-300"></div>
@@ -626,31 +656,58 @@ h1, h2, h3, h4, .font-heading {
 
       <!-- Aras 2: 3 Pengurus -->
       <div class="grid md:grid-cols-3 gap-6 pt-2">
-        <button type="button" onclick="openMemberWork('Muhammad Wafiq bin Shahrin', 'Pengurus Projek', 'https://example.com/tugasan-wafiq', 'Penyelarasan pembangunan sistem, aliran kerja pelaksanaan, dan spesifikasi teknikal Gema Lokal.')" class="bg-white hover:border-[#168C83] rounded-2xl border border-slate-200 p-6 text-center shadow-sm transition cursor-pointer group">
+        <button
+          type="button"
+          onclick="openMemberWork(
+            'Muhammad Wafiq bin Shahrin',
+            'role_pm',
+            'https://example.com/tugasan-muhammad-wafiq',
+            'work_pm'
+          )"
+          class="bg-white hover:border-[#168C83] rounded-2xl border border-slate-200 p-6 text-center shadow-sm transition cursor-pointer group"
+        >
           <img src="images/pengurus-projek.jpg" alt="Muhammad Wafiq bin Shahrin" onerror="this.style.display='none'; document.getElementById('av-pm').classList.remove('hidden');" class="w-20 h-20 rounded-full object-cover mx-auto mb-3 border-2 border-[#168C83]">
-          <div id="av-pm" class="hidden w-20 h-20 rounded-full bg-[#168C83]/15 text-[#173653] font-heading font-extrabold text-lg flex items-center justify-center mx-auto mb-3 border-2 border-[#168C83]">MW</div>
-          <span class="inline-block px-3 py-0.5 rounded-full bg-[#E4B45B]/25 text-[#173653] text-xs font-semibold mb-2">Pengurus Projek</span>
-          <h3 class="font-heading font-bold text-base text-[#173653] group-hover:text-[#168C83] transition">Muhammad Wafiq bin Shahrin</h3>
-          <p class="text-xs text-slate-500 mt-1">Pembangunan &amp; Penyelarasan Sistem</p>
-          <p class="text-xs font-semibold text-[#168C83] mt-3">Lihat Tugasan Individu →</p>
+          <div id="av-pm" class="hidden w-20 h-20 rounded-full bg-[#168C83]/15 text-[#173653] font-heading text-lg flex items-center justify-center mx-auto mb-3 border-2 border-[#168C83]">MW</div>
+          <span class="inline-block px-3 py-0.5 rounded-full bg-[#E4B45B]/25 text-[#173653] text-xs font-semibold mb-2" data-i18n="role_pm">Pengurus Projek</span>
+          <h3 class="text-base text-[#173653] group-hover:text-[#168C83] transition">Muhammad Wafiq bin Shahrin</h3>
+          <p class="text-xs text-slate-500 mt-1" data-i18n="sub_pm">Pembangunan &amp; Penyelarasan Sistem</p>
+          <p class="text-xs font-semibold text-[#168C83] mt-3" data-i18n="view_work">Lihat Tugasan Individu →</p>
         </button>
 
-        <button type="button" onclick="openMemberWork('\'Ainan Nur \'Iffah binti Abd Hamid', 'Pengurus Kewangan', 'https://example.com/tugasan-ainan', 'Penyediaan unjuran kewangan seimbang RM81,000, pecahan kos sistem, dan analisis kebolehpasaran.')" class="bg-white hover:border-[#168C83] rounded-2xl border border-slate-200 p-6 text-center shadow-sm transition cursor-pointer group">
+        <button
+          type="button"
+          onclick="openMemberWork(
+            '\'Ainan Nur \'Iffah binti Abd Hamid',
+            'role_fin',
+            'https://example.com/tugasan-ainan-iffah',
+            'work_fin'
+          )"
+          class="bg-white hover:border-[#168C83] rounded-2xl border border-slate-200 p-6 text-center shadow-sm transition cursor-pointer group"
+        >
           <img src="images/pengurus-kewangan.jpg" alt="'Ainan Nur 'Iffah binti Abd Hamid" onerror="this.style.display='none'; document.getElementById('av-fin').classList.remove('hidden');" class="w-20 h-20 rounded-full object-cover mx-auto mb-3 border-2 border-[#168C83]">
-          <div id="av-fin" class="hidden w-20 h-20 rounded-full bg-[#173653] text-white font-heading font-extrabold text-lg flex items-center justify-center mx-auto mb-3 border-2 border-[#168C83]">AN</div>
-          <span class="inline-block px-3 py-0.5 rounded-full bg-[#168C83]/15 text-[#168C83] text-xs font-semibold mb-2">Pengurus Kewangan</span>
-          <h3 class="font-heading font-bold text-base text-[#173653] group-hover:text-[#168C83] transition">'Ainan Nur 'Iffah binti Abd Hamid</h3>
+          <div id="av-fin" class="hidden w-20 h-20 rounded-full bg-[#173653] text-white font-heading text-lg flex items-center justify-center mx-auto mb-3 border-2 border-[#168C83]">AN</div>
+          <span class="inline-block px-3 py-0.5 rounded-full bg-[#168C83]/15 text-[#168C83] text-xs font-semibold mb-2" data-i18n="role_fin">Pengurus Kewangan</span>
+          <h3 class="text-base text-[#173653] group-hover:text-[#168C83] transition">'Ainan Nur 'Iffah binti Abd Hamid</h3>
           <p class="text-xs text-slate-500 mt-1">2314928</p>
-          <p class="text-xs font-semibold text-[#168C83] mt-3">Lihat Tugasan Individu →</p>
+          <p class="text-xs font-semibold text-[#168C83] mt-3" data-i18n="view_work">Lihat Tugasan Individu →</p>
         </button>
 
-        <button type="button" onclick="openMemberWork('Iffah Batrisyia binti Sylvester', 'Pengurus Pentadbiran', 'https://example.com/tugasan-iffah', 'Pengurusan pentadbiran organisasi, dokumentasi rujukan, dan penyelarasan bahan sokongan projek.')" class="bg-white hover:border-[#168C83] rounded-2xl border border-slate-200 p-6 text-center shadow-sm transition cursor-pointer group">
+        <button
+          type="button"
+          onclick="openMemberWork(
+            'Iffah Batrisyia binti Sylvester',
+            'role_adm',
+            'https://example.com/tugasan-iffah-batrisyia',
+            'work_adm'
+          )"
+          class="bg-white hover:border-[#168C83] rounded-2xl border border-slate-200 p-6 text-center shadow-sm transition cursor-pointer group"
+        >
           <img src="images/pengurus-pentadbiran.jpg" alt="Iffah Batrisyia binti Sylvester" onerror="this.style.display='none'; document.getElementById('av-adm').classList.remove('hidden');" class="w-20 h-20 rounded-full object-cover mx-auto mb-3 border-2 border-[#168C83]">
-          <div id="av-adm" class="hidden w-20 h-20 rounded-full bg-[#E4B45B]/25 text-[#173653] font-heading font-extrabold text-lg flex items-center justify-center mx-auto mb-3 border-2 border-[#168C83]">IB</div>
-          <span class="inline-block px-3 py-0.5 rounded-full bg-[#E4B45B]/25 text-[#173653] text-xs font-semibold mb-2">Pengurus Pentadbiran</span>
-          <h3 class="font-heading font-bold text-base text-[#173653] group-hover:text-[#168C83] transition">Iffah Batrisyia binti Sylvester</h3>
+          <div id="av-adm" class="hidden w-20 h-20 rounded-full bg-[#E4B45B]/25 text-[#173653] font-heading text-lg flex items-center justify-center mx-auto mb-3 border-2 border-[#168C83]">IB</div>
+          <span class="inline-block px-3 py-0.5 rounded-full bg-[#E4B45B]/25 text-[#173653] text-xs font-semibold mb-2" data-i18n="role_adm">Pengurus Pentadbiran</span>
+          <h3 class="text-base text-[#173653] group-hover:text-[#168C83] transition">Iffah Batrisyia binti Sylvester</h3>
           <p class="text-xs text-slate-500 mt-1">2411976</p>
-          <p class="text-xs font-semibold text-[#168C83] mt-3">Lihat Tugasan Individu →</p>
+          <p class="text-xs font-semibold text-[#168C83] mt-3" data-i18n="view_work">Lihat Tugasan Individu →</p>
         </button>
       </div>
     </div>
@@ -662,7 +719,7 @@ h1, h2, h3, h4, .font-heading {
       <div class="flex items-start justify-between gap-4">
         <div>
           <span id="modal-role" class="inline-block px-3 py-0.5 rounded-full bg-[#168C83]/15 text-[#168C83] text-xs font-bold mb-1"></span>
-          <h3 id="modal-name" class="font-heading text-xl font-bold text-[#173653]"></h3>
+          <h3 id="modal-name" class="text-xl text-[#173653]"></h3>
         </div>
         <button type="button" onclick="closeMemberWork()" class="text-slate-400 hover:text-[#173653] font-bold text-lg px-2">✕</button>
       </div>
@@ -671,10 +728,10 @@ h1, h2, h3, h4, .font-heading {
 
       <div class="p-4 rounded-xl bg-[#F8FAFC] border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div class="text-xs text-slate-500 truncate">
-          <span class="font-semibold text-[#173653] block mb-0.5">Pautan Hasil Tugasan Individu:</span>
+          <span id="modal-link-lbl" class="font-semibold text-[#173653] block mb-0.5">Pautan Hasil Tugasan Individu:</span>
           <span id="modal-url-text"></span>
         </div>
-        <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer" class="shrink-0 px-4 py-2.5 rounded-xl bg-[#168C83] hover:bg-[#173653] text-white font-semibold text-xs text-center transition">
+        <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer" class="shrink-0 px-4 py-2.5 rounded-xl bg-[#168C83] hover:bg-[#173653] text-white font-semibold text-xs text-center transition" data-i18n="open_work_btn">
           Buka Pautan Tugasan ↗
         </a>
       </div>
@@ -685,17 +742,20 @@ h1, h2, h3, h4, .font-heading {
   <footer class="bg-[#173653] text-slate-200 py-10 border-t border-[#168C83]/40">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
       <div>
-        <p class="font-heading font-bold text-white text-base">Gema Lokal • Gema Melayu Sdn. Bhd.</p>
-        <p class="text-slate-300 mt-1">Sistem Ejen Pelancongan &amp; Terjemahan Dialek Pintar Malaysia</p>
+        <p class="font-heading text-white text-base">Gema Lokal • Gema Melayu Sdn. Bhd.</p>
+        <p class="text-slate-300 mt-1" data-i18n="footer_sub">Sistem Aplikasi Ejen Pelancongan &amp; Terjemahan Dialek Malaysia</p>
       </div>
       <div class="text-center sm:text-right">
-        <p>E-mel: <a href="mailto:Gemamelayu@gmail.com" class="text-[#E4B45B] underline">Gemamelayu@gmail.com</a></p>
+        <p><span data-i18n="email_lbl">E-mel:</span> <a href="mailto:Gemamelayu@gmail.com" class="text-[#E4B45B] underline">Gemamelayu@gmail.com</a></p>
         <p class="text-slate-400 mt-1">© 2026 Gema Melayu Sdn. Bhd.</p>
       </div>
     </div>
   </footer>
 
   <script>
+    let currentLang = 'ms';
+    let currentDialectKey = 'kelantan';
+
     function openTab(tabId) {
       document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
       document.getElementById(tabId).classList.remove('hidden');
@@ -711,42 +771,92 @@ h1, h2, h3, h4, .font-heading {
 
     const dialectData = {
       kelantan: {
-        location: "📍 Kesedaran Lokasi: Pasar Siti Khadijah, Kota Bharu, Kelantan",
-        input: "“Buleh tawar sikit ko kak? Ambo nok beli banyok ni.”",
-        bm: "“Boleh kurangkan harga sedikit, kakak? Saya hendak beli dalam kuantiti yang banyak.”",
-        en: "“Could you give a slight discount, sis? I’m planning to buy quite a few items.”",
-        culture: "Dalam budaya jual beli di Kelantan, panggilan hormat seperti “Kak” atau “Mok Cik” amat digalakkan sebelum memulakan tawar-menawar. Gunakan nada lembut dan sopan kerana tawar-menawar dianggap interaksi sosial yang mesra."
+        ms: {
+          location: "📍 Kesedaran Lokasi: Pasar Siti Khadijah, Kota Bharu, Kelantan",
+          input: "“Buleh tawar sikit ko kak? Ambo nok beli banyok ni.”",
+          bm: "“Boleh kurangkan harga sedikit, kakak? Saya hendak beli dalam kuantiti yang banyak.”",
+          en: "“Could you give a slight discount, sis? I’m planning to buy quite a few items.”",
+          culture: "Dalam budaya jual beli di Kelantan, panggilan hormat seperti “Kak” atau “Mok Cik” amat digalakkan sebelum memulakan tawar-menawar. Gunakan nada lembut dan sopan kerana tawar-menawar dianggap interaksi sosial yang mesra.",
+          context: "Situasi rundingan harga di pasar komuniti."
+        },
+        en: {
+          location: "📍 Location Awareness: Siti Khadijah Market, Kota Bharu, Kelantan",
+          input: "“Buleh tawar sikit ko kak? Ambo nok beli banyok ni.”",
+          bm: "“Boleh kurangkan harga sedikit, kakak? Saya hendak beli dalam kuantiti yang banyak.”",
+          en: "“Could you give a slight discount, sis? I’m planning to buy quite a few items.”",
+          culture: "In Kelantanese market interactions, polite address terms like “Kak” or “Mok Cik” are encouraged before bargaining. A friendly, soft tone is appreciated as bargaining is viewed as warm social rapport.",
+          context: "Price negotiation context at a local community market."
+        }
       },
       kedah: {
-        location: "📍 Kesedaran Lokasi: Pekan Rabu, Alor Setar, Kedah",
-        input: "“Hangpa nak pi mana satgi? Jom pekena laksa dulu.”",
-        bm: "“Kamu semua hendak pergi ke mana sebentar lagi? Mari makan laksa dahulu.”",
-        en: "“Where are you all heading shortly? Let’s grab some laksa first.”",
-        culture: "Perkataan “hangpa” (kamu semua) dan “satgi” (sebentar lagi) ialah sapaan biasa yang mesra di Kedah dan wilayah Utara. Pelawat digalakkan membalas ajakan makan dengan senyuman atau ucapan terima kasih yang sopan."
+        ms: {
+          location: "📍 Kesedaran Lokasi: Pekan Rabu, Alor Setar, Kedah",
+          input: "“Hangpa nak pi mana satgi? Jom pekena laksa dulu.”",
+          bm: "“Kamu semua hendak pergi ke mana sebentar lagi? Mari makan laksa dahulu.”",
+          en: "“Where are you all heading shortly? Let’s grab some laksa first.”",
+          culture: "Perkataan “hangpa” (kamu semua) dan “satgi” (sebentar lagi) ialah sapaan biasa yang mesra di Kedah dan wilayah Utara. Pelawat digalakkan membalas ajakan makan dengan senyuman atau ucapan terima kasih yang sopan.",
+          context: "Sapaan santai dan pelawaan makanan di kawasan tumpuan tempatan."
+        },
+        en: {
+          location: "📍 Location Awareness: Pekan Rabu, Alor Setar, Kedah",
+          input: "“Hangpa nak pi mana satgi? Jom pekena laksa dulu.”",
+          bm: "“Kamu semua hendak pergi ke mana sebentar lagi? Mari makan laksa dahulu.”",
+          en: "“Where are you all heading shortly? Let’s grab some laksa first.”",
+          culture: "Terms like “hangpa” (you all) and “satgi” (shortly/later) are friendly everyday expressions in Kedah. Visitors are encouraged to respond politely with a smile or warm thanks.",
+          context: "Casual greeting and food invitation in a local hub."
+        }
       },
       sabah: {
-        location: "📍 Kesedaran Lokasi: Pasar Filipina, Kota Kinabalu, Sabah",
-        input: "“Bah, mari sini dulu bah! Ini hasil laut segar baru naik.”",
-        bm: "“Mari ke sini dahulu! Ini hasil laut segar yang baru sahaja tiba.”",
-        en: "“Come on over here! These are fresh seafood catches that just arrived.”",
-        culture: "Partikel “bah” di Sabah berfungsi sebagai penegasan mesra atau ajakan ramah dan bukan bermaksud kasar. Masyarakat Sabah sangat menghargai sapaan sopan serta pertanyaan ringkas sebelum memilih barangan."
+        ms: {
+          location: "📍 Kesedaran Lokasi: Pasar Filipina, Kota Kinabalu, Sabah",
+          input: "“Bah, mari sini dulu bah! Ini hasil laut segar baru naik.”",
+          bm: "“Mari ke sini dahulu! Ini hasil laut segar yang baru sahaja tiba.”",
+          en: "“Come on over here! These are fresh seafood catches that just arrived.”",
+          culture: "Partikel “bah” di Sabah berfungsi sebagai penegasan mesra atau ajakan ramah dan bukan bermaksud kasar. Masyarakat Sabah sangat menghargai sapaan sopan serta pertanyaan ringkas sebelum memilih barangan.",
+          context: "Interaksi promosi hasil tempatan dengan sapaan mesra."
+        },
+        en: {
+          location: "📍 Location Awareness: Filipino Market, Kota Kinabalu, Sabah",
+          input: "“Bah, mari sini dulu bah! Ini hasil laut segar baru naik.”",
+          bm: "“Mari ke sini dahulu! Ini hasil laut segar yang baru sahaja tiba.”",
+          en: "“Come on over here! These are fresh seafood catches that just arrived.”",
+          culture: "The particle “bah” in Sabah acts as a friendly emphasis or welcoming cue rather than rudeness. Polite greetings and brief questions before browsing are warmly received.",
+          context: "Local produce greeting with warm conversational emphasis."
+        }
       },
       sarawak: {
-        location: "📍 Kesedaran Lokasi: Tebingan Sungai Kuching (Waterfront), Sarawak",
-        input: "“Kamek maok nanyak jalan ke Kampung Budaya, jauh sik dari sitok?”",
-        bm: "“Saya hendak bertanya arah ke Kampung Budaya, adakah jauh dari sini?”",
-        en: "“I would like to ask for directions to the Cultural Village—is it far from here?”",
-        culture: "Dalam dialek Melayu Sarawak, “kamek” bermaksud saya manakala “kitak” ialah panggilan sopan untuk awak/anda. Menggunakan “kitak” ketika bertanya arah menunjukkan rasa hormat kepada penduduk tempatan."
+        ms: {
+          location: "📍 Kesedaran Lokasi: Tebingan Sungai Kuching (Waterfront), Sarawak",
+          input: "“Kamek maok nanyak jalan ke Kampung Budaya, jauh sik dari sitok?”",
+          bm: "“Saya hendak bertanya arah ke Kampung Budaya, adakah jauh dari sini?”",
+          en: "“I would like to ask for directions to the Cultural Village—is it far from here?”",
+          culture: "Dalam dialek Melayu Sarawak, “kamek” bermaksud saya manakala “kitak” ialah panggilan sopan untuk awak/anda. Menggunakan “kitak” ketika bertanya arah menunjukkan rasa hormat kepada penduduk tempatan.",
+          context: "Pertanyaan arah destinasi pelancongan kepada penduduk setempat."
+        },
+        en: {
+          location: "📍 Location Awareness: Kuching Waterfront, Sarawak",
+          input: "“Kamek maok nanyak jalan ke Kampung Budaya, jauh sik dari sitok?”",
+          bm: "“Saya hendak bertanya arah ke Kampung Budaya, adakah jauh dari sini?”",
+          en: "“I would like to ask for directions to the Cultural Village—is it far from here?”",
+          culture: "In Sarawak Malay dialect, “kamek” means I/me while “kitak” is a polite form of you. Using “kitak” when asking for directions reflects courtesy toward locals.",
+          context: "Asking for tourist destination directions in a polite setting."
+        }
       }
     };
 
-    function selectDialect(region) {
-      const data = dialectData[region];
+    function renderDialect() {
+      const data = dialectData[currentDialectKey][currentLang];
       document.getElementById('demo-location').textContent = data.location;
       document.getElementById('demo-input').textContent = data.input;
       document.getElementById('demo-bm').textContent = data.bm;
       document.getElementById('demo-en').textContent = data.en;
       document.getElementById('demo-culture').textContent = data.culture;
+      document.getElementById('demo-context').textContent = data.context;
+    }
+
+    function selectDialect(region) {
+      currentDialectKey = region;
+      renderDialect();
 
       document.querySelectorAll('.dial-btn').forEach(btn => {
         btn.className = "dial-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white border border-slate-300 text-[#173653] hover:border-[#168C83] transition";
@@ -763,36 +873,157 @@ h1, h2, h3, h4, .font-heading {
         nav_prospect: "Prospek & SWOT",
         nav_finance: "Kewangan",
         nav_team: "Pasukan",
-        hero_badge: "✨ Inovasi Digital Pelancongan Malaysia • Gema Melayu Sdn. Bhd.",
-        hero_title: "Sistem Ejen Pelancongan & Terjemahan Dialek Pintar",
-        hero_desc: "Sistem bersepadu berasaskan Kecerdasan Buatan Agentif (Agentic AI) yang mengecam variasi dialek tempatan, mengesan konteks lokasi pelancong, dan membimbing adab serta kesopanan budaya Malaysia secara masa nyata.",
-        name_why_title: "Makna Nama Gema Lokal",
-        name_why_desc: "Nama Gema Lokal menggabungkan dua elemen utama sistem: Gema merujuk kepada suara dan pertuturan dialek komuniti tempatan, manakala Lokal merujuk kepada konteks lokasi, adat, dan budaya setempat mengikut kawasan di Malaysia.",
+        hero_badge: "✨ Sistem Aplikasi Pelancongan B2B • Gema Melayu Sdn. Bhd.",
+        hero_title: "Sistem Aplikasi Ejen Pelancongan & Terjemahan Dialek",
+        hero_desc: "Sistem aplikasi bersepadu berasaskan Kecerdasan Buatan Agentif (Agentic AI) yang memfokuskan pengecaman dialek tempatan, kesedaran lokasi, dan panduan budaya Malaysia untuk kegunaan syarikat pelancongan.",
+        name_why_title: "Justifikasi Nama Gema Lokal",
+        name_why_desc: "Gema Lokal menggabungkan dua dimensi utama tanpa sempang: Gema merujuk kepada suara dan pertuturan dialek komuniti tempatan, manakala Lokal merujuk kepada konteks lokasi, adat, dan kesopanan budaya setempat mengikut kawasan di Malaysia.",
         cta_demo: "Cuba Simulasi Dialek",
         cta_more: "Terokai Maklumat",
+        mock_loc: "📍 Lokasi: Kota Bharu, Kelantan",
+        mock_in_lbl: "Input Dialek Tempatan",
+        mock_detected: "Dikesan",
+        mock_out_lbl: "Terjemahan (Bahasa Melayu / Bahasa Pilihan):",
+        mock_out_val: "“Apa khabar awak hari ini? Hendak pergi makan di mana?”",
+        mock_tip_lbl: "💡 Panduan Budaya Setempat:",
+        mock_tip_val: "Kata ganti diri “demo” digunakan secara mesra sesama kenalan di Kelantan. Balas dengan nada ramah dan sopan ketika berinteraksi dengan komuniti setempat.",
+        mock_mode: "Mod: Sistem Aplikasi Pelancongan",
+        mock_active: "● Aktif",
         about_tag: "Profil Syarikat",
-        about_desc: "Gema Melayu Sdn. Bhd. (ditubuhkan pada tahun 2026) ialah syarikat teknologi dan inovasi digital yang berfokus kepada pembangunan sistem pintar berasaskan kecerdasan buatan bagi memudahkan komunikasi, memperkayakan sektor pelancongan, serta memelihara keunikan dialek dan budaya tempatan Malaysia.",
+        about_desc: "Gema Melayu Sdn. Bhd. (ditubuhkan pada tahun 2026) ialah syarikat inovasi teknologi digital yang membangunkan sistem aplikasi pintar berasaskan kecerdasan buatan bagi menyokong komunikasi, memperkayakan perkhidmatan sektor pelancongan, serta memelihara keunikan dialek dan budaya tempatan Malaysia.",
         mission_title: "Misi Syarikat",
         mission_desc: "Menghubungkan masyarakat melalui teknologi yang inovatif serta memelihara keunikan bahasa dan budaya tempatan.",
         vision_title: "Visi Syarikat",
         vision_desc: "Menjadi sebuah syarikat inovasi digital yang memperkenalkan identiti dan kepelbagaian budaya Malaysia ke peringkat antarabangsa melalui teknologi moden.",
+        img_company_lbl: "Ruang Gambar / Ilustrasi Syarikat",
+        corp_form_lbl: "Bentuk Perniagaan:",
+        corp_form_val: "Sendirian Berhad (2026)",
+        corp_email_lbl: "E-mel Rasmi:",
+        corp_focus_lbl: "Fokus Utama:",
+        corp_focus_val: "Dialek Tempatan & Sistem Aplikasi Pelancongan",
         rationale_tag: "Rasional Projek",
-        rationale_title: "Data Pelancongan 2025 & Keperluan Inovasi Sistem",
+        rationale_title: "Data Pelancongan 2025 & Keperluan Inovasi Sistem Aplikasi",
+        stat1_lbl: "Ketibaan Pelawat Antarabangsa (2025)",
+        stat1_val: "42.2 Juta",
+        stat1_sub: "▲ Meningkat 11.2% berbanding tahun sebelumnya",
+        stat2_lbl: "Perbelanjaan Pelancongan Masuk (2025)",
+        stat2_val: "RM124.8 Bilion",
+        stat2_sub: "Menunjukkan skala interaksi perkhidmatan & pelancongan",
+        stat3_lbl: "Sumbangan KDNK Pelancongan (2025)",
+        stat3_val: "RM323.0 Bilion",
+        stat3_sub: "Bersamaan 15.9% daripada keseluruhan KDNK negara",
+        adapt_badge: "Penyelesaian Luar Negara: Mengadaptasi",
+        adapt_desc: "Aplikasi terjemahan luar negara umumnya mengadaptasi model bahasa umum untuk terjemahan pantas, namun masih cenderung menterjemah secara literal dan kurang peka terhadap variasi dialek serta adab komunikasi tempatan di Malaysia.",
+        innov_badge: "Pendekatan Gema Lokal: Menginovasi",
+        innov_desc: "Gema Lokal menginovasi sistem aplikasi ejen pelancongan pintar berasaskan Agentic AI yang menyatukan pengecaman dialek, kesedaran lokasi, dan panduan budaya untuk kegunaan syarikat pelancongan.",
         obj_tag: "Objektif Projek",
-        obj_title: "Matlamat Utama Pembangunan Sistem",
+        obj_title: "Matlamat Utama Pembangunan Sistem Aplikasi",
+        obj_1: "Membangunkan sistem aplikasi Agentic AI yang mampu mengecam dialek pertuturan dan menyesuaikan terjemahan mengikut konteks lokasi pengguna.",
+        obj_2: "Menyediakan modul panduan adab, etika sapaan, dan kesopanan budaya setempat bagi mengurangkan salah faham antara pelawat dengan komuniti tempatan.",
+        obj_3: "Menghubungkan syarikat pelancongan, penyedia perkhidmatan, dan komuniti tempatan dengan pelawat melalui sistem aplikasi bersepadu.",
         sys_tag: "Seni Bina & Spesifikasi",
-        sys_title: "Butiran Pembangunan Sistem Gema Lokal",
+        sys_title: "Butiran Pembangunan Sistem Aplikasi Gema Lokal",
+        tab_intro: "Pengenalan Produk",
+        tab_design: "Reka Bentuk",
+        tab_spec: "Spesifikasi Agentic AI",
+        tab_tools: "Bahan & Peralatan",
+        tab_tech: "Teknik Pembangunan",
+        tab_intro_h: "Pengenalan Produk",
+        tab_intro_p: "Gema Lokal ialah sebuah sistem aplikasi ejen pelancongan pintar dan penterjemahan dialek bersepadu yang dibangunkan oleh Gema Melayu Sdn. Bhd. untuk kegunaan syarikat pelancongan. Sistem ini tidak dibuka secara umum kepada pengguna awam secara bebas, sebaliknya direka khas bagi menyokong operasi syarikat pelancongan dalam mengenal pasti dialek pertuturan, mengesan konteks lokasi, mentafsir maksud perbualan setempat, dan menyediakan panduan budaya Malaysia.",
+        tab_design_h: "Reka Bentuk Antaramuka",
+        tab_design_p: "Reka bentuk sistem aplikasi menekankan kesederhanaan, kejelasan maklumat, dan kebolehcapaian melalui antaramuka bersih menggunakan Bahasa Melayu sebagai bahasa asas, sambil menyediakan pilihan bahasa lain untuk pelawat antarabangsa. Susun atur skrin memisahkan input dialek, hasil terjemahan mengikut konteks, serta kotak panduan budaya setempat.",
+        tab_spec_h: "Spesifikasi Utama Kecerdasan Buatan Agentif",
+        sp1_h: "Kesedaran Lokasi",
+        sp1_p: "Mengesan lokasi atau kawasan pelancongan secara automatik bagi memilih rujukan dialek dan konteks persekitaran.",
+        sp2_h: "Pengecaman Dialek",
+        sp2_p: "Mengenal pasti variasi dialek pertuturan setempat (Utara, Pantai Timur, Selatan, Sabah, dan Sarawak) daripada input suara atau teks.",
+        sp3_h: "Pemahaman Konteks",
+        sp3_p: "Mentafsir maksud perbualan dan ungkapan dialek berdasarkan situasi sebenar, bukan terjemahan literal perkataan demi perkataan.",
+        sp4_h: "Terjemahan Adaptif",
+        sp4_p: "Menyesuaikan gaya dan pilihan terjemahan mengikut konteks perbualan serta bahasa pilihan pengguna.",
+        sp5_h: "Bantuan Budaya",
+        sp5_p: "Menyediakan penerangan ringkas berkaitan adat, etika sapaan, dan kesopanan masyarakat setempat bagi mengelakkan salah faham.",
+        tab_tools_h: "Bahan dan Peralatan Sistem Aplikasi",
+        tl1_h: "Infrastruktur Pengkomputeran dan Awan",
+        tl1_p: "Pelayan awan berprestasi tinggi, persekitaran GPU awan untuk latihan model bahasa/pertuturan dialek, dan storan awan selamat.",
+        tl2_h: "Perisian, Rangka Kerja dan Teknologi AI",
+        tl2_p: "Enjin kecerdasan buatan agentif, modul pengurusan konteks dan memori perbualan, perkhidmatan geolokasi, dan reka bentuk antaramuka.",
+        tl3_h: "Korpus Dialek dan Pangkalan Data Budaya",
+        tl3_p: "Set data audio dan teks dialek tempatan bersama pangkalan data adab, ungkapan, dan etika budaya setempat.",
+        tl4_h: "Peralatan Pengujian Lapangan",
+        tl4_p: "Peranti mudah alih pintar, mikrofon luaran, dan perakam audio lapangan untuk menguji kualiti suara dialek serta prestasi sistem aplikasi.",
+        tab_tech_h: "Teknik Pembangunan",
+        tab_tech_p: "Pembangunan sistem aplikasi Gema Lokal menggunakan pendekatan kejuruteraan perisian bermodul yang menggabungkan pemprosesan audio dan bahasa dengan kerangka kecerdasan buatan agentif. Korpus pertuturan dan teks dialek dikumpul, dibersihkan, dan dilabelkan mengikut konteks serta wilayah bagi melatih dan menala halus model sebelum diintegrasikan dengan modul kesedaran lokasi dan pangkalan data budaya.",
         demo_tag: "Demonstrasi Sistem",
         demo_title: "Simulasi Pengecaman Dialek & Bantuan Budaya",
         demo_desc: "Pilih wilayah di bawah untuk melihat bagaimana Agentic AI Gema Lokal mentafsir dialek, maksud konteks, dan adab tempatan.",
+        demo_base_lang: "Bahasa Asas: Melayu",
+        demo_in_lbl: "Ungkapan Dialek Tempatan:",
+        demo_bm_lbl: "Terjemahan Adaptif (Bahasa Melayu):",
+        demo_en_lbl: "Pilihan Terjemahan (Bahasa Inggeris):",
+        demo_cul_lbl: "💡 Bantuan Budaya & Etika Setempat",
+        demo_ctx_lbl: "Analisis Konteks AI:",
         gantt_tag: "Jadual Pelaksanaan",
         gantt_title: "Pelan Kerja Tahunan (Carta Gantt)",
-        prospect_tag: "Prospek & Ekosistem Pelancongan",
-        prospect_title: "Klien Sasaran, Kerjasama Strategik & SWOT",
+        gantt_col1: "Aktiviti / Bulan",
+        gantt_r1: "Perancangan & Kajian Awal",
+        gantt_r2: "Pembangunan & Reka Bentuk",
+        gantt_r3: "Pelaksanaan & Pembinaan Sistem Aplikasi",
+        gantt_r4: "Pengujian & Penilaian Dialek",
+        gantt_r5: "Pelancaran & Penyelenggaraan",
+        prospect_tag: "Klien Sasaran & Kebolehpasaran",
+        prospect_title: "Syarikat Pelancongan Sasaran, Kerjasama & SWOT",
+        prospect_desc: "Gema Lokal dibangunkan sebagai sistem aplikasi untuk klien syarikat pelancongan (tidak dibuka secara umum kepada pengguna awam secara bebas), bagi membantu operasi layanan pelawat, komunikasi dialek, dan panduan budaya.",
+        img_eco_lbl: "🖼️ Ilustrasi Ekosistem Pelancongan",
+        cl1_h: "Agensi Pelancongan & Operator Lawatan",
+        cl1_p: "Syarikat pengendali pakej pelancongan dan pemandu pelancong yang melanggan sistem aplikasi untuk memudahkan komunikasi bersama komuniti setempat.",
+        cl2_h: "Syarikat Perhotelan & Pengurusan Destinasi",
+        cl2_p: "Hotel, pusat informasi pelancongan, dan penganjur acara yang memerlukan sistem bantuan bahasa dialek serta etika budaya tempatan.",
+        cl3_h: "Perusahaan Pelancongan Komuniti",
+        cl3_p: "Koperasi dan penyedia perkhidmatan pelancongan komuniti yang bekerjasama dalam memperluas pengalaman pelawat di destinasi terpilih.",
+        partner_h: "Jalinan Kerjasama Strategik",
+        swot_h: "Analisis SWOT Kebolehpasaran",
+        swot_s_h: "Strengths (Kekuatan)",
+        swot_s_p: "Memfokuskan pengecaman dialek tempatan, kesedaran lokasi, dan panduan budaya secara bersepadu menggunakan Agentic AI khusus untuk sektor pelancongan.",
+        swot_w_h: "Weaknesses (Kelemahan)",
+        swot_w_p: "Memerlukan kos pembangunan sistem aplikasi, infrastruktur awan, dan pengumpulan korpus data dialek yang terancang pada peringkat awal.",
+        swot_o_h: "Opportunities (Peluang)",
+        swot_o_p: "Jumlah ketibaan pelawat antarabangsa yang tinggi (42.2 juta pada 2025) serta permintaan syarikat pelancongan terhadap penyelesaian digital bersepadu.",
+        swot_t_h: "Threats (Ancaman)",
+        swot_t_p: "Persaingan aplikasi terjemahan umum sedia ada serta cabaran ketepatan dialek dalam persekitaran pertuturan sebenar yang bising.",
         fin_tag: "Sumber Kewangan",
-        fin_title: "Unjuran Kewangan Sistem (RM81,000.00 Seimbang)",
+        fin_title: "Unjuran Kewangan Sistem Aplikasi (RM55,000.00 Seimbang)",
+        fin_desc: "Peruntukan ini adalah untuk membangunkan sebuah sistem aplikasi bersepadu bagi syarikat pelancongan (tidak dibuka secara umum kepada orang awam), merangkumi enjin Agentic AI, pemprosesan dialek, pangkalan data budaya, dan infrastruktur awan. Anggaran pendapatan dan perbelanjaan ditetapkan seimbang pada RM55,000.00 tanpa melibatkan kos gaji pekerja.",
+        inc_title: "Anggaran Pendapatan",
+        exp_title: "Anggaran Perbelanjaan (Tanpa Gaji Pekerja)",
+        tot_55k: "Jumlah: RM55,000",
+        inc_1: "• Modal Awal Syarikat",
+        inc_2: "• Geran Inovasi & Dana Pembangunan",
+        inc_3: "• Langganan Sistem Aplikasi Syarikat Pelancongan",
+        inc_4: "• Kerjasama & Integrasi Rakan Pelancongan",
+        exp_1: "• Pembangunan Sistem Aplikasi & Integrasi AI",
+        exp_2: "• Infrastruktur Pelayan Awan & GPU",
+        exp_3: "• Pengumpulan & Pemprosesan Data Dialek",
+        exp_4: "• Pemasaran & Demo Syarikat Pelancongan",
+        exp_5: "• Peranti Ujian & Peralatan Sokongan",
+        exp_6: "• Pentadbiran, Pematuhan & Kontingensi",
         team_tag: "Struktur Organisasi & Tugasan Individu",
-        team_title: "Carta Organisasi Gema Melayu Sdn. Bhd."
+        team_title: "Carta Organisasi Gema Melayu Sdn. Bhd.",
+        team_desc: "Tekan mana-mana kad ahli di bawah untuk membuka pautan atau paparan hasil tugasan individu.",
+        role_director: "Pengarah Syarikat",
+        role_pm: "Pengurus Projek",
+        sub_pm: "Pembangunan & Penyelarasan Sistem",
+        role_fin: "Pengurus Kewangan",
+        role_adm: "Pengurus Pentadbiran",
+        view_work: "Lihat Tugasan Individu →",
+        work_director: "Kepimpinan strategik projek, penyelarasan keseluruhan kertas kerja, dan hala tuju sistem aplikasi Gema Lokal.",
+        work_pm: "Penyelarasan pembangunan sistem aplikasi, aliran kerja pelaksanaan, dan spesifikasi teknikal Agentic AI.",
+        work_fin: "Penyediaan unjuran kewangan seimbang RM55,000.00, pecahan kos sistem aplikasi, dan analisis kebolehpasaran.",
+        work_adm: "Pengurusan pentadbiran organisasi, penyelarasan dokumentasi, dan penyediaan bahan sokongan projek.",
+        modal_link_lbl: "Pautan Hasil Tugasan Individu:",
+        open_work_btn: "Buka Pautan Tugasan ↗",
+        footer_sub: "Sistem Aplikasi Ejen Pelancongan & Terjemahan Dialek Malaysia",
+        email_lbl: "E-mel:"
       },
       en: {
         nav_about: "About & Rationale",
@@ -802,40 +1033,164 @@ h1, h2, h3, h4, .font-heading {
         nav_prospect: "Prospects & SWOT",
         nav_finance: "Finance",
         nav_team: "Team",
-        hero_badge: "✨ Malaysia Tourism Digital Innovation • Gema Melayu Sdn. Bhd.",
-        hero_title: "Smart Tourism Agent & Dialect Translation System",
-        hero_desc: "An integrated Agentic AI system that recognizes regional Malaysian dialects, detects tourist location context, and guides local cultural etiquette in real time.",
+        hero_badge: "✨ B2B Tourism Application System • Gema Melayu Sdn. Bhd.",
+        hero_title: "Tourism Agent & Dialect Translation Application System",
+        hero_desc: "An integrated Agentic AI application system focused on regional dialect recognition, location awareness, and Malaysian cultural guidance built for tourism companies.",
         name_why_title: "Meaning of Gema Lokal",
-        name_why_desc: "Gema Lokal combines two core dimensions of the system: Gema refers to the voice and dialect speech of local communities, while Lokal refers to location context, customs, and cultural norms across Malaysia.",
+        name_why_desc: "Gema Lokal unites two core dimensions without a hyphen: Gema refers to local community dialect speech and voice, while Lokal refers to location context, customs, and cultural etiquette across Malaysia.",
         cta_demo: "Try Dialect Demo",
         cta_more: "Explore Details",
+        mock_loc: "📍 Location: Kota Bharu, Kelantan",
+        mock_in_lbl: "Local Dialect Input",
+        mock_detected: "Detected",
+        mock_out_lbl: "Translation (Malay / Selected Language):",
+        mock_out_val: "“How are you doing today? Where are you heading to eat?”",
+        mock_tip_lbl: "💡 Local Cultural Tip:",
+        mock_tip_val: "The pronoun “demo” is used warmly among acquaintances in Kelantan. Reply with a friendly and polite tone when interacting with local communities.",
+        mock_mode: "Mode: Tourism Application System",
+        mock_active: "● Active",
         about_tag: "Company Profile",
-        about_desc: "Gema Melayu Sdn. Bhd. (established in 2026) is a technology and digital innovation company focused on building AI-driven smart systems to ease communication, enrich tourism experiences, and preserve Malaysia's local dialects and culture.",
+        about_desc: "Gema Melayu Sdn. Bhd. (established in 2026) is a digital technology innovation company developing an AI-driven application system to support communication, enrich tourism services, and preserve Malaysia's local dialects and culture.",
         mission_title: "Company Mission",
         mission_desc: "Connecting communities through innovative technology while preserving local language and cultural heritage.",
         vision_title: "Company Vision",
         vision_desc: "To become a digital innovation company showcasing Malaysia's identity and cultural diversity globally through modern technology.",
+        img_company_lbl: "Company Image / Illustration Space",
+        corp_form_lbl: "Business Entity:",
+        corp_form_val: "Private Limited / Sdn. Bhd. (2026)",
+        corp_email_lbl: "Official Email:",
+        corp_focus_lbl: "Core Focus:",
+        corp_focus_val: "Local Dialects & Tourism Application System",
         rationale_tag: "Project Rationale",
-        rationale_title: "2025 Tourism Data & System Innovation Need",
+        rationale_title: "2025 Tourism Data & Application System Innovation Need",
+        stat1_lbl: "International Tourist Arrivals (2025)",
+        stat1_val: "42.2 Million",
+        stat1_sub: "▲ Up 11.2% compared to the previous year",
+        stat2_lbl: "Inbound Tourism Expenditure (2025)",
+        stat2_val: "RM124.8 Billion",
+        stat2_sub: "Reflects high-scale tourism and service interactions",
+        stat3_lbl: "Tourism GDP Contribution (2025)",
+        stat3_val: "RM323.0 Billion",
+        stat3_sub: "Equivalent to 15.9% of Malaysia's total GDP",
+        adapt_badge: "Foreign Solutions: Adapting",
+        adapt_desc: "Foreign translation apps generally adapt broad language models for quick translation, yet often translate literally and lack sensitivity to regional dialects and local etiquette in Malaysia.",
+        innov_badge: "Gema Lokal Approach: Innovating",
+        innov_desc: "Gema Lokal innovates an Agentic AI smart tourism application system combining dialect recognition, location awareness, and cultural guidance for tourism companies.",
         obj_tag: "Project Objectives",
-        obj_title: "Core System Development Goals",
+        obj_title: "Core Application System Goals",
+        obj_1: "Develop an Agentic AI application system capable of recognizing dialect speech and adapting translations to user location context.",
+        obj_2: "Provide a cultural etiquette, greeting norms, and local politeness module to reduce misunderstandings between visitors and local communities.",
+        obj_3: "Connect tourism companies, service providers, and local communities with visitors through an integrated application system.",
         sys_tag: "Architecture & Specifications",
-        sys_title: "Gema Lokal System Development Details",
+        sys_title: "Gema Lokal Application System Details",
+        tab_intro: "Product Overview",
+        tab_design: "Interface Design",
+        tab_spec: "Agentic AI Specs",
+        tab_tools: "Materials & Tools",
+        tab_tech: "Development Method",
+        tab_intro_h: "Product Overview",
+        tab_intro_p: "Gema Lokal is an integrated smart tourism agent and dialect translation application system developed by Gema Melayu Sdn. Bhd. for tourism companies. Rather than being openly released to the general public at large, it is designed to support tourism companies in recognizing dialect speech, detecting location context, interpreting local meaning, and offering cultural guidance.",
+        tab_design_h: "Interface Design",
+        tab_design_p: "The application system interface prioritizes simplicity, clarity, and accessibility using Malay as the base language, while providing language options for international visitors. The layout separates dialect input, contextual translation output, and local cultural guidance.",
+        tab_spec_h: "Key Agentic AI Specifications",
+        sp1_h: "Location Awareness",
+        sp1_p: "Automatically detects the user's location or tourism area to select relevant dialect references and environmental context.",
+        sp2_h: "Dialect Recognition",
+        sp2_p: "Identifies regional dialect variations (Northern, East Coast, Southern, Sabah, and Sarawak) from voice or text input.",
+        sp3_h: "Context Understanding",
+        sp3_p: "Interprets conversational meaning and dialect expressions based on real situations rather than word-for-word literal translation.",
+        sp4_h: "Adaptive Translation",
+        sp4_p: "Adjusts translation style and output options according to conversational context and the user's selected language.",
+        sp5_h: "Cultural Guidance",
+        sp5_p: "Provides concise guidance on local customs, greeting norms, and cultural etiquette to prevent misunderstandings.",
+        tab_tools_h: "Application System Materials and Equipment",
+        tl1_h: "Computing and Cloud Infrastructure",
+        tl1_p: "High-performance cloud servers, cloud GPU environments for training dialect speech/language models, and secure cloud storage.",
+        tl2_h: "Software, Frameworks and AI Technology",
+        tl2_p: "Agentic AI engine, context and conversation memory management modules, geolocation services, and UI/UX design tools.",
+        tl3_h: "Dialect Corpus and Cultural Database",
+        tl3_p: "Local dialect audio and text datasets paired with a database of local customs, expressions, and cultural etiquette.",
+        tl4_h: "Field Testing Equipment",
+        tl4_p: "Smart mobile devices, external microphones, and field audio recorders to test dialect audio quality and application performance.",
+        tab_tech_h: "Development Method",
+        tab_tech_p: "Gema Lokal is built using a modular software engineering approach combining audio and language processing with an Agentic AI framework. Dialect speech and text corpora are collected, cleaned, and annotated by context and region to train and fine-tune models before integrating location awareness and cultural databases.",
         demo_tag: "System Demonstration",
         demo_title: "Dialect Recognition & Cultural Guidance Simulation",
         demo_desc: "Select a region below to see how Gema Lokal's Agentic AI interprets dialects, context, and local etiquette.",
-        gantt_tag: "Implementation Schedule",
+        demo_base_lang: "Base Language: Malay",
+        demo_in_lbl: "Local Dialect Expression:",
+        demo_bm_lbl: "Adaptive Translation (Malay):",
+        demo_en_lbl: "Translation Option (English):",
+        demo_cul_lbl: "💡 Cultural & Local Etiquette Guidance",
+        demo_ctx_lbl: "AI Context Analysis:",
+        gantt_tag: "Implementation Timeline",
         gantt_title: "Annual Work Plan (Gantt Chart)",
-        prospect_tag: "Prospects & Tourism Ecosystem",
-        prospect_title: "Target Clients, Partnerships & SWOT",
+        gantt_col1: "Activity / Month",
+        gantt_r1: "Planning & Initial Study",
+        gantt_r2: "Design & System Architecture",
+        gantt_r3: "Application System Implementation",
+        gantt_r4: "Dialect Testing & Evaluation",
+        gantt_r5: "Launch & Maintenance",
+        prospect_tag: "Target Clients & Marketability",
+        prospect_title: "Target Tourism Companies, Partnerships & SWOT",
+        prospect_desc: "Gema Lokal is built as an application system for tourism company clients (not openly released to the general public), supporting visitor service operations, dialect communication, and cultural guidance.",
+        img_eco_lbl: "🖼️ Tourism Ecosystem Illustration",
+        cl1_h: "Travel Agencies & Tour Operators",
+        cl1_p: "Tour package operators and guides subscribing to the application system to ease communication with local communities.",
+        cl2_h: "Hospitality & Destination Management",
+        cl2_p: "Hotels, tourist information centres, and event organizers needing dialect assistance and local cultural etiquette guidance.",
+        cl3_h: "Community Tourism Enterprises",
+        cl3_p: "Cooperatives and community-based tourism providers partnering to enrich visitor experiences in selected destinations.",
+        partner_h: "Strategic Partnerships",
+        swot_h: "Marketability SWOT Analysis",
+        swot_s_h: "Strengths",
+        swot_s_p: "Focuses on regional dialect recognition, location awareness, and cultural guidance in one integrated Agentic AI system for tourism.",
+        swot_w_h: "Weaknesses",
+        swot_w_p: "Requires upfront investment in application system development, cloud infrastructure, and structured dialect data collection.",
+        swot_o_h: "Opportunities",
+        swot_o_p: "High international tourist arrivals (42.2 million in 2025) and tourism company demand for integrated digital solutions.",
+        swot_t_h: "Threats",
+        swot_t_p: "Competition from general translation apps and dialect accuracy challenges in noisy real-world environments.",
         fin_tag: "Financial Plan",
-        fin_title: "System Financial Projection (Balanced RM81,000.00)",
+        fin_title: "Application System Financial Projection (Balanced RM55,000.00)",
+        fin_desc: "This budget covers developing an integrated application system for tourism companies (not open to the general public), including the Agentic AI engine, dialect processing, cultural database, and cloud infrastructure. Projected income and expenditure are balanced at RM55,000.00 with no staff salaries included.",
+        inc_title: "Projected Income",
+        exp_title: "Projected Expenditure (Excluding Staff Salaries)",
+        tot_55k: "Total: RM55,000",
+        inc_1: "• Initial Company Capital",
+        inc_2: "• Innovation Grants & Development Funds",
+        inc_3: "• Tourism Company Application Subscriptions",
+        inc_4: "• Tourism Partner Collaborations & Integration",
+        exp_1: "• Application System & AI Integration",
+        exp_2: "• Cloud Server & GPU Infrastructure",
+        exp_3: "• Dialect Data Collection & Processing",
+        exp_4: "• Tourism Company Marketing & Demos",
+        exp_5: "• Testing Devices & Support Equipment",
+        exp_6: "• Administration, Compliance & Contingency",
         team_tag: "Organization & Individual Work",
-        team_title: "Gema Melayu Sdn. Bhd. Organization Chart"
+        team_title: "Gema Melayu Sdn. Bhd. Organization Chart",
+        team_desc: "Click any team member card below to open their individual work link or summary.",
+        role_director: "Company Director",
+        role_pm: "Project Manager",
+        sub_pm: "System Development & Coordination",
+        role_fin: "Finance Manager",
+        role_adm: "Administration Manager",
+        view_work: "View Individual Work →",
+        work_director: "Project leadership, overall proposal coordination, and strategic direction for the Gema Lokal application system.",
+        work_pm: "Application system development coordination, implementation workflow, and Agentic AI technical specifications.",
+        work_fin: "Balanced RM55,000.00 financial projection, application cost breakdown, and marketability analysis.",
+        work_adm: "Organizational administration, documentation coordination, and project support materials.",
+        modal_link_lbl: "Individual Work Link:",
+        open_work_btn: "Open Work Link ↗",
+        footer_sub: "Tourism Agent & Dialect Translation Application System (Malaysia)",
+        email_lbl: "Email:"
       }
     };
 
     function setSiteLang(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang === 'en' ? 'en' : 'ms';
+
       document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.getAttribute('data-i18n');
         if (translations[lang] && translations[lang][key]) {
@@ -850,12 +1205,16 @@ h1, h2, h3, h4, .font-heading {
         document.getElementById('btn-lang-ms').className = "px-2.5 py-1 rounded bg-[#E4B45B] text-[#173653] font-bold transition";
         document.getElementById('btn-lang-en').className = "px-2.5 py-1 rounded text-slate-200 hover:text-white transition";
       }
+
+      renderDialect();
     }
 
-    function openMemberWork(name, role, url, desc) {
+    function openMemberWork(name, roleKey, url, descKey) {
+      const dict = translations[currentLang];
       document.getElementById('modal-name').textContent = name;
-      document.getElementById('modal-role').textContent = role;
-      document.getElementById('modal-desc').textContent = desc;
+      document.getElementById('modal-role').textContent = dict[roleKey] || roleKey;
+      document.getElementById('modal-desc').textContent = dict[descKey] || descKey;
+      document.getElementById('modal-link-lbl').textContent = dict.modal_link_lbl;
       document.getElementById('modal-url-text').textContent = url;
       document.getElementById('modal-link').href = url;
       document.getElementById('member-modal').classList.remove('hidden');
@@ -868,9 +1227,9 @@ h1, h2, h3, h4, .font-heading {
     new Chart(document.getElementById('incomePieChart'), {
       type: 'pie',
       data: {
-        labels: ['Modal Awal Syarikat', 'Geran Inovasi & Dana', 'Langganan Klien (B2B)', 'Kerjasama Strategik'],
+        labels: ['Modal Awal', 'Geran & Dana', 'Langganan Pelancongan', 'Kerjasama Rakan'],
         datasets: [{
-          data: [25000, 26000, 18000, 12000],
+          data: [18000, 17000, 12000, 8000],
           backgroundColor: ['#173653', '#168C83', '#E4B45B', '#2B5B84']
         }]
       },
@@ -880,9 +1239,9 @@ h1, h2, h3, h4, .font-heading {
     new Chart(document.getElementById('expensePieChart'), {
       type: 'pie',
       data: {
-        labels: ['Pembangunan Sistem & AI', 'Pelayan Awan & GPU', 'Data Dialek', 'Pemasaran Klien', 'Peranti Ujian', 'Pentadbiran & Kontingensi'],
+        labels: ['Sistem & AI', 'Awan & GPU', 'Data Dialek', 'Pemasaran & Demo', 'Peranti Ujian', 'Pentadbiran & Kontingensi'],
         datasets: [{
-          data: [28000, 15000, 14000, 9000, 7000, 8000],
+          data: [19000, 10000, 9500, 5500, 4500, 6500],
           backgroundColor: ['#173653', '#168C83', '#E4B45B', '#2B5B84', '#48A9A0', '#C6923A']
         }]
       },
