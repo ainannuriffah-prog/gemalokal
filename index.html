@@ -37,19 +37,38 @@
     }
     .hero-bg {
       background-color: #173653;
-  background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'%3E%3Cg fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3C!-- Tenunan halus --%3E%3Cpath d='M0 48 H240 M0 96 H240 M0 144 H240 M0 192 H240' stroke='%23FFFFFF' stroke-opacity='0.035' stroke-width='0.8'/%3E%3Cpath d='M60 0 V240 M120 0 V240 M180 0 V240' stroke='%23168C83' stroke-opacity='0.06' stroke-width='0.8'/%3E%3C!-- Sulur menjalar --%3E%3Cpath d='M24 230 C32 175, 88 165, 92 115 C96 68, 52 52, 68 14' stroke='%2325B5AA' stroke-opacity='0.22' stroke-width='1.5'/%3E%3Cpath d='M156 238 C142 182, 185 152, 174 102 C164 58, 125 46, 136 8' stroke='%23E4B45B' stroke-opacity='0.18' stroke-width='1.35'/%3E%3Cpath d='M88 122 C118 116, 135 135, 165 128' stroke='%2325B5AA' stroke-opacity='0.18' stroke-width='1.2'/%3E%3C!-- Bunga berlapis (kelopak berlapis) --%3E%3Cg transform='translate(92,115)'%3E%3Ccircle r='16' stroke='%2325B5AA' stroke-opacity='0.24' stroke-width='1.2' stroke-dasharray='4 3'/%3E%3Cpath d='M0-14 C8-8, 8,0, 0,0 C-8,0, -8-8, 0-14 Z M14,0 C8,8, 0,8, 0,0 C0,-8, 8,-8, 14,0 Z M0,14 C-8,8, -8,0, 0,0 C8,0, 8,8, 0,14 Z M-14,0 C-8,-8, 0,-8, 0,0 C0,8, -8,8, -14,0 Z' fill='%2325B5AA' fill-opacity='0.14' stroke='%23E4B45B' stroke-opacity='0.24' stroke-width='0.9'/%3E%3Ccircle r='4' fill='%23E4B45B' fill-opacity='0.28'/%3E%3C/g%3E%3Cg transform='translate(174,102)'%3E%3Cpath d='M0-12 C7-6, 7,0, 0,0 C-7,0, -7-6, 0-12 Z M12,0 C6,7, 0,7, 0,0 C0,-7, 6,-7, 12,0 Z M0,12 C-7,6, -7,0, 0,0 C7,0, 7,6, 0,12 Z M-12,0 C-6,-7, 0,-7, 0,0 C0,7, -6,7, -12,0 Z' fill='%23E4B45B' fill-opacity='0.14' stroke='%23FFFFFF' stroke-opacity='0.18' stroke-width='0.9'/%3E%3Ccircle r='3.2' fill='%2325B5AA' fill-opacity='0.28'/%3E%3C/g%3E%3C!-- Daun & pucuk --%3E%3Cpath d='M62 152 C44 142, 38 156, 56 162 Z M118 86 C134 74, 144 88, 126 96 Z M46 72 C28 68, 26 84, 44 84 Z M188 158 C206 150, 210 166, 192 170 Z' fill='%2325B5AA' fill-opacity='0.15' stroke='%2325B5AA' stroke-opacity='0.24' stroke-width='0.9'/%3E%3C/g%3E%3C/svg%3E"),
-    linear-gradient(135deg, rgba(23, 54, 83, 0.95) 0%, rgba(22, 140, 131, 0.88) 100%);
-  background-size: 240px 240px, 100% 100%;
-  background-repeat: repeat, no-repeat;
-}
+      background-image:
+    /* Motif berlian / kelopak emas halus */
+      radial-gradient(circle at 20px 20px, rgba(228, 180, 91, 0.14) 2px, transparent 2.5px),
+      radial-gradient(circle at 60px 60px, rgba(22, 140, 131, 0.22) 2.5px, transparent 3px),
+    /* Garis tenunan / kisi batik halus */
+      repeating-linear-gradient(
+        45deg,
+        rgba(255, 255, 255, 0.03) 0px,
+        rgba(255, 255, 255, 0.03) 1px,
+        transparent 1px,
+        transparent 14px
+      ),
+      repeating-linear-gradient(
+        -45deg,
+        rgba(228, 180, 91, 0.04) 0px,
+        rgba(228, 180, 91, 0.04) 1px,
+        transparent 1px,
+        transparent 14px
+      ),
+    /* Lapisan kedalaman lembut supaya teks kekal jelas */
+      linear-gradient(135deg, rgba(23, 54, 83, 0.94) 0%, rgba(22, 140, 131, 0.88) 100%);
+    background-size: 80px 80px, 80px 80px, 28px 28px, 28px 28px, 100% 100%;
+  }
 
-/* 2. Latar Cerah: Corak Sulur Bunga & Tenunan Halus (Tema Terang #F8FAFC + #168C83 + #173653 + #E4B45B) */
-.bg-brocade-light {
-  background-color: #F8FAFC;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'%3E%3Cg fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3C!-- Tenunan halus --%3E%3Cpath d='M0 60 H240 M0 120 H240 M0 180 H240' stroke='%23168C83' stroke-opacity='0.045' stroke-width='0.8'/%3E%3Cpath d='M80 0 V240 M160 0 V240' stroke='%23173653' stroke-opacity='0.04' stroke-width='0.8'/%3E%3C!-- Sulur --%3E%3Cpath d='M36 226 C44 170, 98 158, 102 108 C106 62, 62 46, 76 10' stroke='%23168C83' stroke-opacity='0.13' stroke-width='1.4'/%3E%3Cpath d='M168 232 C154 176, 194 148, 182 98 C172 56, 136 42, 146 6' stroke='%23173653' stroke-opacity='0.09' stroke-width='1.2'/%3E%3C!-- Bunga --%3E%3Cg transform='translate(102,108)'%3E%3Cpath d='M0-14 C8-8, 8,0, 0,0 C-8,0, -8-8, 0-14 Z M14,0 C8,8, 0,8, 0,0 C0,-8, 8,-8, 14,0 Z M0,14 C-8,8, -8,0, 0,0 C8,0, 8,8, 0,14 Z M-14,0 C-8,-8, 0,-8, 0,0 C0,8, -8,8, -14,0 Z' fill='%23168C83' fill-opacity='0.08' stroke='%23168C83' stroke-opacity='0.16' stroke-width='0.9'/%3E%3Ccircle r='3.5' fill='%23E4B45B' fill-opacity='0.28'/%3E%3C/g%3E%3Cg transform='translate(182,98)'%3E%3Cpath d='M0-11 C6-6, 6,0, 0,0 C-6,0, -6-6, 0-11 Z M11,0 C6,6, 0,6, 0,0 C0,-6, 6,-6, 11,0 Z M0,11 C-6,6, -6,0, 0,0 C6,0, 6,6, 0,11 Z M-11,0 C-6,-6, 0,-6, 0,0 C0,6, -6,6, -11,0 Z' fill='%23E4B45B' fill-opacity='0.10' stroke='%23173653' stroke-opacity='0.12' stroke-width='0.9'/%3E%3Ccircle r='3' fill='%23168C83' fill-opacity='0.2'/%3E%3C/g%3E%3C!-- Daun --%3E%3Cpath d='M68 146 C50 136, 44 150, 62 156 Z M126 82 C142 70, 152 84, 134 92 Z M194 152 C212 144, 216 160, 198 164 Z' fill='%23168C83' fill-opacity='0.08' stroke='%23168C83' stroke-opacity='0.15' stroke-width='0.9'/%3E%3C/g%3E%3C/svg%3E");
-  background-size: 240px 240px;
-  background-repeat: repeat;
+/* 2. Tekstur Halus Untuk Latar Bahagian Cerah (Pilihan) */
+  .bg-textured-light {
+    background-color: #F8FAFC;
+    background-image:
+      radial-gradient(rgba(23, 54, 83, 0.05) 1px, transparent 1px),
+      radial-gradient(rgba(22, 140, 131, 0.05) 1px, #F8FAFC 1px);
+    background-size: 24px 24px;
+    background-position: 0 0, 12px 12px;
     }
   </style>
 </head>
