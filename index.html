@@ -36,24 +36,39 @@
       letter-spacing: 0.015em;
     }
     .hero-bg {
-      background: linear-gradient(135deg, #173653 0%, #168C83 100%);
-    }
-    .tab-active {
       background-color: #173653;
-      color: #FFFFFF;
-      border-color: #173653;
-    }
-    .tab-inactive {
-      background-color: #FFFFFF;
-      color: #173653;
-      border-color: #CBD5E1;
-    }
-    .chart-box {
-      position: relative;
-      height: 290px;
-      width: 100%;
-      max-width: 340px;
-      margin: 0 auto;
+  background-image:
+    /* Motif berlian / kelopak emas halus */
+    radial-gradient(circle at 20px 20px, rgba(228, 180, 91, 0.14) 2px, transparent 2.5px),
+    radial-gradient(circle at 60px 60px, rgba(22, 140, 131, 0.22) 2.5px, transparent 3px),
+    /* Garis tenunan / kisi batik halus */
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.03) 0px,
+      rgba(255, 255, 255, 0.03) 1px,
+      transparent 1px,
+      transparent 14px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(228, 180, 91, 0.04) 0px,
+      rgba(228, 180, 91, 0.04) 1px,
+      transparent 1px,
+      transparent 14px
+    ),
+    /* Lapisan kedalaman lembut supaya teks kekal jelas */
+    linear-gradient(135deg, rgba(23, 54, 83, 0.94) 0%, rgba(22, 140, 131, 0.88) 100%);
+  background-size: 80px 80px, 80px 80px, 28px 28px, 28px 28px, 100% 100%;
+}
+
+/* 2. Tekstur Halus Untuk Latar Bahagian Cerah (Pilihan) */
+.bg-textured-light {
+  background-color: #F8FAFC;
+  background-image:
+    radial-gradient(rgba(23, 54, 83, 0.05) 1px, transparent 1px),
+    radial-gradient(rgba(22, 140, 131, 0.05) 1px, #F8FAFC 1px);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
     }
   </style>
 </head>
