@@ -711,11 +711,29 @@
             <img src="images/swot-weaknesses.jpg" alt="Kelemahan Gema Lokal" onerror="this.style.display='none';" class="absolute inset-0 w-full h-full object-cover">
             <div class="absolute inset-0 bg-gradient-to-br from-[#173653]/92 via-[#244768]/88 to-[#173653]/95"></div>
             <div class="relative z-10 flex items-center justify-between gap-2">
-              <span class="px-3 py-1 rounded-full bg-white/15 border border-[#E4B45B]/60 text-[#E4B45B] text-xs font-bold" data-i18n="swot_w_h">Kelemahan (Weaknesses)</span>
+              <span class="px-3 py-1 rounded-full bg-white/15 border border-[#E4B45B]/60 text-[#E4B45B] text-xs font-bold">
+    Kelemahan (Weaknesses)
+              </span>
+
               <div class="flex items-center gap-1.5">
-                <button type="button" onclick="moveSwot('w', -1)" class="w-7 h-7 rounded-lg bg-white/20 hover:bg-white/35 text-white font-bold text-xs transition" aria-label="Sebelum">‹</button>
-                <span id="swot-w-counter" class="text-xs font-bold px-1">1/3</span>
-                <button type="button" onclick="moveSwot('w', 1)" class="w-7 h-7 rounded-lg bg-white/20 hover:bg-white/35 text-white font-bold text-xs transition" aria-label="Seterusnya">›</button>
+                <button type="button"
+                    onclick="moveSwot('w', -1)"
+                    class="w-9 h-9 rounded-lg bg-white/20 hover:bg-white/35 text-white font-bold transition">
+                ‹
+              </button>
+
+              <span id="swot-w-counter"
+                    class="text-xs font-bold px-1 text-white">
+               1/3
+              </span>
+
+              <button type="button"
+                  onclick="moveSwot('w', 1)"
+                  class="w-9 h-9 rounded-lg bg-white/20 hover:bg-white/35 text-white font-bold transition">
+              ›
+            </button>
+          </div>
+        </div>
               </div>
             </div>
             <div class="relative z-10 my-auto py-3">
@@ -749,11 +767,11 @@
             <img src="images/swot-threats.jpg" alt="Ancaman Gema Lokal" onerror="this.style.display='none';" class="absolute inset-0 w-full h-full object-cover">
             <div class="absolute inset-0 bg-gradient-to-br from-[#173653]/95 via-[#173653]/88 to-[#0f2438]/95"></div>
             <div class="relative z-10 flex items-center justify-between gap-2">
-              <span class="px-3 py-1 rounded-full bg-white/15 border border-[#E4B45B]/60 text-[#E4B45B] text-xs font-bold" data-i18n="swot_t_h">Ancaman (Threats)</span>
+              <span class="px-3 py-1 rounded-full bg-[#E4B45B] text-[#173653] text-xs font-bold">Peluang (Opportunities)</span>
               <div class="flex items-center gap-1.5">
-                <button type="button" onclick="moveSwot('t', -1)" class="w-7 h-7 rounded-lg bg-white/20 hover:bg-white/35 text-white font-bold text-xs transition" aria-label="Sebelum">‹</button>
-                <span id="swot-t-counter" class="text-xs font-bold px-1">1/3</span>
-                <button type="button" onclick="moveSwot('t', 1)" class="w-7 h-7 rounded-lg bg-white/20 hover:bg-white/35 text-white font-bold text-xs transition" aria-label="Seterusnya">›</button>
+                <button type="button" onclick="moveSwot('o', -1)" class="w-9 h-9 rounded-lg bg-white/20 hover:bg-white/35 text-white font-bold transition">‹</button>
+                <span id="swot-o-counter" class="text-xs font-bold px-1">1/3</span>
+                <button type="button" onclick="moveSwot('o', 1)" class="w-9 h-9 rounded-lg bg-white/20 hover:bg-white/35 text-white font-bold transition">›</button>
               </div>
             </div>
             <div class="relative z-10 my-auto py-3">
@@ -881,7 +899,7 @@
           onclick="openMemberWork(
             &quot;'Ainan Nur 'Iffah binti Abd Hamid&quot;,
             'role_fin',
-            'ainannuriffah@gmail.com',
+            'ainanuriffah@gmail.com',
             'images/poster mem3.pdf',
             'work_fin'
           )"
