@@ -687,93 +687,109 @@
   </div>
 
   <div class="grid md:grid-cols-2 gap-6">
-    <!-- S -->
-    <div class="relative min-h-[250px] rounded-2xl overflow-hidden shadow-md border border-slate-200 flex flex-col justify-between p-6 text-white">
-      <img id="swot-s-img" src="images/swot-s-1.jpg" alt="Kekuatan Gema Lokal" class="absolute inset-0 w-full h-full object-cover">
-      <div class="absolute inset-0 bg-gradient-to-br from-[#173653]/90 via-[#168C83]/85 to-[#173653]/90"></div>
+    <!-- S: STRENGTHS -->
+    <div class="relative min-h-[265px] rounded-2xl overflow-hidden shadow-md border border-slate-200 flex flex-col justify-between p-6 text-white bg-[#173653]">
+      <img
+        id="swot-s-img"
+        src="images/swot-s-1.jpg"
+        alt="Kekuatan Gema Lokal"
+        class="absolute inset-0 w-full h-full object-cover"
+      >
+      <div class="absolute inset-0 bg-gradient-to-br from-[#173653]/90 via-[#173653]/78 to-[#168C83]/85"></div>
 
       <div class="relative z-10 flex items-center justify-between gap-2">
         <span class="px-3 py-1 rounded-full bg-[#E4B45B] text-[#173653] text-xs font-bold" data-i18n="swot_s_h">Kekuatan (Strengths)</span>
-
         <div class="flex items-center gap-1.5">
-          <button type="button" onclick="moveSwot('s', -1)" class="w-7 h-7 rounded-lg bg-white/20 hover:bg-white/35 text-white font-bold text-xs transition" aria-label="Sebelum">‹</button>
-          <span id="swot-s-counter" class="text-xs font-bold px-1">1/3</span>
-          <button type="button" onclick="moveSwot('s', 1)" class="w-7 h-7 rounded-lg bg-white/20 hover:bg-white/35 text-white font-bold text-xs transition" aria-label="Seterusnya">›</button>
+          <button type="button" onclick="moveSwot('s', -1)" class="w-7 h-7 rounded-lg bg-[#173653]/80 hover:bg-[#173653] text-white font-bold text-xs transition" aria-label="Sebelum">‹</button>
+          <span id="swot-s-counter" class="text-xs font-bold px-1.5 py-0.5 rounded bg-[#173653]/70">1/3</span>
+          <button type="button" onclick="moveSwot('s', 1)" class="w-7 h-7 rounded-lg bg-[#173653]/80 hover:bg-[#173653] text-white font-bold text-xs transition" aria-label="Seterusnya">›</button>
         </div>
       </div>
 
-      <div class="relative z-10 my-auto py-3">
+      <div class="relative z-10 my-3 p-3.5 rounded-xl bg-[#173653]/75 border border-white/15">
         <p id="swot-s-title" class="text-sm font-bold text-[#E4B45B] mb-1"></p>
-        <p id="swot-s-desc" class="text-sm text-slate-100 leading-relaxed"></p>
+        <p id="swot-s-desc" class="text-sm text-white leading-relaxed"></p>
       </div>
 
       <div id="swot-s-dots" class="relative z-10 flex gap-1.5"></div>
     </div>
 
-    <!-- W -->
-    <div class="relative min-h-[250px] rounded-2xl overflow-hidden shadow-md border border-slate-200 flex flex-col justify-between p-6 text-white">
-      <img id="swot-w-img" src="images/swot-w-1.jpg" alt="Kelemahan Gema Lokal" class="absolute inset-0 w-full h-full object-cover">
-      <div class="absolute inset-0 bg-gradient-to-br from-[#173653]/92 via-[#244768]/88 to-[#173653]/95"></div>
+    <!-- W: WEAKNESSES -->
+    <div class="relative min-h-[265px] rounded-2xl overflow-hidden shadow-md border border-slate-200 flex flex-col justify-between p-6 text-white bg-[#173653]">
+      <img
+        id="swot-w-img"
+        src="images/swot-w-1.jpg"
+        alt="Kelemahan Gema Lokal"
+        class="absolute inset-0 w-full h-full object-cover"
+      >
+      <div class="absolute inset-0 bg-gradient-to-br from-[#173653]/92 via-[#173653]/82 to-[#0f2438]/92"></div>
 
       <div class="relative z-10 flex items-center justify-between gap-2">
         <span class="px-3 py-1 rounded-full bg-white/15 border border-[#E4B45B]/60 text-[#E4B45B] text-xs font-bold" data-i18n="swot_w_h">Kelemahan (Weaknesses)</span>
-
         <div class="flex items-center gap-1.5">
-          <button type="button" onclick="moveSwot('w', -1)" class="w-7 h-7 rounded-lg bg-white/20 hover:bg-white/35 text-white font-bold text-xs transition" aria-label="Sebelum">‹</button>
-          <span id="swot-w-counter" class="text-xs font-bold px-1">1/3</span>
-          <button type="button" onclick="moveSwot('w', 1)" class="w-7 h-7 rounded-lg bg-white/20 hover:bg-white/35 text-white font-bold text-xs transition" aria-label="Seterusnya">›</button>
+          <button type="button" onclick="moveSwot('w', -1)" class="w-7 h-7 rounded-lg bg-[#173653]/80 hover:bg-[#173653] text-white font-bold text-xs transition" aria-label="Sebelum">‹</button>
+          <span id="swot-w-counter" class="text-xs font-bold px-1.5 py-0.5 rounded bg-[#173653]/70">1/3</span>
+          <button type="button" onclick="moveSwot('w', 1)" class="w-7 h-7 rounded-lg bg-[#173653]/80 hover:bg-[#173653] text-white font-bold text-xs transition" aria-label="Seterusnya">›</button>
         </div>
       </div>
 
-      <div class="relative z-10 my-auto py-3">
+      <div class="relative z-10 my-3 p-3.5 rounded-xl bg-[#173653]/75 border border-white/15">
         <p id="swot-w-title" class="text-sm font-bold text-[#E4B45B] mb-1"></p>
-        <p id="swot-w-desc" class="text-sm text-slate-100 leading-relaxed"></p>
+        <p id="swot-w-desc" class="text-sm text-white leading-relaxed"></p>
       </div>
 
       <div id="swot-w-dots" class="relative z-10 flex gap-1.5"></div>
     </div>
 
-    <!-- O -->
-    <div class="relative min-h-[250px] rounded-2xl overflow-hidden shadow-md border border-slate-200 flex flex-col justify-between p-6 text-white">
-      <img id="swot-o-img" src="images/swot-o-1.jpg" alt="Peluang Gema Lokal" class="absolute inset-0 w-full h-full object-cover">
-      <div class="absolute inset-0 bg-gradient-to-br from-[#168C83]/92 via-[#173653]/88 to-[#168C83]/92"></div>
+    <!-- O: OPPORTUNITIES -->
+    <div class="relative min-h-[265px] rounded-2xl overflow-hidden shadow-md border border-slate-200 flex flex-col justify-between p-6 text-white bg-[#168C83]">
+      <img
+        id="swot-o-img"
+        src="images/swot-o-1.jpg"
+        alt="Peluang Gema Lokal"
+        class="absolute inset-0 w-full h-full object-cover"
+      >
+      <div class="absolute inset-0 bg-gradient-to-br from-[#168C83]/90 via-[#173653]/80 to-[#168C83]/90"></div>
 
       <div class="relative z-10 flex items-center justify-between gap-2">
         <span class="px-3 py-1 rounded-full bg-[#E4B45B] text-[#173653] text-xs font-bold" data-i18n="swot_o_h">Peluang (Opportunities)</span>
-
         <div class="flex items-center gap-1.5">
-          <button type="button" onclick="moveSwot('o', -1)" class="w-7 h-7 rounded-lg bg-white/20 hover:bg-white/35 text-white font-bold text-xs transition" aria-label="Sebelum">‹</button>
-          <span id="swot-o-counter" class="text-xs font-bold px-1">1/3</span>
-          <button type="button" onclick="moveSwot('o', 1)" class="w-7 h-7 rounded-lg bg-white/20 hover:bg-white/35 text-white font-bold text-xs transition" aria-label="Seterusnya">›</button>
+          <button type="button" onclick="moveSwot('o', -1)" class="w-7 h-7 rounded-lg bg-[#173653]/80 hover:bg-[#173653] text-white font-bold text-xs transition" aria-label="Sebelum">‹</button>
+          <span id="swot-o-counter" class="text-xs font-bold px-1.5 py-0.5 rounded bg-[#173653]/70">1/3</span>
+          <button type="button" onclick="moveSwot('o', 1)" class="w-7 h-7 rounded-lg bg-[#173653]/80 hover:bg-[#173653] text-white font-bold text-xs transition" aria-label="Seterusnya">›</button>
         </div>
       </div>
 
-      <div class="relative z-10 my-auto py-3">
+      <div class="relative z-10 my-3 p-3.5 rounded-xl bg-[#173653]/75 border border-white/15">
         <p id="swot-o-title" class="text-sm font-bold text-[#E4B45B] mb-1"></p>
-        <p id="swot-o-desc" class="text-sm text-slate-100 leading-relaxed"></p>
+        <p id="swot-o-desc" class="text-sm text-white leading-relaxed"></p>
       </div>
 
       <div id="swot-o-dots" class="relative z-10 flex gap-1.5"></div>
     </div>
 
-    <!-- T -->
-    <div class="relative min-h-[250px] rounded-2xl overflow-hidden shadow-md border border-slate-200 flex flex-col justify-between p-6 text-white">
-      <img id="swot-t-img" src="images/swot-t-1.jpg" alt="Ancaman Gema Lokal" class="absolute inset-0 w-full h-full object-cover">
-      <div class="absolute inset-0 bg-gradient-to-br from-[#173653]/95 via-[#173653]/88 to-[#0f2438]/95"></div>
+    <!-- T: THREATS -->
+    <div class="relative min-h-[265px] rounded-2xl overflow-hidden shadow-md border border-slate-200 flex flex-col justify-between p-6 text-white bg-[#173653]">
+      <img
+        id="swot-t-img"
+        src="images/swot-t-1.jpg"
+        alt="Ancaman Gema Lokal"
+        class="absolute inset-0 w-full h-full object-cover"
+      >
+      <div class="absolute inset-0 bg-gradient-to-br from-[#173653]/92 via-[#173653]/82 to-[#0f2438]/95"></div>
 
       <div class="relative z-10 flex items-center justify-between gap-2">
         <span class="px-3 py-1 rounded-full bg-white/15 border border-[#E4B45B]/60 text-[#E4B45B] text-xs font-bold" data-i18n="swot_t_h">Ancaman (Threats)</span>
-
         <div class="flex items-center gap-1.5">
-          <button type="button" onclick="moveSwot('t', -1)" class="w-7 h-7 rounded-lg bg-white/20 hover:bg-white/35 text-white font-bold text-xs transition" aria-label="Sebelum">‹</button>
-          <span id="swot-t-counter" class="text-xs font-bold px-1">1/3</span>
-          <button type="button" onclick="moveSwot('t', 1)" class="w-7 h-7 rounded-lg bg-white/20 hover:bg-white/35 text-white font-bold text-xs transition" aria-label="Seterusnya">›</button>
+          <button type="button" onclick="moveSwot('t', -1)" class="w-7 h-7 rounded-lg bg-[#173653]/80 hover:bg-[#173653] text-white font-bold text-xs transition" aria-label="Sebelum">‹</button>
+          <span id="swot-t-counter" class="text-xs font-bold px-1.5 py-0.5 rounded bg-[#173653]/70">1/3</span>
+          <button type="button" onclick="moveSwot('t', 1)" class="w-7 h-7 rounded-lg bg-[#173653]/80 hover:bg-[#173653] text-white font-bold text-xs transition" aria-label="Seterusnya">›</button>
         </div>
       </div>
 
-      <div class="relative z-10 my-auto py-3">
+      <div class="relative z-10 my-3 p-3.5 rounded-xl bg-[#173653]/75 border border-white/15">
         <p id="swot-t-title" class="text-sm font-bold text-[#E4B45B] mb-1"></p>
-        <p id="swot-t-desc" class="text-sm text-slate-100 leading-relaxed"></p>
+        <p id="swot-t-desc" class="text-sm text-white leading-relaxed"></p>
       </div>
 
       <div id="swot-t-dots" class="relative z-10 flex gap-1.5"></div>
@@ -994,111 +1010,145 @@
     }
 
     const swotData = {
-      s: {
-        index: 0,
-        items: [
-          {
-            ms: { title: "1. Teknologi Kecerdasan Buatan Agentif (Agentic AI)", desc: "Mengenal pasti dialek tempatan dan memahami konteks perbualan mengikut budaya serta lokasi pengguna." },
-            en: { title: "1. Agentic AI Technology", desc: "Identifies local dialects and understands conversational context based on user culture and location." }
-          },
-          {
-            ms: { title: "2. Fokus Dialek Malaysia & Pemeliharaan Budaya", desc: "Menyokong dialek setempat Malaysia serta membantu mempromosikan keunikan bahasa dan budaya kepada pelancong." },
-            en: { title: "2. Focus on Malaysian Dialects & Culture", desc: "Supports Malaysian local dialects while promoting language and cultural uniqueness to tourists." }
-          },
-          {
-            ms: { title: "3. Pelancongan & Terjemahan Dalam Satu Platform", desc: "Menyatukan fungsi penterjemahan dialek, perbualan dua hala, imbasan kamera (OCR), dan maklumat pelancongan dalam satu aplikasi." },
-            en: { title: "3. Tourism & Translation in One Platform", desc: "Combines dialect translation, two-way voice chat, camera scan (OCR), and tourism information in a single app." }
-          }
-        ]
+  s: {
+    index: 0,
+    fallbackImg: "images/swot-strengths.jpg",
+    items: [
+      {
+        img: "images/swot-s-1.jpg",
+        ms: { title: "1. Teknologi Kecerdasan Buatan Agentif (Agentic AI)", desc: "Mengenal pasti dialek tempatan dan memahami konteks perbualan mengikut budaya serta lokasi pengguna." },
+        en: { title: "1. Agentic AI Technology", desc: "Identifies local dialects and understands conversational context based on user culture and location." }
       },
-      w: {
-        index: 0,
-        items: [
-          {
-            ms: { title: "1. Keperluan Set Data Dialek Besar & Berkualiti", desc: "Memerlukan korpus audio dan teks dialek tempatan yang besar dan berkualiti tinggi untuk latihan model." },
-            en: { title: "1. Need for Large, High-Quality Dialect Datasets", desc: "Requires substantial, high-quality local dialect audio and text corpora for model training." }
-          },
-          {
-            ms: { title: "2. Kos Pembangunan & Ketepatan Latihan AI", desc: "Kos pembangunan aplikasi yang lebih tinggi berbanding aplikasi biasa serta ketepatan yang bergantung kepada latihan model AI." },
-            en: { title: "2. Development Cost & AI Training Accuracy", desc: "Higher development cost than standard apps, with accuracy dependent on AI model training." }
-          },
-          {
-            ms: { title: "3. Penyelenggaraan & Kemas Kini Berkala", desc: "Memerlukan penyelenggaraan berterusan, kemas kini maklumat destinasi, serta penambahan data dialek baharu." },
-            en: { title: "3. Ongoing Maintenance & Periodic Updates", desc: "Requires regular maintenance, destination updates, and continuous addition of dialect data." }
-          }
-        ]
+      {
+        img: "images/swot-s-2.jpg",
+        ms: { title: "2. Fokus Dialek Malaysia & Pemeliharaan Budaya", desc: "Menyokong dialek setempat Malaysia serta membantu mempromosikan keunikan bahasa dan budaya kepada pelancong." },
+        en: { title: "2. Focus on Malaysian Dialects & Culture", desc: "Supports Malaysian local dialects while promoting language and cultural uniqueness to tourists." }
       },
-      o: {
-        index: 0,
-        items: [
-          {
-            ms: { title: "1. Pertumbuhan Sektor Pelancongan Malaysia", desc: "Peningkatan pelawat antarabangsa (42.2 juta pada 2025) membuka ruang luas bagi penyelesaian komunikasi pelancong." },
-            en: { title: "1. Malaysian Tourism Sector Growth", desc: "Growing international arrivals (42.2 million in 2025) create strong demand for tourist communication tools." }
-          },
-          {
-            ms: { title: "2. Sokongan Kerajaan & Transformasi Digital", desc: "Selari dengan agenda transformasi digital negara dan potensi kerjasama dengan MOTAC serta Tourism Malaysia." },
-            en: { title: "2. Government Support & Digital Transformation", desc: "Aligned with national digital transformation goals and collaboration opportunities with MOTAC and Tourism Malaysia." }
-          },
-          {
-            ms: { title: "3. Permintaan Pelancongan Pintar", desc: "Meningkatnya keperluan terhadap perkhidmatan pelancongan pintar yang menghubungkan pelawat dengan komuniti dan usahawan tempatan." },
-            en: { title: "3. Demand for Smart Tourism", desc: "Growing demand for smart tourism solutions connecting visitors with local communities and entrepreneurs." }
-          }
-        ]
+      {
+        img: "images/swot-s-3.jpg",
+        ms: { title: "3. Pelancongan & Terjemahan Dalam Satu Platform", desc: "Menyatukan fungsi penterjemahan dialek, perbualan dua hala, imbasan kamera (OCR), dan maklumat pelancongan dalam satu aplikasi." },
+        en: { title: "3. Tourism & Translation in One Platform", desc: "Combines dialect translation, two-way voice chat, camera scan (OCR), and tourism information in a single app." }
+      }
+    ]
+  },
+  w: {
+    index: 0,
+    fallbackImg: "images/swot-weaknesses.jpg",
+    items: [
+      {
+        img: "images/swot-w-1.jpg",
+        ms: { title: "1. Keperluan Set Data Dialek Besar & Berkualiti", desc: "Memerlukan korpus audio dan teks dialek tempatan yang besar dan berkualiti tinggi untuk latihan model." },
+        en: { title: "1. Need for Large, High-Quality Dialect Datasets", desc: "Requires substantial, high-quality local dialect audio and text corpora for model training." }
       },
-      t: {
-        index: 0,
-        items: [
-          {
-            ms: { title: "1. Persaingan Platform Terjemahan Antarabangsa", desc: "Persaingan daripada platform penterjemahan global sedia ada yang digunakan secara meluas." },
-            en: { title: "1. Competition from Global Translation Platforms", desc: "Competition from widely used international translation platforms." }
-          },
-          {
-            ms: { title: "2. Perubahan Teknologi AI Yang Pesat", desc: "Perkembangan pesat teknologi AI menuntut penyesuaian seni bina dan model secara berterusan." },
-            en: { title: "2. Rapid Changes in AI Technology", desc: "Fast-moving AI advancements require continuous adaptation of system architecture and models." }
-          },
-          {
-            ms: { title: "3. Keselamatan Data, Privasi & Infrastruktur Internet", desc: "Risiko keselamatan dan privasi data pengguna serta kebergantungan kepada kestabilan infrastruktur internet." },
-            en: { title: "3. Data Security, Privacy & Internet Dependency", desc: "User data security and privacy considerations along with reliance on internet infrastructure." }
-          }
-        ]
+      {
+        img: "images/swot-w-2.jpg",
+        ms: { title: "2. Kos Pembangunan & Ketepatan Latihan AI", desc: "Kos pembangunan aplikasi yang lebih tinggi berbanding aplikasi biasa serta ketepatan yang bergantung kepada latihan model AI." },
+        en: { title: "2. Development Cost & AI Training Accuracy", desc: "Higher development cost than standard apps, with accuracy dependent on AI model training." }
+      },
+      {
+        img: "images/swot-w-3.jpg",
+        ms: { title: "3. Penyelenggaraan & Kemas Kini Berkala", desc: "Memerlukan penyelenggaraan berterusan, kemas kini maklumat destinasi, serta penambahan data dialek baharu." },
+        en: { title: "3. Ongoing Maintenance & Periodic Updates", desc: "Requires regular maintenance, destination updates, and continuous addition of dialect data." }
+      }
+    ]
+  },
+  o: {
+    index: 0,
+    fallbackImg: "images/swot-opportunities.jpg",
+    items: [
+      {
+        img: "images/swot-o-1.jpg",
+        ms: { title: "1. Pertumbuhan Sektor Pelancongan Malaysia", desc: "Peningkatan pelawat antarabangsa (42.2 juta pada 2025) membuka ruang luas bagi penyelesaian komunikasi pelancong." },
+        en: { title: "1. Malaysian Tourism Sector Growth", desc: "Growing international arrivals (42.2 million in 2025) create strong demand for tourist communication tools." }
+      },
+      {
+        img: "images/swot-o-2.jpg",
+        ms: { title: "2. Sokongan Kerajaan & Transformasi Digital", desc: "Selari dengan agenda transformasi digital negara dan potensi kerjasama dengan MOTAC serta Tourism Malaysia." },
+        en: { title: "2. Government Support & Digital Transformation", desc: "Aligned with national digital transformation goals and collaboration opportunities with MOTAC and Tourism Malaysia." }
+      },
+      {
+        img: "images/swot-o-3.jpg",
+        ms: { title: "3. Permintaan Pelancongan Pintar", desc: "Meningkatnya keperluan terhadap perkhidmatan pelancongan pintar yang menghubungkan pelawat dengan komuniti dan usahawan tempatan." },
+        en: { title: "3. Demand for Smart Tourism", desc: "Growing demand for smart tourism solutions connecting visitors with local communities and entrepreneurs." }
+      }
+    ]
+  },
+  t: {
+    index: 0,
+    fallbackImg: "images/swot-threats.jpg",
+    items: [
+      {
+        img: "images/swot-t-1.jpg",
+        ms: { title: "1. Persaingan Platform Terjemahan Antarabangsa", desc: "Persaingan daripada platform penterjemahan global sedia ada yang digunakan secara meluas." },
+        en: { title: "1. Competition from Global Translation Platforms", desc: "Competition from widely used international translation platforms." }
+      },
+      {
+        img: "images/swot-t-2.jpg",
+        ms: { title: "2. Perubahan Teknologi AI Yang Pesat", desc: "Perkembangan pesat teknologi AI menuntut penyesuaian seni bina dan model secara berterusan." },
+        en: { title: "2. Rapid Changes in AI Technology", desc: "Fast-moving AI advancements require continuous adaptation of system architecture and models." }
+      },
+      {
+        img: "images/swot-t-3.jpg",
+        ms: { title: "3. Keselamatan Data, Privasi & Infrastruktur Internet", desc: "Risiko keselamatan dan privasi data pengguna serta kebergantungan kepada kestabilan infrastruktur internet." },
+        en: { title: "3. Data Security, Privacy & Internet Dependency", desc: "User data security and privacy considerations along with reliance on internet infrastructure." }
+      }
+    ]
+  }
+};
+
+function renderSwotCard(key) {
+  const group = swotData[key];
+  const rawItem = group.items[group.index];
+  const item = rawItem[currentLang] || rawItem.ms;
+
+  const imgEl = document.getElementById(`swot-${key}-img`);
+  const titleEl = document.getElementById(`swot-${key}-title`);
+  const descEl = document.getElementById(`swot-${key}-desc`);
+  const counterEl = document.getElementById(`swot-${key}-counter`);
+  const dotsEl = document.getElementById(`swot-${key}-dots`);
+
+  if (imgEl) {
+    const targetSrc = rawItem.img || group.fallbackImg;
+    imgEl.style.display = '';
+    imgEl.onerror = () => {
+      if (group.fallbackImg && imgEl.getAttribute('data-fallback-tried') !== '1') {
+        imgEl.setAttribute('data-fallback-tried', '1');
+        imgEl.src = group.fallbackImg;
+      } else {
+        imgEl.style.display = 'none';
       }
     };
+    imgEl.removeAttribute('data-fallback-tried');
+    imgEl.src = targetSrc;
+  }
 
-    function renderSwotCard(key) {
-      const group = swotData[key];
-      const item = group.items[group.index][currentLang];
-      const titleEl = document.getElementById(`swot-${key}-title`);
-      const descEl = document.getElementById(`swot-${key}-desc`);
-      const counterEl = document.getElementById(`swot-${key}-counter`);
-      const dotsEl = document.getElementById(`swot-${key}-dots`);
+  if (titleEl) titleEl.textContent = item.title;
+  if (descEl) descEl.textContent = item.desc;
+  if (counterEl) counterEl.textContent = `${group.index + 1}/${group.items.length}`;
 
-      if (titleEl) titleEl.textContent = item.title;
-      if (descEl) descEl.textContent = item.desc;
-      if (counterEl) counterEl.textContent = `${group.index + 1}/${group.items.length}`;
+  if (dotsEl) {
+    dotsEl.innerHTML = '';
+    group.items.forEach((_, idx) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.onclick = () => { swotData[key].index = idx; renderSwotCard(key); };
+      dot.className = idx === group.index
+        ? 'h-1.5 w-6 rounded-full bg-[#E4B45B] transition-all'
+        : 'h-1.5 w-2 rounded-full bg-white/40 hover:bg-white/70 transition-all';
+      dotsEl.appendChild(dot);
+    });
+  }
+}
 
-      if (dotsEl) {
-        dotsEl.innerHTML = '';
-        group.items.forEach((_, idx) => {
-          const dot = document.createElement('button');
-          dot.type = 'button';
-          dot.onclick = () => { swotData[key].index = idx; renderSwotCard(key); };
-          dot.className = idx === group.index
-            ? 'h-1.5 w-6 rounded-full bg-[#E4B45B] transition-all'
-            : 'h-1.5 w-2 rounded-full bg-white/40 hover:bg-white/70 transition-all';
-          dotsEl.appendChild(dot);
-        });
-      }
-    }
+function moveSwot(key, step) {
+  const total = swotData[key].items.length;
+  swotData[key].index = (swotData[key].index + step + total) % total;
+  renderSwotCard(key);
+}
 
-    function moveSwot(key, step) {
-      const total = swotData[key].items.length;
-      swotData[key].index = (swotData[key].index + step + total) % total;
-      renderSwotCard(key);
-    }
-
-    function renderAllSwot() {
-      ['s', 'w', 'o', 't'].forEach(renderSwotCard);
-    }
+function renderAllSwot() {
+  ['s', 'w', 'o', 't'].forEach(renderSwotCard);
+}
 
     const dialectData = {
       kelantan: {
